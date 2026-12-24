@@ -38,7 +38,7 @@
       "bullets": [
         {
           "id": "b1",
-          "text": "**Click 5 times** quickly to power on. The LED lights to confirm."
+          "text": "Take off the **protective cap**, then **click 5 times** quickly to power on. The LED lights to confirm."
         },
         {
           "id": "b5",
@@ -127,12 +127,12 @@
           "text": "Clean the **plastic connection points** on the cap and the base of the tip."
         },
         {
-          "id": "b2",
-          "text": "Do **not** soak or submerge the device."
-        },
-        {
           "id": "b3",
           "text": "Remove leftover concentrate with a cotton swab dampened with **isopropyl alcohol (ISO)**, then let it **dry completely** before you heat it again."
+        },
+        {
+          "id": "b2",
+          "text": "Do **not** soak or submerge the device."
         }
       ],
       "press": [],

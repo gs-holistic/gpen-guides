@@ -10,7 +10,7 @@
       "upgrade_title": "Upgrades",
       "upgrade_sub": "Built to pair with the Dash II and Dash+.",
       "acc1_name": "G Pen Dash II",
-      "acc1_note": "Pocket-sized dry herb vaporizer with faster heat-up, improved airflow, and refined temperature control.",
+      "acc1_note": "Pocket-sized dry herb vaporizer that heats up in about 30 seconds, with precise temperature control.",
       "acc_shop": "Shop",
       "acc2_name": "G Pen Dash+",
       "acc2_note": "Portable dry herb vaporizer with hybrid convection-conduction heating in a titanium chamber.",
@@ -75,7 +75,7 @@
       "faq.f2.question": "What makes micro-rounded teeth different?",
       "faq.f2.answer": "Instead of cutting and shredding like sharp teeth, the rounded teeth gently separate flower into a consistent grind. In independent testing by Orange Photonics, the micro-rounded design showed the highest post-grind THC retention of the grinder styles tested.",
       "faq.f3.question": "The lid is hard to turn",
-      "faq.f3.answer": "The chamber is probably overfilled. Remove some flower, break up large buds by hand, and try again. If it still sticks, brush out any buildup around the teeth and threads.",
+      "faq.f3.answer": "The chamber is probably overfilled. Remove some flower, break up large buds by hand, and try again. If it still sticks, brush out any buildup around the teeth and the edge of the lid.",
       "faq.f4.question": "What grind works best in my Dash II or Dash+?",
       "faq.f4.answer": "An even, consistent grind. About 10 twists and a few taps give you material that loads and heats evenly in the Dash II and Dash+."
     }
@@ -91,7 +91,7 @@
       "upgrade_title": "Mejoras",
       "upgrade_sub": "Diseñado para combinar con el Dash II y el Dash+.",
       "acc1_name": "G Pen Dash II",
-      "acc1_note": "Vaporizador de hierba seca de bolsillo con calentamiento más rápido, flujo de aire mejorado y control de temperatura refinado.",
+      "acc1_note": "Vaporizador de hierba seca de bolsillo que calienta en unos 30 segundos, con control preciso de la temperatura.",
       "acc_shop": "Comprar",
       "acc2_name": "G Pen Dash+",
       "acc2_note": "Vaporizador portátil de hierba seca con calentamiento híbrido de convección-conducción en una cámara de titanio.",
@@ -156,7 +156,7 @@
       "faq.f2.question": "¿Qué hace diferentes a los dientes microrredondeados?",
       "faq.f2.answer": "En lugar de cortar y triturar como los dientes afilados, los dientes redondeados separan la flor suavemente en una molienda uniforme. En pruebas independientes realizadas por Orange Photonics, el diseño microrredondeado mostró la mayor retención de THC después del molido entre los estilos de molinillo evaluados.",
       "faq.f3.question": "La tapa es difícil de girar",
-      "faq.f3.answer": "Es probable que la cámara esté demasiado llena. Retira un poco de flor, rompe los cogollos grandes a mano y vuelve a intentarlo. Si sigue trabada, cepilla cualquier acumulación alrededor de los dientes y las roscas.",
+      "faq.f3.answer": "Es probable que la cámara esté demasiado llena. Retira un poco de flor, rompe los cogollos grandes a mano y vuelve a intentarlo. Si sigue trabada, cepilla cualquier acumulación alrededor de los dientes y del borde de la tapa.",
       "faq.f4.question": "¿Qué tipo de molienda funciona mejor en mi Dash II o Dash+?",
       "faq.f4.answer": "Una molienda uniforme y consistente. Unas 10 vueltas y algunos golpecitos te dan un material que llena la cámara y se calienta de manera uniforme en el Dash II y el Dash+."
     }
@@ -172,7 +172,7 @@
       "upgrade_title": "Upgrades",
       "upgrade_sub": "Entwickelt für die Kombination mit dem Dash II und dem Dash+.",
       "acc1_name": "G Pen Dash II",
-      "acc1_note": "Kräuter-Vaporizer im Taschenformat mit schnellerer Aufheizzeit, verbessertem Luftstrom und präziser Temperaturregelung.",
+      "acc1_note": "Kräuter-Vaporizer im Taschenformat, der in etwa 30 Sekunden aufheizt, mit präziser Temperaturregelung.",
       "acc_shop": "Kaufen",
       "acc2_name": "G Pen Dash+",
       "acc2_note": "Tragbarer Kräuter-Vaporizer mit hybrider Konvektions-Konduktions-Heizung in einer Titankammer.",
@@ -237,7 +237,7 @@
       "faq.f2.question": "Was macht mikroabgerundete Zähne anders?",
       "faq.f2.answer": "Statt wie scharfe Zähne zu schneiden und zu zerreißen, zerteilen die abgerundeten Zähne die Blüten sanft zu einem gleichmäßigen Mahlgut. In unabhängigen Tests von Orange Photonics zeigte das mikroabgerundete Design die höchste THC-Erhaltung nach dem Mahlen unter den getesteten Grinder-Typen.",
       "faq.f3.question": "Der Deckel lässt sich schwer drehen",
-      "faq.f3.answer": "Die Kammer ist wahrscheinlich überfüllt. Nimm etwas Material heraus, zerkleinere größere Blüten von Hand und versuche es erneut. Wenn er weiterhin klemmt, bürste Ablagerungen um die Zähne und das Gewinde weg.",
+      "faq.f3.answer": "Die Kammer ist wahrscheinlich überfüllt. Nimm etwas Material heraus, zerkleinere größere Blüten von Hand und versuche es erneut. Wenn er weiterhin klemmt, bürste Ablagerungen um die Zähne und am Rand des Deckels weg.",
       "faq.f4.question": "Welcher Mahlgrad funktioniert am besten in meinem Dash II oder Dash+?",
       "faq.f4.answer": "Ein gleichmäßiges, konsistentes Mahlgut. Etwa 10 Drehungen und ein paar Klopfer ergeben Material, das sich im Dash II und Dash+ gleichmäßig einfüllen lässt und gleichmäßig erhitzt wird."
     }
@@ -253,7 +253,7 @@
       "upgrade_title": "Upgrade",
       "upgrade_sub": "Progettato per abbinarsi a Dash II e Dash+.",
       "acc1_name": "G Pen Dash II",
-      "acc1_note": "Vaporizzatore per erbe secche tascabile con riscaldamento più rapido, flusso d'aria migliorato e controllo della temperatura perfezionato.",
+      "acc1_note": "Vaporizzatore per erbe secche tascabile che si scalda in circa 30 secondi, con controllo preciso della temperatura.",
       "acc_shop": "Acquista",
       "acc2_name": "G Pen Dash+",
       "acc2_note": "Vaporizzatore portatile per erbe secche con riscaldamento ibrido a convezione-conduzione in una camera in titanio.",
@@ -318,7 +318,7 @@
       "faq.f2.question": "Cosa rende diversi i denti microarrotondati?",
       "faq.f2.answer": "Invece di tagliare e sfibrare come i denti affilati, i denti arrotondati separano delicatamente il fiore per una macinatura uniforme. In test indipendenti condotti da Orange Photonics, il design microarrotondato ha mostrato la più alta ritenzione di THC post-macinazione tra i tipi di grinder testati.",
       "faq.f3.question": "Il coperchio è difficile da girare",
-      "faq.f3.answer": "Probabilmente la camera è troppo piena. Rimuovi un po' di fiore, sbriciola le cime più grandi a mano e riprova. Se continua a bloccarsi, spazzola via eventuali accumuli intorno ai denti e alla filettatura.",
+      "faq.f3.answer": "Probabilmente la camera è troppo piena. Rimuovi un po' di fiore, sbriciola le cime più grandi a mano e riprova. Se continua a bloccarsi, spazzola via eventuali accumuli intorno ai denti e al bordo del coperchio.",
       "faq.f4.question": "Quale macinazione funziona meglio nel mio Dash II o Dash+?",
       "faq.f4.answer": "Una macinazione uniforme e costante. Circa 10 giri e alcuni colpetti danno un materiale che si carica e si riscalda in modo uniforme nel Dash II e nel Dash+."
     }
@@ -334,7 +334,7 @@
       "upgrade_title": "Boutique",
       "upgrade_sub": "Conçu pour s'associer au Dash II et au Dash+.",
       "acc1_name": "G Pen Dash II",
-      "acc1_note": "Vaporisateur d'herbes sèches de poche avec chauffe plus rapide, flux d'air amélioré et contrôle de température affiné.",
+      "acc1_note": "Vaporisateur d'herbes sèches de poche qui chauffe en 30 secondes environ, avec un contrôle précis de la température.",
       "acc_shop": "Acheter",
       "acc2_name": "G Pen Dash+",
       "acc2_note": "Vaporisateur portable d'herbes sèches avec chauffe hybride par convection-conduction dans une chambre en titane.",
@@ -399,7 +399,7 @@
       "faq.f2.question": "Qu'est-ce qui rend les dents micro-arrondies différentes ?",
       "faq.f2.answer": "Au lieu de couper et de déchiqueter comme des dents tranchantes, les dents arrondies séparent délicatement la fleur pour une mouture homogène. Lors de tests indépendants menés par Orange Photonics, la conception micro-arrondie a montré la meilleure rétention de THC après broyage parmi les types de grinders testés.",
       "faq.f3.question": "Le couvercle est difficile à tourner",
-      "faq.f3.answer": "La chambre est probablement trop remplie. Retirez un peu de fleur, effritez les gros bourgeons à la main et réessayez. S'il reste coincé, brossez les résidus accumulés autour des dents et du filetage.",
+      "faq.f3.answer": "La chambre est probablement trop remplie. Retirez un peu de fleur, effritez les gros bourgeons à la main et réessayez. S'il reste coincé, brossez les résidus accumulés autour des dents et du bord du couvercle.",
       "faq.f4.question": "Quelle mouture convient le mieux à mon Dash II ou Dash+ ?",
       "faq.f4.answer": "Une mouture homogène et régulière. Environ 10 tours et quelques tapotements donnent une matière qui remplit la chambre et chauffe uniformément dans le Dash II et le Dash+."
     }
@@ -415,7 +415,7 @@
       "upgrade_title": "Upgrades",
       "upgrade_sub": "Desenvolvido para combinar com o Dash II e o Dash+.",
       "acc1_name": "G Pen Dash II",
-      "acc1_note": "Vaporizador de ervas secas de bolso com aquecimento mais rápido, fluxo de ar melhorado e controle de temperatura refinado.",
+      "acc1_note": "Vaporizador de ervas secas de bolso que aquece em cerca de 30 segundos, com controle preciso de temperatura.",
       "acc_shop": "Comprar",
       "acc2_name": "G Pen Dash+",
       "acc2_note": "Vaporizador portátil de ervas secas com aquecimento híbrido por convecção e condução em uma câmara de titânio.",
@@ -480,7 +480,7 @@
       "faq.f2.question": "O que torna os dentes microarredondados diferentes?",
       "faq.f2.answer": "Em vez de cortar e triturar como dentes afiados, os dentes arredondados separam a flor delicadamente em uma moagem uniforme. Em testes independentes realizados pela Orange Photonics, o design microarredondado apresentou a maior retenção de THC pós-moagem entre os estilos de dichavador testados.",
       "faq.f3.question": "A tampa está difícil de girar",
-      "faq.f3.answer": "É provável que a câmara esteja cheia demais. Retire um pouco de flor, quebre os buds maiores com as mãos e tente novamente. Se ainda estiver travando, remova com uma escova qualquer acúmulo em volta dos dentes e das roscas.",
+      "faq.f3.answer": "É provável que a câmara esteja cheia demais. Retire um pouco de flor, quebre os buds maiores com as mãos e tente novamente. Se ainda estiver travando, remova com uma escova qualquer acúmulo em volta dos dentes e da borda da tampa.",
       "faq.f4.question": "Qual moagem funciona melhor no meu Dash II ou Dash+?",
       "faq.f4.answer": "Uma moagem uniforme e consistente. Cerca de 10 giros e algumas batidinhas resultam em um material que preenche a câmara e aquece de forma uniforme no Dash II e no Dash+."
     }
@@ -496,7 +496,7 @@
       "upgrade_title": "Opgraderinger",
       "upgrade_sub": "Skabt til at passe sammen med Dash II og Dash+.",
       "acc1_name": "G Pen Dash II",
-      "acc1_note": "Vaporizer til tørre urter i lommeformat med hurtigere opvarmning, forbedret luftstrøm og forfinet temperaturstyring.",
+      "acc1_note": "Vaporizer til tørre urter i lommeformat, der varmer op på ca. 30 sekunder, med præcis temperaturstyring.",
       "acc_shop": "Køb",
       "acc2_name": "G Pen Dash+",
       "acc2_note": "Bærbar vaporizer til tørre urter med hybridopvarmning (konvektion og konduktion) i et titaniumkammer.",
@@ -561,7 +561,7 @@
       "faq.f2.question": "Hvad gør mikroafrundede tænder anderledes?",
       "faq.f2.answer": "I stedet for at skære og rive som skarpe tænder skiller de afrundede tænder urterne skånsomt ad og giver en ensartet kværning. I uafhængige tests udført af Orange Photonics viste det mikroafrundede design den højeste THC-bevarelse efter kværning blandt de testede grindertyper.",
       "faq.f3.question": "Låget er svært at dreje",
-      "faq.f3.answer": "Kammeret er sandsynligvis overfyldt. Fjern lidt af urterne, del store toppe i mindre stykker med hånden, og prøv igen. Hvis det stadig sidder fast, så børst ophobede rester væk omkring tænderne og gevindet.",
+      "faq.f3.answer": "Kammeret er sandsynligvis overfyldt. Fjern lidt af urterne, del store toppe i mindre stykker med hånden, og prøv igen. Hvis det stadig sidder fast, så børst ophobede rester væk omkring tænderne og kanten af låget.",
       "faq.f4.question": "Hvilken kværning virker bedst i min Dash II eller Dash+?",
       "faq.f4.answer": "En jævn, ensartet kværning. Ca. 10 drejninger og et par bank giver materiale, der fyldes og opvarmes jævnt i Dash II og Dash+."
     }
@@ -577,7 +577,7 @@
       "upgrade_title": "Uppgraderingar",
       "upgrade_sub": "Skapad för att användas med Dash II och Dash+.",
       "acc1_name": "G Pen Dash II",
-      "acc1_note": "Örtvaporizer i fickformat med snabbare uppvärmning, bättre luftflöde och förfinad temperaturkontroll.",
+      "acc1_note": "Örtvaporizer i fickformat som värms upp på cirka 30 sekunder, med exakt temperaturkontroll.",
       "acc_shop": "Köp",
       "acc2_name": "G Pen Dash+",
       "acc2_note": "Bärbar örtvaporizer med hybriduppvärmning (konvektion + konduktion) i en titankammare.",
@@ -642,7 +642,7 @@
       "faq.f2.question": "Vad är speciellt med mikrorundade tänder?",
       "faq.f2.answer": "I stället för att skära och strimla som vassa tänder separerar de rundade tänderna örterna varsamt till en jämn malning. I oberoende tester från Orange Photonics behöll den mikrorundade designen mest THC efter malning av de grindertyper som testades.",
       "faq.f3.question": "Locket är svårt att vrida",
-      "faq.f3.answer": "Kammaren är troligen överfylld. Ta ur lite av materialet, bryt isär stora toppar för hand och försök igen. Om det fortfarande kärvar borstar du bort avlagringar runt tänderna och gängorna.",
+      "faq.f3.answer": "Kammaren är troligen överfylld. Ta ur lite av materialet, bryt isär stora toppar för hand och försök igen. Om det fortfarande kärvar borstar du bort avlagringar runt tänderna och lockets kant.",
       "faq.f4.question": "Vilken malning fungerar bäst i min Dash II eller Dash+?",
       "faq.f4.answer": "En jämn, konsekvent malning. Ungefär 10 vridningar och några knackningar ger material som är lätt att fylla på och som värms jämnt i Dash II och Dash+."
     }
@@ -658,7 +658,7 @@
       "upgrade_title": "Dodatki",
       "upgrade_sub": "Stworzony do pracy z Dash II i Dash+.",
       "acc1_name": "G Pen Dash II",
-      "acc1_note": "Kieszonkowy waporyzator do suszu z szybszym nagrzewaniem, lepszym przepływem powietrza i dopracowaną regulacją temperatury.",
+      "acc1_note": "Kieszonkowy waporyzator do suszu, który nagrzewa się w około 30 sekund, z precyzyjną regulacją temperatury.",
       "acc_shop": "Kup",
       "acc2_name": "G Pen Dash+",
       "acc2_note": "Przenośny waporyzator do suszu z hybrydowym grzaniem konwekcyjno-kondukcyjnym w tytanowej komorze.",
@@ -723,7 +723,7 @@
       "faq.f2.question": "Czym wyróżniają się mikrozaokrąglone zęby?",
       "faq.f2.answer": "Zamiast ciąć i szarpać jak ostre zęby, zaokrąglone zęby delikatnie rozdzielają susz, dając równomierne mielenie. W niezależnych testach przeprowadzonych przez Orange Photonics konstrukcja z mikrozaokrąglonymi zębami najlepiej zachowywała THC po zmieleniu spośród testowanych typów grinderów.",
       "faq.f3.question": "Pokrywka ciężko się obraca",
-      "faq.f3.answer": "Komora jest prawdopodobnie przepełniona. Wyjmij część suszu, rozdrobnij ręcznie duże kwiatostany i spróbuj ponownie. Jeśli nadal się zacina, usuń szczoteczką osady wokół zębów i gwintów.",
+      "faq.f3.answer": "Komora jest prawdopodobnie przepełniona. Wyjmij część suszu, rozdrobnij ręcznie duże kwiatostany i spróbuj ponownie. Jeśli nadal się zacina, usuń szczoteczką osady wokół zębów i krawędzi pokrywki.",
       "faq.f4.question": "Jakie mielenie najlepiej sprawdza się w Dash II lub Dash+?",
       "faq.f4.answer": "Równomierne i jednolite. Około 10 obrotów i kilka postukań daje susz, który łatwo wsypać do komory i który równomiernie się nagrzewa w Dash II i Dash+."
     }

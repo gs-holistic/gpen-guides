@@ -29,6 +29,17 @@ const tests = {
       p = await b.page({ width: 390, dpr: 1 }); await p.s("Page.navigate", { url: base + "/dash-ii/", referrer: ref, referrerPolicy: "unsafeUrl" }); await p.idle(300);
       ok("from " + ref, (await p.eval(reg)) === want, [await p.eval("document.referrer"), await p.eval(reg)]); await p.close();
     }
+    // an English address opened on a German phone moves to /de/: the store has to survive that hop
+    const BLOCKED = `Object.defineProperty(window,"localStorage",{get(){throw new DOMException("blocked","SecurityError")}})`;
+    for (const blocked of [false, true]) {
+      p = await b.page({ width: 390, dpr: 1, lang: "de-DE" }); if (blocked) await p.s("Page.addScriptToEvaluateOnNewDocument", { source: BLOCKED });
+      await p.s("Page.navigate", { url: base + "/hydout/", referrer: "https://eu.gpen.com/", referrerPolicy: "unsafeUrl" }); await p.idle(500);
+      const got = [await p.eval("location.pathname+location.search"), await p.eval(reg)];
+      ok("EU shopper with a German phone" + (blocked ? ", storage blocked" : ""), got[0] === "/de/hydout/" + (blocked ? "?store=eu" : "") && got[1] === "https://eu.gpen.com/de/register/", got); await p.close();
+    }
+    p = await b.page({ width: 390, dpr: 1, lang: "de-DE" }); await p.s("Page.addScriptToEvaluateOnNewDocument", { source: BLOCKED });
+    await p.goto(base + "/hydout/?lang=en", 300); await p.click("#guides-btn"); await sleep(400); await p.click("#product-sheet .sheet-id"); await p.idle(500);
+    ok("storage blocked: English holds on the next page", (await p.eval("location.pathname+location.search")) === "/identify/?lang=en", await p.eval("location.href")); await p.close();
     p = await open("/de/roam/?store=eu", { lang: "de-DE" });
     ok("EU German links, without what EU doesn't sell", (await p.eval(shown)).join() === "https://eu.gpen.com/de/products/g-pen-roam-glass-tube/,https://eu.gpen.com/de/products/g-pen-roam-mouthpiece/", await p.eval(shown));
     await done("EU store", p);

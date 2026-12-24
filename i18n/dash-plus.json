@@ -68,7 +68,7 @@
       "step.draw.note": "**After your session:** let the device cool, then remove the mouthpiece and brush out the chamber and mouthpiece filter screen. Regular cleaning keeps flavor and airflow at their best.",
       "step.clean.title": "Clean",
       "step.clean.imageAlt": "Dash+ with its magnetic mouthpiece removed for cleaning",
-      "step.clean.bullet.b1": "**Power it off** and let it **cool completely** first.",
+      "step.clean.bullet.b1": "**Power it off**, let it **cool completely**, then remove the mouthpiece.",
       "step.clean.bullet.b2": "Dip a **cotton swab** in **isopropyl alcohol (ISO)** and squeeze out the excess.",
       "step.clean.bullet.b3": "Swab around the **silicone insert**, over the **screen**, and above and **inside the heating chamber**.",
       "step.clean.bullet.b4": "For resin buildup, remove the **filter screen** and **ceramic spiral air path** and soak them in ISO.",
@@ -111,7 +111,9 @@
       "video.v1.title": "Using the Dash+",
       "video.v2.title": "Cleaning the Dash+",
       "faq.f6.question": "How do I change the settings?",
-      "faq.f6.answer": "With the device on, press the power button five times to open the settings menu. Press Left or Right to move between session timer, temperature unit (°F/°C), brightness and haptics (vibration), then press the power button to confirm."
+      "faq.f6.answer": "With the device on, press the power button five times to open the settings menu. Press Left or Right to move between session timer, temperature unit (°F/°C), brightness and haptics (vibration), then press the power button to confirm.",
+      "faq.f7.question": "How long does the battery last?",
+      "faq.f7.answer": "A full charge gives about 40 minutes of heating. Charging takes about 1 hour."
     }
   },
   "ES": {
@@ -183,7 +185,7 @@
       "step.draw.note": "**Después de tu sesión:** Deja que el dispositivo se enfríe, luego retira la boquilla y cepilla la cámara y la malla filtrante de la boquilla. La limpieza regular mantiene el sabor y el flujo de aire en su mejor punto.",
       "step.clean.title": "Limpia",
       "step.clean.imageAlt": "Dash+ con la boquilla magnética retirada para limpiarlo",
-      "step.clean.bullet.b1": "**Apágalo** y deja que se **enfríe por completo** primero.",
+      "step.clean.bullet.b1": "**Apágalo**, deja que se **enfríe por completo** y luego retira la boquilla.",
       "step.clean.bullet.b2": "Moja un **hisopo** en **alcohol isopropílico (ISO)** y exprime el exceso.",
       "step.clean.bullet.b3": "Pasa el hisopo alrededor del **inserto de silicona**, sobre la **malla** y por encima y **dentro de la cámara de calentamiento**.",
       "step.clean.bullet.b4": "Si hay acumulación de resina, retira la **malla filtrante** y el **conducto de aire espiral de cerámica** y remójalos en ISO.",
@@ -226,7 +228,9 @@
       "video.v1.title": "Cómo usar el Dash+",
       "video.v2.title": "Cómo limpiar el Dash+",
       "faq.f6.question": "¿Cómo cambio la configuración?",
-      "faq.f6.answer": "Con el dispositivo encendido, presiona el botón de encendido cinco veces para abrir el menú de configuración. Presiona Izquierda o Derecha para moverte entre temporizador de sesión, unidad de temperatura (°F/°C), brillo y vibración, y luego presiona el botón de encendido para confirmar."
+      "faq.f6.answer": "Con el dispositivo encendido, presiona el botón de encendido cinco veces para abrir el menú de configuración. Presiona Izquierda o Derecha para moverte entre temporizador de sesión, unidad de temperatura (°F/°C), brillo y vibración, y luego presiona el botón de encendido para confirmar.",
+      "faq.f7.question": "¿Cuánto dura la batería?",
+      "faq.f7.answer": "Una carga completa da unos 40 minutos de calentamiento. La carga toma aproximadamente 1 hora."
     }
   },
   "DE": {
@@ -298,7 +302,7 @@
       "step.draw.note": "**Nach der Session:** Lass das Gerät abkühlen, entferne dann das Mundstück und bürste die Kammer und das Filtersieb des Mundstücks aus. Regelmäßige Reinigung sorgt für optimalen Geschmack und Luftstrom.",
       "step.clean.title": "Reinigen",
       "step.clean.imageAlt": "Dash+ mit abgenommenem magnetischem Mundstück zur Reinigung",
-      "step.clean.bullet.b1": "**Schalte das Gerät aus** und lass es zuerst **vollständig abkühlen**.",
+      "step.clean.bullet.b1": "**Schalte das Gerät aus**, lass es **vollständig abkühlen** und nimm dann das Mundstück ab.",
       "step.clean.bullet.b2": "Tränke ein **Wattestäbchen** mit **Isopropylalkohol (ISO)** und drücke den Überschuss aus.",
       "step.clean.bullet.b3": "Reinige mit dem Stäbchen den **Silikoneinsatz**, das **Sieb** sowie den Bereich über und **in der Heizkammer**.",
       "step.clean.bullet.b4": "Bei Harzablagerungen nimm das **Filtersieb** und den **spiralförmigen Keramik-Luftweg** heraus und weiche sie in ISO ein.",
@@ -341,7 +345,9 @@
       "video.v1.title": "Den Dash+ verwenden",
       "video.v2.title": "Den Dash+ reinigen",
       "faq.f6.question": "Wie ändere ich die Einstellungen?",
-      "faq.f6.answer": "Drücke bei eingeschaltetem Gerät fünfmal die Ein-/Aus-Taste, um das Einstellungsmenü zu öffnen. Wechsle mit Links oder Rechts zwischen Session-Timer, Temperatureinheit (°F/°C), Helligkeit und Haptik (Vibration) und drücke dann zum Bestätigen die Ein-/Aus-Taste."
+      "faq.f6.answer": "Drücke bei eingeschaltetem Gerät fünfmal die Ein-/Aus-Taste, um das Einstellungsmenü zu öffnen. Wechsle mit Links oder Rechts zwischen Session-Timer, Temperatureinheit (°F/°C), Helligkeit und Haptik (Vibration) und drücke dann zum Bestätigen die Ein-/Aus-Taste.",
+      "faq.f7.question": "Wie lange hält der Akku?",
+      "faq.f7.answer": "Eine volle Akkuladung reicht für etwa 40 Minuten Heizbetrieb. Das Aufladen dauert etwa 1 Stunde."
     }
   },
   "IT": {
@@ -413,7 +419,7 @@
       "step.draw.note": "**Dopo la sessione:** lascia raffreddare il dispositivo, poi rimuovi il bocchino e spazzola la camera e il retino del bocchino. Una pulizia regolare mantiene al meglio il sapore e il flusso d'aria.",
       "step.clean.title": "Pulisci",
       "step.clean.imageAlt": "Dash+ con il bocchino magnetico rimosso per la pulizia",
-      "step.clean.bullet.b1": "**Spegnilo** e lascialo prima **raffreddare completamente**.",
+      "step.clean.bullet.b1": "**Spegnilo**, lascialo **raffreddare completamente**, poi rimuovi il bocchino.",
       "step.clean.bullet.b2": "Imbevi un **cotton fioc** di **alcol isopropilico (ISO)** e strizza l'eccesso.",
       "step.clean.bullet.b3": "Passa il cotton fioc intorno all'**inserto in silicone**, sul **retino** e sopra e **dentro la camera di riscaldamento**.",
       "step.clean.bullet.b4": "In caso di accumuli di resina, rimuovi il **retino** e il **percorso dell'aria a spirale in ceramica** e mettili in ammollo nell'ISO.",
@@ -456,7 +462,9 @@
       "video.v1.title": "Come usare il Dash+",
       "video.v2.title": "Come pulire il Dash+",
       "faq.f6.question": "Come cambio le impostazioni?",
-      "faq.f6.answer": "Con il dispositivo acceso, premi cinque volte il pulsante di accensione per aprire il menu impostazioni. Premi Sinistra o Destra per passare tra timer sessione, unità di temperatura (°F/°C), luminosità e feedback aptico (vibrazione), poi premi il pulsante di accensione per confermare."
+      "faq.f6.answer": "Con il dispositivo acceso, premi cinque volte il pulsante di accensione per aprire il menu impostazioni. Premi Sinistra o Destra per passare tra timer sessione, unità di temperatura (°F/°C), luminosità e feedback aptico (vibrazione), poi premi il pulsante di accensione per confermare.",
+      "faq.f7.question": "Quanto dura la batteria?",
+      "faq.f7.answer": "Una ricarica completa offre circa 40 minuti di riscaldamento. Per ricaricarlo serve circa 1 ora."
     }
   },
   "FR": {
@@ -528,7 +536,7 @@
       "step.draw.note": "**Après votre session :** laissez l'appareil refroidir, puis retirez l'embout et brossez la chambre et la grille filtrante de l'embout. Un nettoyage régulier préserve une saveur et un flux d'air optimaux.",
       "step.clean.title": "Nettoyer",
       "step.clean.imageAlt": "Dash+ avec son embout magnétique retiré pour le nettoyage",
-      "step.clean.bullet.b1": "**Éteignez-le** et laissez-le d'abord **refroidir complètement**.",
+      "step.clean.bullet.b1": "**Éteignez-le**, laissez-le **refroidir complètement**, puis retirez l'embout.",
       "step.clean.bullet.b2": "Imbibez un **coton-tige** d'**alcool isopropylique (ISO)** et essorez l'excédent.",
       "step.clean.bullet.b3": "Passez le coton-tige autour de l'**insert en silicone**, sur la **grille**, ainsi qu'au-dessus et **à l'intérieur de la chambre de chauffe**.",
       "step.clean.bullet.b4": "En cas de dépôts de résine, retirez la **grille filtrante** et le **circuit d'air en céramique en spirale** et faites-les tremper dans l'ISO.",
@@ -571,7 +579,9 @@
       "video.v1.title": "Utiliser le Dash+",
       "video.v2.title": "Nettoyer le Dash+",
       "faq.f6.question": "Comment modifier les paramètres ?",
-      "faq.f6.answer": "Lorsque l'appareil est allumé, appuyez cinq fois sur le bouton d'alimentation pour ouvrir le menu des paramètres. Appuyez sur Gauche ou Droite pour parcourir le minuteur de session, l'unité de température (°F/°C), la luminosité et le retour haptique (vibration), puis appuyez sur le bouton d'alimentation pour confirmer."
+      "faq.f6.answer": "Lorsque l'appareil est allumé, appuyez cinq fois sur le bouton d'alimentation pour ouvrir le menu des paramètres. Appuyez sur Gauche ou Droite pour parcourir le minuteur de session, l'unité de température (°F/°C), la luminosité et le retour haptique (vibration), puis appuyez sur le bouton d'alimentation pour confirmer.",
+      "faq.f7.question": "Combien de temps dure la batterie ?",
+      "faq.f7.answer": "Une charge complète offre environ 40 minutes de chauffe. La recharge prend environ 1 heure."
     }
   },
   "PT": {
@@ -643,7 +653,7 @@
       "step.draw.note": "**Após a sessão:** deixe o dispositivo esfriar, depois remova o bocal e limpe com a escovinha a câmara e a tela de filtro do bocal. A limpeza regular mantém o sabor e o fluxo de ar sempre no melhor nível.",
       "step.clean.title": "Limpar",
       "step.clean.imageAlt": "Dash+ com o bocal magnético removido para limpeza",
-      "step.clean.bullet.b1": "**Desligue o dispositivo** e deixe-o **esfriar completamente** antes.",
+      "step.clean.bullet.b1": "**Desligue o dispositivo**, deixe-o **esfriar completamente** e depois remova o bocal.",
       "step.clean.bullet.b2": "Umedeça um **cotonete** com **álcool isopropílico (ISO)** e retire o excesso.",
       "step.clean.bullet.b3": "Passe o cotonete ao redor do **inserto de silicone**, sobre a **tela** e acima e **dentro da câmara de aquecimento**.",
       "step.clean.bullet.b4": "Se houver acúmulo de resina, remova a **tela de filtro** e o **duto de ar em espiral de cerâmica** e deixe-os de molho em ISO.",
@@ -686,7 +696,9 @@
       "video.v1.title": "Como usar o Dash+",
       "video.v2.title": "Como limpar o Dash+",
       "faq.f6.question": "Como altero as configurações?",
-      "faq.f6.answer": "Com o dispositivo ligado, pressione o botão liga/desliga cinco vezes para abrir o menu de configurações. Pressione Esquerda ou Direita para alternar entre temporizador da sessão, unidade de temperatura (°F/°C), brilho e vibração e, em seguida, pressione o botão liga/desliga para confirmar."
+      "faq.f6.answer": "Com o dispositivo ligado, pressione o botão liga/desliga cinco vezes para abrir o menu de configurações. Pressione Esquerda ou Direita para alternar entre temporizador da sessão, unidade de temperatura (°F/°C), brilho e vibração e, em seguida, pressione o botão liga/desliga para confirmar.",
+      "faq.f7.question": "Quanto tempo dura a bateria?",
+      "faq.f7.answer": "Uma carga completa rende cerca de 40 minutos de aquecimento. O carregamento leva cerca de 1 hora."
     }
   },
   "DA": {
@@ -758,7 +770,7 @@
       "step.draw.note": "**Efter din session:** Lad enheden køle af, tag så mundstykket af, og børst kammeret og mundstykkets filtersi rene. Regelmæssig rengøring holder smag og luftstrøm på toppen.",
       "step.clean.title": "Rengør",
       "step.clean.imageAlt": "Dash+ med det magnetiske mundstykke taget af til rengøring",
-      "step.clean.bullet.b1": "**Sluk den**, og lad den **køle helt af** først.",
+      "step.clean.bullet.b1": "**Sluk den**, lad den **køle helt af**, og tag så mundstykket af.",
       "step.clean.bullet.b2": "Dyp en **vatpind** i **isopropylalkohol (ISO)**, og pres det overskydende ud.",
       "step.clean.bullet.b3": "Rens rundt om **silikoneindsatsen**, over **sien** og over og **inde i varmekammeret**.",
       "step.clean.bullet.b4": "Ved harpiksophobning: Tag **filtersien** og den **spiralformede keramiske luftvej** ud, og læg dem i blød i ISO.",
@@ -801,7 +813,9 @@
       "video.v1.title": "Sådan bruger du Dash+",
       "video.v2.title": "Sådan rengør du Dash+",
       "faq.f6.question": "Hvordan ændrer jeg indstillingerne?",
-      "faq.f6.answer": "Tryk fem gange på tænd/sluk-knappen, mens enheden er tændt, for at åbne indstillingsmenuen. Tryk på venstre eller højre knap for at skifte mellem sessionstimer, temperaturenhed (°F/°C), lysstyrke og haptik (vibration), og tryk derefter på tænd/sluk-knappen for at bekræfte."
+      "faq.f6.answer": "Tryk fem gange på tænd/sluk-knappen, mens enheden er tændt, for at åbne indstillingsmenuen. Tryk på venstre eller højre knap for at skifte mellem sessionstimer, temperaturenhed (°F/°C), lysstyrke og haptik (vibration), og tryk derefter på tænd/sluk-knappen for at bekræfte.",
+      "faq.f7.question": "Hvor længe holder batteriet?",
+      "faq.f7.answer": "En fuld opladning rækker til ca. 40 minutters opvarmning. Opladningen tager ca. 1 time."
     }
   },
   "SV": {
@@ -873,7 +887,7 @@
       "step.draw.note": "**Efter sessionen:** låt enheten svalna, ta sedan av munstycket och borsta ur kammaren och munstyckets filtersil. Regelbunden rengöring håller smak och luftflöde på topp.",
       "step.clean.title": "Rengör",
       "step.clean.imageAlt": "Dash+ med det magnetiska munstycket avtaget för rengöring",
-      "step.clean.bullet.b1": "**Stäng av den** och låt den **svalna helt** först.",
+      "step.clean.bullet.b1": "**Stäng av den**, låt den **svalna helt** och ta sedan av munstycket.",
       "step.clean.bullet.b2": "Doppa en **bomullspinne** i **isopropylalkohol (ISO)** och krama ur överskottet.",
       "step.clean.bullet.b3": "Torka runt **silikoninsatsen**, över **silen** samt ovanför och **inuti värmekammaren**.",
       "step.clean.bullet.b4": "Vid hartsavlagringar tar du ur **filtersilen** och den **spiralformade luftvägen i keramik** och blötlägger dem i ISO.",
@@ -916,7 +930,9 @@
       "video.v1.title": "Så använder du Dash+",
       "video.v2.title": "Så rengör du Dash+",
       "faq.f6.question": "Hur ändrar jag inställningarna?",
-      "faq.f6.answer": "Tryck fem gånger på strömknappen när enheten är på för att öppna inställningsmenyn. Tryck på Vänster eller Höger för att växla mellan sessionstimer, temperaturenhet (°F/°C), ljusstyrka och haptik (vibration), och tryck sedan på strömknappen för att bekräfta."
+      "faq.f6.answer": "Tryck fem gånger på strömknappen när enheten är på för att öppna inställningsmenyn. Tryck på Vänster eller Höger för att växla mellan sessionstimer, temperaturenhet (°F/°C), ljusstyrka och haptik (vibration), och tryck sedan på strömknappen för att bekräfta.",
+      "faq.f7.question": "Hur länge räcker batteriet?",
+      "faq.f7.answer": "En full laddning räcker till cirka 40 minuters uppvärmning. Laddningen tar ungefär 1 timme."
     }
   },
   "PL": {
@@ -988,7 +1004,7 @@
       "step.draw.note": "**Po sesji:** odczekaj, aż urządzenie ostygnie, a następnie zdejmij ustnik i wyczyść szczoteczką komorę oraz sitko filtrujące ustnika. Regularne czyszczenie zapewnia najlepszy smak i przepływ powietrza.",
       "step.clean.title": "Czyszczenie",
       "step.clean.imageAlt": "Dash+ ze zdjętym magnetycznym ustnikiem, gotowy do czyszczenia",
-      "step.clean.bullet.b1": "**Wyłącz urządzenie** i najpierw odczekaj, aż **całkowicie ostygnie**.",
+      "step.clean.bullet.b1": "**Wyłącz urządzenie**, odczekaj, aż **całkowicie ostygnie**, a następnie zdejmij ustnik.",
       "step.clean.bullet.b2": "Zanurz **patyczek higieniczny** w **alkoholu izopropylowym (ISO)** i wyciśnij nadmiar.",
       "step.clean.bullet.b3": "Przetrzyj patyczkiem okolice **silikonowego wkładu**, **sitko**, miejsce nad **komorą grzewczą i jej wnętrze**.",
       "step.clean.bullet.b4": "W przypadku osadów żywicy wyjmij **sitko filtrujące** i **spiralny ceramiczny kanał powietrzny**, a następnie namocz je w ISO.",
@@ -1031,7 +1047,9 @@
       "video.v1.title": "Jak używać Dash+",
       "video.v2.title": "Jak czyścić Dash+",
       "faq.f6.question": "Jak zmienić ustawienia?",
-      "faq.f6.answer": "Gdy urządzenie jest włączone, naciśnij pięć razy przycisk zasilania, aby otworzyć menu ustawień. Naciskaj lewy lub prawy przycisk, aby przechodzić między czasem sesji, jednostką temperatury (°F/°C), jasnością i wibracjami, a następnie naciśnij przycisk zasilania, aby potwierdzić."
+      "faq.f6.answer": "Gdy urządzenie jest włączone, naciśnij pięć razy przycisk zasilania, aby otworzyć menu ustawień. Naciskaj lewy lub prawy przycisk, aby przechodzić między czasem sesji, jednostką temperatury (°F/°C), jasnością i wibracjami, a następnie naciśnij przycisk zasilania, aby potwierdzić.",
+      "faq.f7.question": "Na jak długo wystarcza bateria?",
+      "faq.f7.answer": "Pełne naładowanie wystarcza na około 40 minut grzania. Ładowanie trwa około 1 godziny."
     }
   }
 }

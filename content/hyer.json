@@ -39,7 +39,7 @@
       "bullets": [
         {
           "id": "b1",
-          "text": "Insert the **glass adapter end** of the Hyer housing into the **14mm female joint** of your glass rig."
+          "text": "Insert the **glass adapter end** of the Hyer housing into the **14 mm female joint** of your glass rig."
         },
         {
           "id": "b2",
@@ -47,13 +47,13 @@
         },
         {
           "id": "b3",
-          "text": "Place the **tank cap** on top. Thread your dab tool into the side hole for easy access."
+          "text": "Make sure the **tank is screwed in** all the way, then place the **tank cap** on top. Thread your dab tool into the side hole for easy access."
         }
       ],
       "press": [],
       "note": {
         "type": "tip",
-        "text": "**14mm male glass adapter** is included. Other adapter sizes sold separately."
+        "text": "**14 mm male glass adapter** is included. Other adapter sizes sold separately."
       },
       "helpWidget": false
     },
@@ -99,7 +99,7 @@
             "label": "Hold"
           },
           "action": "Session timer",
-          "sub": "Hold both buttons 2s · 15 / 30 / 45 / 60 / 75 sec"
+          "sub": "Hold Left + Right 2s · 15 / 30 / 45 / 60 / 75 sec"
         },
         {
           "id": "p4",
@@ -226,7 +226,7 @@
     {
       "id": "glass-connection",
       "label": "Glass connection",
-      "value": "14mm male adapter (included)"
+      "value": "14 mm male adapter (included)"
     },
     {
       "id": "warranty",

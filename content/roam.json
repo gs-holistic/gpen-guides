@@ -189,7 +189,7 @@
       "bullets": [
         {
           "id": "b1",
-          "text": "Let it cool first. Use **cotton swabs and isopropyl alcohol** on the quartz tank, tank cover and silicone mouthpiece."
+          "text": "Let it cool for **at least 5 minutes** first. Use **cotton swabs and isopropyl alcohol** on the quartz tank, tank cover and silicone mouthpiece."
         },
         {
           "id": "b2",
@@ -205,7 +205,10 @@
         }
       ],
       "press": [],
-      "note": null,
+      "note": {
+        "type": "warning",
+        "text": "**Never soak the battery** in alcohol or any liquid."
+      },
       "helpWidget": false
     }
   ],

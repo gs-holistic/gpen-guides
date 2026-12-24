@@ -89,6 +89,8 @@
 @supports (height:100dvh){ .vm-frame{max-width:min(860px, calc((100dvh - 120px) * 16 / 9))} }
 .vm-close{width:40px; height:40px; top:-48px}
 .vm-player iframe{display:block}
+/* iOS 14 has no aspect-ratio: without this the video plays 150px tall */
+@supports not (aspect-ratio:1){ .vm-player{position:relative; padding-top:56.25%} .vm-player iframe{position:absolute; top:0; left:0} }
 
 /* ---------- product switcher sheet ---------- */
 .sheet:focus{outline:none}

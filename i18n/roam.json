@@ -72,7 +72,7 @@
       "step.heat-draw.press.p4.badge": "Hold",
       "step.clean.title": "Clean",
       "step.clean.imageAlt": "G Pen Roam quartz tank",
-      "step.clean.bullet.b1": "Let it cool first. Use **cotton swabs and isopropyl alcohol** on the quartz tank, tank cover and silicone mouthpiece.",
+      "step.clean.bullet.b1": "Let it cool for **at least 5 minutes** first. Use **cotton swabs and isopropyl alcohol** on the quartz tank, tank cover and silicone mouthpiece.",
       "step.clean.bullet.b2": "The **silicone airflow strip** at the back of the battery comes off so you can clean it separately.",
       "step.clean.bullet.b3": "When you put the quartz tank back, line up the **tab on its bottom** with the notch in the tank cover.",
       "specs.type.label": "Type",
@@ -113,7 +113,8 @@
       "faq.f7.answer": "A flashing empty battery on the screen means it needs a charge. If it's charged, let it cool for at least 5 minutes, then take out the tank and tank cover. Line up the tab on the bottom of the tank with the notch in the cover so it sits flat, and put them back with the tab facing the mouthpiece and the front of the cover flush with the battery. If it still won't heat, contact G Pen support.",
       "step.clean.bullet.b4": "Let every part **dry completely** before you put it back together and heat it.",
       "faq.f8.question": "Device won't turn on",
-      "faq.f8.answer": "Press the power button on the front of the battery five times quickly. If nothing happens, charge it with a Micro USB cable and try again. If it still won't turn on after a full charge, contact G Pen support."
+      "faq.f8.answer": "Press the power button on the front of the battery five times quickly. If nothing happens, charge it with a Micro USB cable and try again. If it still won't turn on after a full charge, contact G Pen support.",
+      "step.clean.note": "**Never soak the battery** in alcohol or any liquid."
     }
   },
   "ES": {
@@ -189,7 +190,7 @@
       "step.heat-draw.press.p4.badge": "Mantén",
       "step.clean.title": "Limpia",
       "step.clean.imageAlt": "Tanque de cuarzo del G Pen Roam",
-      "step.clean.bullet.b1": "Primero deja que se enfríe. Usa **hisopos de algodón y alcohol isopropílico** en el tanque de cuarzo, la tapa del tanque y la boquilla de silicona.",
+      "step.clean.bullet.b1": "Primero deja que se enfríe **al menos 5 minutos**. Usa **hisopos de algodón y alcohol isopropílico** en el tanque de cuarzo, la tapa del tanque y la boquilla de silicona.",
       "step.clean.bullet.b2": "La **tira de silicona para el flujo de aire** de la parte trasera de la batería se puede quitar para limpiarla por separado.",
       "step.clean.bullet.b3": "Al volver a colocar el tanque de cuarzo, alinea la **pestaña de su base** con la muesca de la tapa del tanque.",
       "specs.type.label": "Tipo",
@@ -230,7 +231,8 @@
       "faq.f7.answer": "Si en la pantalla parpadea una batería vacía, necesita carga. Si está cargado, deja que se enfríe al menos 5 minutos y luego saca el tanque y la tapa del tanque. Alinea la pestaña de la base del tanque con la muesca de la tapa para que el tanque quede plano, y vuelve a colocarlos con la pestaña hacia la boquilla y el frente de la tapa al ras de la batería. Si sigue sin calentar, comunícate con el soporte de G Pen.",
       "step.clean.bullet.b4": "Deja que todas las piezas se **sequen por completo** antes de volver a armar el dispositivo y calentarlo.",
       "faq.f8.question": "El dispositivo no enciende",
-      "faq.f8.answer": "Presiona cinco veces rápidamente el botón de encendido, en la parte frontal de la batería. Si no pasa nada, carga el Roam con un cable Micro USB e inténtalo de nuevo. Si sigue sin encender después de una carga completa, comunícate con el soporte de G Pen."
+      "faq.f8.answer": "Presiona cinco veces rápidamente el botón de encendido, en la parte frontal de la batería. Si no pasa nada, carga el Roam con un cable Micro USB e inténtalo de nuevo. Si sigue sin encender después de una carga completa, comunícate con el soporte de G Pen.",
+      "step.clean.note": "**Nunca sumerjas la batería** en alcohol ni en ningún otro líquido."
     }
   },
   "DE": {
@@ -306,7 +308,7 @@
       "step.heat-draw.press.p4.badge": "Halten",
       "step.clean.title": "Reinigen",
       "step.clean.imageAlt": "Quarztank des G Pen Roam",
-      "step.clean.bullet.b1": "Lass das Gerät zuerst abkühlen. Reinige Quarztank, Tankabdeckung und Silikon-Mundstück mit **Wattestäbchen und Isopropylalkohol**.",
+      "step.clean.bullet.b1": "Lass das Gerät zuerst **mindestens 5 Minuten** abkühlen. Reinige Quarztank, Tankabdeckung und Silikon-Mundstück mit **Wattestäbchen und Isopropylalkohol**.",
       "step.clean.bullet.b2": "Der **Silikon-Luftstromstreifen** an der Rückseite des Akkus lässt sich abnehmen, damit du ihn separat reinigen kannst.",
       "step.clean.bullet.b3": "Wenn du den Quarztank wieder einsetzt, richte die **Lasche an seiner Unterseite** an der Aussparung in der Tankabdeckung aus.",
       "specs.type.label": "Typ",
@@ -347,7 +349,8 @@
       "faq.f7.answer": "Blinkt auf dem Display ein leeres Akkusymbol, muss das Gerät geladen werden. Ist es geladen, lass es mindestens 5 Minuten abkühlen und nimm dann Tank und Tankabdeckung heraus. Richte die Lasche an der Unterseite des Tanks an der Aussparung in der Abdeckung aus, sodass der Tank flach aufliegt. Setze beides so wieder ein, dass die Lasche zum Mundstück zeigt und die Vorderseite der Abdeckung bündig mit dem Akku abschließt. Heizt es immer noch nicht, wende dich an den G Pen Support.",
       "step.clean.bullet.b4": "Lass jedes Teil **vollständig trocknen**, bevor du das Gerät wieder zusammensetzt und erhitzt.",
       "faq.f8.question": "Das Gerät lässt sich nicht einschalten",
-      "faq.f8.answer": "Drücke die Ein-/Aus-Taste an der Vorderseite des Akkus fünfmal schnell hintereinander. Passiert nichts, lade das Gerät mit einem Micro-USB-Kabel auf und versuche es erneut. Lässt es sich auch vollständig geladen nicht einschalten, wende dich an den G Pen Support."
+      "faq.f8.answer": "Drücke die Ein-/Aus-Taste an der Vorderseite des Akkus fünfmal schnell hintereinander. Passiert nichts, lade das Gerät mit einem Micro-USB-Kabel auf und versuche es erneut. Lässt es sich auch vollständig geladen nicht einschalten, wende dich an den G Pen Support.",
+      "step.clean.note": "**Tauche den Akku niemals** in Alkohol oder andere Flüssigkeiten."
     }
   },
   "IT": {
@@ -423,7 +426,7 @@
       "step.heat-draw.press.p4.badge": "Tieni",
       "step.clean.title": "Pulisci",
       "step.clean.imageAlt": "Serbatoio in quarzo del G Pen Roam",
-      "step.clean.bullet.b1": "Prima lascialo raffreddare. Usa **cotton fioc e alcol isopropilico** sul serbatoio in quarzo, sul coperchio del serbatoio e sul bocchino in silicone.",
+      "step.clean.bullet.b1": "Prima lascialo raffreddare per **almeno 5 minuti**. Usa **cotton fioc e alcol isopropilico** sul serbatoio in quarzo, sul coperchio del serbatoio e sul bocchino in silicone.",
       "step.clean.bullet.b2": "La **striscia in silicone per il flusso d'aria** sul retro della batteria si rimuove, così puoi pulirla separatamente.",
       "step.clean.bullet.b3": "Quando rimetti il serbatoio in quarzo, allinea la **linguetta sul fondo** con l'incavo nel coperchio del serbatoio.",
       "specs.type.label": "Tipo",
@@ -464,7 +467,8 @@
       "faq.f7.answer": "Se sul display lampeggia una batteria vuota, il dispositivo è da ricaricare. Se è carico, lascialo raffreddare per almeno 5 minuti, poi togli il serbatoio e il suo coperchio. Allinea la linguetta sul fondo del serbatoio con l'incavo nel coperchio, in modo che il serbatoio poggi in piano, poi rimettili a posto con la linguetta rivolta verso il bocchino e la parte anteriore del coperchio a filo con la batteria. Se continua a non riscaldarsi, contatta l'assistenza G Pen.",
       "step.clean.bullet.b4": "Lascia **asciugare completamente** tutti i pezzi prima di rimontare il dispositivo e riscaldarlo.",
       "faq.f8.question": "Il dispositivo non si accende",
-      "faq.f8.answer": "Premi cinque volte rapidamente il pulsante di accensione sulla parte anteriore della batteria. Se non succede nulla, ricarica il dispositivo con un cavo Micro USB e riprova. Se continua a non accendersi dopo una ricarica completa, contatta l'assistenza G Pen."
+      "faq.f8.answer": "Premi cinque volte rapidamente il pulsante di accensione sulla parte anteriore della batteria. Se non succede nulla, ricarica il dispositivo con un cavo Micro USB e riprova. Se continua a non accendersi dopo una ricarica completa, contatta l'assistenza G Pen.",
+      "step.clean.note": "**Non immergere mai la batteria** in alcol o in altri liquidi."
     }
   },
   "FR": {
@@ -540,7 +544,7 @@
       "step.heat-draw.press.p4.badge": "Maintenir",
       "step.clean.title": "Nettoyer",
       "step.clean.imageAlt": "Réservoir en quartz du G Pen Roam",
-      "step.clean.bullet.b1": "Laissez-le d'abord refroidir. Utilisez des **cotons-tiges et de l'alcool isopropylique** sur le réservoir en quartz, le capuchon du réservoir et l'embout en silicone.",
+      "step.clean.bullet.b1": "Laissez-le d'abord refroidir **au moins 5 minutes**. Utilisez des **cotons-tiges et de l'alcool isopropylique** sur le réservoir en quartz, le capuchon du réservoir et l'embout en silicone.",
       "step.clean.bullet.b2": "La **bande de flux d'air en silicone** à l'arrière de la batterie se retire pour être nettoyée séparément.",
       "step.clean.bullet.b3": "Lorsque vous remettez le réservoir en quartz en place, alignez l'**ergot situé en dessous** avec l'encoche du capuchon du réservoir.",
       "specs.type.label": "Type",
@@ -581,7 +585,8 @@
       "faq.f7.answer": "Si une batterie vide clignote à l'écran, il faut recharger l'appareil. S'il est chargé, laissez-le refroidir au moins 5 minutes, puis retirez le réservoir et son capuchon. Alignez l'ergot situé sous le réservoir avec l'encoche du capuchon pour que le réservoir repose bien à plat, puis remettez-les en place avec l'ergot du côté de l'embout et l'avant du capuchon au ras de la batterie. S'il ne chauffe toujours pas, contactez l'assistance G Pen.",
       "step.clean.bullet.b4": "Laissez toutes les pièces **sécher complètement** avant de remonter l'appareil et de le faire chauffer.",
       "faq.f8.question": "L'appareil ne s'allume pas",
-      "faq.f8.answer": "Appuyez rapidement cinq fois sur le bouton d'alimentation, à l'avant de la batterie. Si rien ne se passe, rechargez l'appareil avec un câble Micro USB et réessayez. S'il ne s'allume toujours pas après une charge complète, contactez l'assistance G Pen."
+      "faq.f8.answer": "Appuyez rapidement cinq fois sur le bouton d'alimentation, à l'avant de la batterie. Si rien ne se passe, rechargez l'appareil avec un câble Micro USB et réessayez. S'il ne s'allume toujours pas après une charge complète, contactez l'assistance G Pen.",
+      "step.clean.note": "**Ne trempez jamais la batterie** dans de l'alcool ni dans aucun autre liquide."
     }
   },
   "PT": {
@@ -657,7 +662,7 @@
       "step.heat-draw.press.p4.badge": "Segure",
       "step.clean.title": "Limpar",
       "step.clean.imageAlt": "Tanque de quartzo do G Pen Roam",
-      "step.clean.bullet.b1": "Deixe esfriar primeiro. Use **cotonetes e álcool isopropílico** no tanque de quartzo, na tampa do tanque e no bocal de silicone.",
+      "step.clean.bullet.b1": "Deixe esfriar por **pelo menos 5 minutos** primeiro. Use **cotonetes e álcool isopropílico** no tanque de quartzo, na tampa do tanque e no bocal de silicone.",
       "step.clean.bullet.b2": "A **tira de silicone para fluxo de ar** na parte traseira da bateria é removível, para que você possa limpá-la separadamente.",
       "step.clean.bullet.b3": "Ao recolocar o tanque de quartzo, alinhe a **lingueta na parte inferior dele** com o entalhe da tampa do tanque.",
       "specs.type.label": "Tipo",
@@ -698,7 +703,8 @@
       "faq.f7.answer": "Uma bateria vazia piscando no visor significa que ele precisa ser carregado. Se estiver carregado, deixe esfriar por pelo menos 5 minutos e depois retire o tanque e a tampa do tanque. Alinhe a lingueta da parte inferior do tanque com o entalhe da tampa, para que o tanque fique plano, e recoloque-os com a lingueta voltada para o bocal e a frente da tampa rente à bateria. Se ainda não aquecer, entre em contato com o suporte da G Pen.",
       "step.clean.bullet.b4": "Deixe todas as peças **secarem completamente** antes de montar o dispositivo de novo e aquecê-lo.",
       "faq.f8.question": "O dispositivo não liga",
-      "faq.f8.answer": "Pressione cinco vezes rapidamente o botão liga/desliga, na parte frontal da bateria. Se nada acontecer, carregue o Roam com um cabo Micro USB e tente novamente. Se ainda não ligar depois de uma carga completa, entre em contato com o suporte da G Pen."
+      "faq.f8.answer": "Pressione cinco vezes rapidamente o botão liga/desliga, na parte frontal da bateria. Se nada acontecer, carregue o Roam com um cabo Micro USB e tente novamente. Se ainda não ligar depois de uma carga completa, entre em contato com o suporte da G Pen.",
+      "step.clean.note": "**Nunca mergulhe a bateria** em álcool ou em qualquer outro líquido."
     }
   },
   "SV": {
@@ -774,7 +780,7 @@
       "step.heat-draw.press.p4.badge": "Håll",
       "step.clean.title": "Rengör",
       "step.clean.imageAlt": "Kvartstanken till G Pen Roam",
-      "step.clean.bullet.b1": "Låt den svalna först. Använd **bomullspinnar och isopropylalkohol** på kvartstanken, tanklocket och silikonmunstycket.",
+      "step.clean.bullet.b1": "Låt den först svalna i **minst 5 minuter**. Använd **bomullspinnar och isopropylalkohol** på kvartstanken, tanklocket och silikonmunstycket.",
       "step.clean.bullet.b2": "**Luftflödeslisten i silikon** på batteriets baksida kan tas av så att du kan rengöra den separat.",
       "step.clean.bullet.b3": "När du sätter tillbaka kvartstanken passar du in **fliken på dess undersida** mot urtaget i tanklocket.",
       "specs.type.label": "Typ",
@@ -815,7 +821,8 @@
       "faq.f7.answer": "Om en tom batterisymbol blinkar på displayen behöver enheten laddas. Om den är laddad låter du den svalna i minst 5 minuter och tar sedan ut tanken och tanklocket. Passa in fliken på tankens undersida mot urtaget i tanklocket så att tanken ligger plant. Sätt sedan tillbaka dem med fliken mot munstycket och tanklockets framsida kant i kant med batteriet. Om den fortfarande inte värmer kontaktar du G Pen-supporten.",
       "step.clean.bullet.b4": "Låt varje del **torka helt** innan du sätter ihop enheten igen och värmer den.",
       "faq.f8.question": "Enheten går inte att slå på",
-      "faq.f8.answer": "Tryck snabbt fem gånger på strömknappen på framsidan av batteriet. Om inget händer laddar du enheten med en Micro USB-kabel och försöker igen. Om den fortfarande inte går att slå på när den är fulladdad kontaktar du G Pen-supporten."
+      "faq.f8.answer": "Tryck snabbt fem gånger på strömknappen på framsidan av batteriet. Om inget händer laddar du enheten med en Micro USB-kabel och försöker igen. Om den fortfarande inte går att slå på när den är fulladdad kontaktar du G Pen-supporten.",
+      "step.clean.note": "**Blötlägg aldrig batteriet** i alkohol eller annan vätska."
     }
   },
   "PL": {
@@ -891,7 +898,7 @@
       "step.heat-draw.press.p4.badge": "Trzymaj",
       "step.clean.title": "Czyszczenie",
       "step.clean.imageAlt": "Kwarcowy zbiornik G Pen Roam",
-      "step.clean.bullet.b1": "Najpierw odczekaj, aż urządzenie ostygnie. Kwarcowy zbiornik, pokrywkę zbiornika i silikonowy ustnik czyść **patyczkami higienicznymi i alkoholem izopropylowym**.",
+      "step.clean.bullet.b1": "Najpierw odczekaj **co najmniej 5 minut**, aż urządzenie ostygnie. Kwarcowy zbiornik, pokrywkę zbiornika i silikonowy ustnik czyść **patyczkami higienicznymi i alkoholem izopropylowym**.",
       "step.clean.bullet.b2": "**Silikonowy pasek przepływu powietrza** z tyłu baterii można zdjąć i wyczyścić osobno.",
       "step.clean.bullet.b3": "Zakładając z powrotem kwarcowy zbiornik, dopasuj **wypustkę na jego spodzie** do wgłębienia w pokrywce zbiornika.",
       "specs.type.label": "Typ",
@@ -932,7 +939,8 @@
       "faq.f7.answer": "Migający symbol pustej baterii na wyświetlaczu oznacza, że urządzenie wymaga naładowania. Jeśli jest naładowane, odczekaj co najmniej 5 minut, aż ostygnie, a następnie wyjmij zbiornik i pokrywkę zbiornika. Dopasuj wypustkę na spodzie zbiornika do wgłębienia w pokrywce, aby zbiornik leżał płasko, i włóż je z powrotem wypustką w stronę ustnika, tak aby przód pokrywki zrównał się z baterią. Jeśli urządzenie nadal nie grzeje, skontaktuj się z pomocą techniczną G Pen.",
       "step.clean.bullet.b4": "Zanim złożysz urządzenie i zaczniesz grzać, odczekaj, aż każda część **całkowicie wyschnie**.",
       "faq.f8.question": "Urządzenie nie chce się włączyć",
-      "faq.f8.answer": "Naciśnij szybko pięć razy przycisk zasilania z przodu baterii. Jeśli nic się nie dzieje, naładuj urządzenie kablem Micro USB i spróbuj ponownie. Jeśli po pełnym naładowaniu nadal się nie włącza, skontaktuj się z pomocą techniczną G Pen."
+      "faq.f8.answer": "Naciśnij szybko pięć razy przycisk zasilania z przodu baterii. Jeśli nic się nie dzieje, naładuj urządzenie kablem Micro USB i spróbuj ponownie. Jeśli po pełnym naładowaniu nadal się nie włącza, skontaktuj się z pomocą techniczną G Pen.",
+      "step.clean.note": "**Nigdy nie zanurzaj baterii** w alkoholu ani w żadnym innym płynie."
     }
   },
   "DA": {
@@ -1008,7 +1016,7 @@
       "step.heat-draw.press.p4.badge": "Hold",
       "step.clean.title": "Rengør",
       "step.clean.imageAlt": "Kvartstanken til G Pen Roam",
-      "step.clean.bullet.b1": "Lad den køle af først. Brug **vatpinde og isopropylalkohol** på kvartstanken, tankdækslet og silikonemundstykket.",
+      "step.clean.bullet.b1": "Lad den først køle af i **mindst 5 minutter**. Brug **vatpinde og isopropylalkohol** på kvartstanken, tankdækslet og silikonemundstykket.",
       "step.clean.bullet.b2": "**Luftstrømslisten i silikone** bag på batteriet kan tages af, så du kan rengøre den separat.",
       "step.clean.bullet.b3": "Når du sætter kvartstanken på plads igen, skal **tappen i bunden af den** flugte med fordybningen i tankdækslet.",
       "specs.type.label": "Type",
@@ -1049,7 +1057,8 @@
       "faq.f7.answer": "Et tomt batteri, der blinker på displayet, betyder, at enheden skal oplades. Hvis den er opladet, så lad den køle af i mindst 5 minutter, og tag derefter tanken og tankdækslet ud. Få tappen i bunden af tanken til at flugte med fordybningen i dækslet, så tanken ligger plant, og sæt dem i igen, så tappen vender mod mundstykket, og forsiden af dækslet flugter med batteriet. Hvis den stadig ikke varmer op, så kontakt G Pen-support.",
       "step.clean.bullet.b4": "Lad hver del **tørre helt**, før du samler enheden igen og varmer den op.",
       "faq.f8.question": "Enheden vil ikke tænde",
-      "faq.f8.answer": "Tryk hurtigt fem gange på tænd/sluk-knappen på forsiden af batteriet. Hvis der ikke sker noget, så oplad enheden med et Micro USB-kabel, og prøv igen. Hvis den stadig ikke vil tænde efter en fuld opladning, så kontakt G Pen-support."
+      "faq.f8.answer": "Tryk hurtigt fem gange på tænd/sluk-knappen på forsiden af batteriet. Hvis der ikke sker noget, så oplad enheden med et Micro USB-kabel, og prøv igen. Hvis den stadig ikke vil tænde efter en fuld opladning, så kontakt G Pen-support.",
+      "step.clean.note": "**Læg aldrig batteriet i blød** i alkohol eller anden væske."
     }
   }
 }

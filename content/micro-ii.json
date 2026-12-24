@@ -118,7 +118,7 @@
       ],
       "note": {
         "type": "tip",
-        "text": "Lower temperatures preserve flavor terpenes. Higher temperatures produce bigger, more intense vapor. **Airflow:** use the slider on the side opposite the display."
+        "text": "Lower temperatures preserve flavor and terpenes. Higher temperatures produce bigger, more intense vapor. **Airflow:** use the slider on the side opposite the display."
       },
       "helpWidget": false
     },
@@ -164,7 +164,7 @@
       "bullets": [
         {
           "id": "b1",
-          "text": "**G logo flashing** = the tank (the part with the ceramic chamber, under the mouthpiece) isn't screwed onto the battery all the way, or the battery is dead. Screw the tank in firmly; if it keeps flashing, charge the device."
+          "text": "**G logo flashing** = the tank (the part with the ceramic chamber, under the mouthpiece) isn't screwed onto the battery all the way, or the battery is dead. Let the device cool, remove the mouthpiece and screw the tank in firmly. If it keeps flashing, charge the device."
         }
       ],
       "press": [],
@@ -290,7 +290,7 @@
     {
       "id": "f1",
       "question": "Nothing happens when I press the button",
-      "answer": "Press the button five times quickly to turn the device on. The LED will light up when it is powered on. If it still doesn't respond, charge the device first."
+      "answer": "Press the button five times quickly to turn the device on. The LED will light up when it is powered on. If it still doesn't respond, charge the device and try again."
     },
     {
       "id": "f2",

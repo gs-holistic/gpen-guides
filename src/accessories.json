@@ -136,14 +136,14 @@
     },
     {
       "handle": "g-pen-hyer-10mm-male-glass-adapter",
-      "name": "10mm Male Glass Adapter",
-      "note": "Borosilicate glass adapter that fits any 10mm female joint.",
+      "name": "10 mm Male Glass Adapter",
+      "note": "Borosilicate glass adapter that fits any 10 mm female joint.",
       "image": "upgrades/g-pen-hyer-10mm-male-glass-adapter.jpg"
     },
     {
       "handle": "g-pen-hyer-18mm-male-glass-adapter",
-      "name": "18mm Male Glass Adapter",
-      "note": "Borosilicate glass adapter that fits any 18mm female joint.",
+      "name": "18 mm Male Glass Adapter",
+      "note": "Borosilicate glass adapter that fits any 18 mm female joint.",
       "image": "upgrades/g-pen-hyer-18mm-male-glass-adapter.jpg"
     }
   ],
@@ -223,7 +223,7 @@
     {
       "handle": "g-pen-dash-ii-vaporizer",
       "name": "G Pen Dash II",
-      "note": "Pocket-sized dry herb vaporizer with faster heat-up, improved airflow, and refined temperature control.",
+      "note": "Pocket-sized dry herb vaporizer that heats up in about 30 seconds, with precise temperature control.",
       "image": "upgrades/g-pen-dash-ii-vaporizer.png"
     },
     {

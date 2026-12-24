@@ -37,7 +37,7 @@ hosted `/<product>/` page.
 ship on packaging a path can never move. The site is live at **help.gpen.com**; how it
 is wired, for reference:
 
-1. DNS (GoDaddy, gpen.com): CNAME record `help` → `gs-holistic.github.io`.
+1. DNS: CNAME record `help` → `gs-holistic.github.io`.
 2. `BASE_URL = "https://help.gpen.com/"` in `build.py` (canonical links, share previews,
    sitemap and the offline copies all hang off it) and the `CNAME` file at the repo root.
 3. Settings → Pages → Custom domain `help.gpen.com`, "Enforce HTTPS" on.
@@ -232,11 +232,9 @@ Elite II, Micro+, Hyer, Connect and Roam are `"legacy": True` in `PRODUCTS`: pub
 the home page's "Legacy products" fold and under each group's "Legacy products" heading on
 /identify/. Their facts were confirmed by the team on 2026-10-01 (every warranty is at most
 2 years; Elite II has + / − buttons, no session countdown, vibrates twice). The Micro+ and
-Hyer specs still show the package's size and weight, labeled as such, because the "device"
-figures the team sent matched the package exactly.
+Hyer specs show the package's size and weight, labeled as such.
 
-The Roam guide (2026-10-01) was written from the Jan 2023 instruction insert
-(manual: 600-800°F; gpen.com's product page says 400-800°F+, flagged for review), with step
+The Roam guide (2026-10-01) was written from the Jan 2023 instruction insert (600-800°F), with step
 photos composed from the gpen.com product images, SKU/UPC/parts from the store. No videos.
 A product flagged hidden keeps its source (template, content, translations, images) but
 isn't built, listed or linked; to publish one, set `hidden` to `False` and run `build.py`.
@@ -245,7 +243,7 @@ isn't built, listed or linked; to publish one, set `hidden` to `False` and run `
 
 Product copy, specs, SKU/UPC and manual PDFs come from the brand asset portal
 (<https://assets.gpen.com>, whose `assets/data/*.js` files hold the full data) and
-the print manuals on the Grenco drive (`GPEN/Packaging/<product>/Manual/`). The
+the print manuals. The
 Register button goes to `gpen.com/pages/register`, or to the Canada or EU store's page
 (see "Store region" above).
 

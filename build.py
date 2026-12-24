@@ -134,7 +134,7 @@ PRODUCTS = {
         "shop_button": ("Shop dry herb vaporizers", "https://gpen.com/collections/dry-herb-vaporizers",
                         {"ca": "https://gpen.com/collections/vaporizers/dry-herb-vaporizers",
                          "eu": "https://gpen.com/collections/vaporizers/dry-herb-vaporizers"}),
-        "register": False,  # no warranty, so nothing to register (Tim, 2026-09-30)
+        "register": False,  # no warranty, so nothing to register
     },
     "elite-ii": {
         "template": "elite-ii.template.html",
@@ -420,6 +420,10 @@ def core_head(prefix: str, offline: bool, canonical: str, title: str, desc: str,
             "var n=(navigator.language||'').slice(0,2).toUpperCase(),L=(s==='EN'||F[s])?s:(F[n]?n:'EN'),"
             "t=(performance.getEntriesByType&&performance.getEntriesByType('navigation')[0]||{}).type;"
             "if(L!=='EN'&&t!=='back_forward'){var q=location.search.replace(/([?&])lang=[a-z]{2}\\b&?/i,'$1').replace(/[?&]$/,'');"
+            # the next page sees this site as the referrer, so remember the store they came from now
+            "var r=document.referrer.match(/^https:\\/\\/(?:(ca|eu|www)\\.)?gpen\\.com(?:\\/|$)/i);"
+            "if(r&&!/[?&]store=/i.test(q)){r=/^(ca|eu)$/i.test(r[1])?r[1].toLowerCase():'us';"
+            "try{localStorage.setItem('gpen-store',r)}catch(e){q+=(q?'&':'?')+'store='+r}}"
             "location.replace('/'+F[L]+'/%s'+q+location.hash)}}catch(e){}})();</script>" % (folders, lang_path))
     elif not translated:   # the 404 page and the offline copies still translate in place
         out += [
@@ -432,7 +436,9 @@ def core_head(prefix: str, offline: bool, canonical: str, title: str, desc: str,
         "if(L!=='EN')document.documentElement.classList.add('i18n-wait')}catch(e){}})();</script>",
         ]
     if not offline:
-        for f in ("lato-400-latin", "lato-700-latin", "kanit-800i-latin"):
+        # Polish letters sit in the latin-ext files; without a preload they'd miss the first paint
+        polish = ("lato-400-latin-ext", "lato-700-latin-ext") if canonical.startswith(f"{BASE_URL}pl/") else ()
+        for f in ("lato-400-latin", "lato-700-latin", "kanit-800i-latin", *polish):
             out.append(f'<link rel="preload" href="{asset}fonts/{f}.woff2" as="font" type="font/woff2" crossorigin>')
     out += [
         f'<link rel="icon" href="{asset}favicon.svg" type="image/svg+xml">',
@@ -649,10 +655,14 @@ def lang_switch_script(lang: str, path: str, here: str, save: bool = True) -> st
     # ?lang=en on the way to English, so the choice holds even where storage is blocked
     # (the English page would otherwise send the visitor back by their browser language)
     return ("<script>(function(){var P='%s',U=%s;%s"
-            "window._i18n=function(l){if(l===P||!U[l])return;try{localStorage.setItem('gpen-lang',l)}catch(e){}"
+            "window._i18n=function(l){if(!U[l])return;try{localStorage.setItem('gpen-lang',l)}catch(e){}if(l===P)return;"
             "location.href=U[l]+(l==='EN'?'?lang=en':'')+location.hash}})();</script>\n"
             % (lang, json.dumps(urls, separators=(",", ":")),
-               "try{localStorage.setItem('gpen-lang',P)}catch(e){}" if save else ""))
+               "try{localStorage.setItem('gpen-lang',P)}catch(e){}" if save else
+               # storage blocked: carry ?lang=en along, or the next guide opens in the browser's language
+               "if(P==='EN'&&/[?&]lang=en\\b/i.test(location.search)){try{localStorage.getItem('gpen-lang')}catch(e){"
+               "[].forEach.call(document.querySelectorAll('a[href]'),function(a){"
+               "if(a.host===location.host&&a.getAttribute('href')[0]!=='#'&&!a.search)a.search='?lang=en'})}}"))
 
 
 def localize_content(content: dict, leaf: dict) -> dict:
@@ -878,7 +888,7 @@ def build_llms_files() -> None:
                 how = "left/right" if p["badge"]["kind"] == "arrows" else badge_text(p["badge"])
                 full.append(f"    - {plain(p['action'])} ({how})" + (f": {plain(p['sub'])}" if p.get("sub") else ""))
             if s.get("note"):
-                full.append(f"    - Note: {plain(s['note']['text'])}")
+                full.append(f"    - Note: {re.sub(r'^Tip: ', '', plain(s['note']['text']))}")
         for a in content.get("attachments", []):
             full.append(f"- Attachment, **{plain(a['title'])}**: " + " ".join(plain(b["text"]) for b in a.get("bullets", [])))
         if content.get("specs"):
@@ -1484,7 +1494,7 @@ var f='',e=p[0]==='en';if(p.length&&has(F,p[0]))f=F[p.shift()];
 if(p[p.length-1]==='index')p.pop();
 if(p.length>1)return;
 var s=(p[0]||'').replace(/^g-?pen-?(?=.)/,''),t='';
-if(s==='register'){var r=/[?&]store=(ca|eu)\\b/.exec(location.search);r=r?r[1]:localStorage.getItem('gpen-store');
+if(s==='register'){var r=/[?&]store=(ca|eu)\\b/.exec(location.search);if(r)r=r[1];else try{r=localStorage.getItem('gpen-store')}catch(x){}
 location.replace(r==='ca'||r==='eu'?'https://'+r+'.gpen.com/register/':'https://gpen.com/pages/register');return}
 if(s){t=has(A,s)?A[s]:K.indexOf(s)>=0?s:'';if(!t)return}
 var u=(f?'/'+f:'')+'/'+(t?t+'/':'');var q=location.search;if(e&&!/[?&]lang=/.test(q))q+=(q?'&':'?')+'lang=en';

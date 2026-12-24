@@ -196,7 +196,7 @@
     {
       "id": "chamber",
       "label": "Chamber",
-      "value": "Ceramic"
+      "value": "Ceramic heating plate, quartz liner"
     },
     {
       "id": "heat-levels",

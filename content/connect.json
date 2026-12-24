@@ -49,7 +49,7 @@
       "press": [],
       "note": {
         "type": "tip",
-        "text": "**14mm male adapter** fits standard water pieces. Other adapter sizes available separately."
+        "text": "**14 mm male adapter** fits standard water pieces. Other adapter sizes available separately."
       },
       "helpWidget": false
     },
@@ -189,7 +189,7 @@
     {
       "id": "glass-connection",
       "label": "Glass connection",
-      "value": "14mm male adapter (included)"
+      "value": "14 mm male adapter (included)"
     },
     {
       "id": "warranty",
@@ -221,7 +221,7 @@
     {
       "id": "f1",
       "question": "Device won't turn on",
-      "answer": "Click the button 5 times quickly. Make sure the battery is attached to the side of the housing and the tank is screwed in all the way. If nothing happens, charge the device first."
+      "answer": "Click the button 5 times quickly. Make sure the battery is attached to the side of the housing and the tank is screwed in all the way. If nothing happens, charge the battery and try again."
     },
     {
       "id": "f2",

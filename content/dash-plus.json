@@ -159,7 +159,7 @@
       "bullets": [
         {
           "id": "b1",
-          "text": "**Power it off** and let it **cool completely** first."
+          "text": "**Power it off**, let it **cool completely**, then remove the mouthpiece."
         },
         {
           "id": "b2",
@@ -279,6 +279,11 @@
       "id": "f6",
       "question": "How do I change the settings?",
       "answer": "With the device on, press the power button five times to open the settings menu. Press Left or Right to move between session timer, temperature unit (°F/°C), brightness and haptics (vibration), then press the power button to confirm."
+    },
+    {
+      "id": "f7",
+      "question": "How long does the battery last?",
+      "answer": "A full charge gives about 40 minutes of heating. Charging takes about 1 hour."
     }
   ],
   "videos": [
