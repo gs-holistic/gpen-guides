@@ -39,7 +39,7 @@
       "step.fill-load.title": "Fill & Load",
       "step.fill-load.imageAlt": "G Pen Roam taken apart: glass tube, battery, tank cover and quartz tank",
       "step.fill-load.bullet.b1": "Gently pull the **battery** up and away from the mouthpiece, then pull the **mouthpiece** up off the **glass tube**. Fill the tube with water, no higher than the **etched water line**, and put it back together.",
-      "step.fill-load.bullet.b2": "Flip up the lid and place your concentrate in the **center of the quartz dish** with the included G Pen tool.",
+      "step.fill-load.bullet.b2": "Flip up the lid and place a small amount of concentrate, no bigger than a couple of grains of rice, in the **center of the quartz dish** with the included G Pen tool.",
       "step.fill-load.bullet.b3": "Close the lid, with the **tank cover** in place, before you heat.",
       "step.fill-load.note": "**Hot surface:** wait at least 5 minutes after heating before you handle the tank cover.",
       "step.set-temp.title": "Set Temperature",
@@ -74,7 +74,7 @@
       "step.clean.imageAlt": "G Pen Roam quartz tank",
       "step.clean.bullet.b1": "Let it cool first. Use **cotton swabs and isopropyl alcohol** on the quartz tank, tank cover and silicone mouthpiece.",
       "step.clean.bullet.b2": "The **silicone airflow strip** at the back of the battery comes off so you can clean it separately.",
-      "step.clean.bullet.b3": "When you put the quartz tank back, line up the **tab on its bottom** with the cavity in the tank cover.",
+      "step.clean.bullet.b3": "When you put the quartz tank back, line up the **tab on its bottom** with the notch in the tank cover.",
       "specs.type.label": "Type",
       "specs.type.value": "Portable E-Rig",
       "specs.battery.label": "Battery",
@@ -98,7 +98,7 @@
       "specs.upc.label": "UPC",
       "specs.upc.value": "811736022620",
       "faq.f1.question": "The screen shows an X",
-      "faq.f1.answer": "An X pointing up toward the heater means a short circuit or a connection problem. Check that the quartz tank is seated properly, then try again.",
+      "faq.f1.answer": "An X pointing up toward the heater means a short circuit or a connection problem. Let it cool for at least 5 minutes, check that the quartz tank is seated properly, then try again.",
       "faq.f2.question": "A hand symbol is on the screen",
       "faq.f2.answer": "The Roam has overheated. It stops heating until it's back to a safe temperature, then you can use it again.",
       "faq.f3.question": "How do I switch between °F and °C?",
@@ -108,9 +108,12 @@
       "faq.f5.question": "How long does a charge last?",
       "faq.f5.answer": "A full charge gives about 15 automatic heat sessions. Charging takes less than 90 minutes with a 1A charger, and the battery level shows on the LED screen.",
       "faq.f6.question": "Airflow feels blocked",
-      "faq.f6.answer": "Let it cool, then take out the quartz tank, the tank cover, the steel air path inside the lid and the silicone airflow strip. Soak all of these parts except the silicone strip in isopropyl alcohol (ISO) for at least an hour, and wipe the strip with a cotton swab and ISO. Let it all dry, put it back together and run it once on MAX to burn off any leftover alcohol. To prevent clogs, keep loads no bigger than a couple of grains of rice.",
+      "faq.f6.answer": "Wait at least 5 minutes after heating, then take out the quartz tank, the tank cover, the steel air path inside the lid and the silicone airflow strip. Soak all of these parts except the silicone strip in isopropyl alcohol (ISO) for at least an hour, and wipe the strip with a cotton swab and ISO. Let every part dry completely before you put it back together and heat it. To prevent clogs, keep loads no bigger than a couple of grains of rice.",
       "faq.f7.question": "It won't heat",
-      "faq.f7.answer": "A flashing empty battery on the screen means it needs a charge. If it's charged, take out the tank and tank cover, line up the tab on the bottom of the tank with the notch in the cover so it sits flat, and put them back with the tab facing the mouthpiece and the front of the cover flush with the battery. If it still won't heat, contact G Pen support."
+      "faq.f7.answer": "A flashing empty battery on the screen means it needs a charge. If it's charged, let it cool for at least 5 minutes, then take out the tank and tank cover. Line up the tab on the bottom of the tank with the notch in the cover so it sits flat, and put them back with the tab facing the mouthpiece and the front of the cover flush with the battery. If it still won't heat, contact G Pen support.",
+      "step.clean.bullet.b4": "Let every part **dry completely** before you put it back together and heat it.",
+      "faq.f8.question": "Device won't turn on",
+      "faq.f8.answer": "Press the power button on the front of the battery five times quickly. If nothing happens, charge it with a Micro USB cable and try again. If it still won't turn on after a full charge, contact G Pen support."
     }
   },
   "ES": {
@@ -153,7 +156,7 @@
       "step.fill-load.title": "Agua y concentrado",
       "step.fill-load.imageAlt": "G Pen Roam desarmado: tubo de vidrio, batería, tapa del tanque y tanque de cuarzo",
       "step.fill-load.bullet.b1": "Con cuidado, levanta la **batería** y sepárala de la boquilla; luego levanta la **boquilla** para sacarla del **tubo de vidrio**. Llena el tubo con agua, sin pasar la **línea de agua grabada**, y vuelve a armar todo.",
-      "step.fill-load.bullet.b2": "Levanta la tapa abatible y coloca tu concentrado en el **centro del plato de cuarzo** con la herramienta G Pen incluida.",
+      "step.fill-load.bullet.b2": "Levanta la tapa abatible y coloca una pequeña cantidad de concentrado, no más de un par de granos de arroz, en el **centro del plato de cuarzo** con la herramienta G Pen incluida.",
       "step.fill-load.bullet.b3": "Cierra la tapa abatible, con la **tapa del tanque** en su lugar, antes de calentar.",
       "step.fill-load.note": "**Superficie caliente:** espera al menos 5 minutos después de calentar antes de tocar la tapa del tanque.",
       "step.set-temp.title": "Ajusta la temperatura",
@@ -188,7 +191,7 @@
       "step.clean.imageAlt": "Tanque de cuarzo del G Pen Roam",
       "step.clean.bullet.b1": "Primero deja que se enfríe. Usa **hisopos de algodón y alcohol isopropílico** en el tanque de cuarzo, la tapa del tanque y la boquilla de silicona.",
       "step.clean.bullet.b2": "La **tira de silicona para el flujo de aire** de la parte trasera de la batería se puede quitar para limpiarla por separado.",
-      "step.clean.bullet.b3": "Al volver a colocar el tanque de cuarzo, alinea la **pestaña de su base** con la cavidad de la tapa del tanque.",
+      "step.clean.bullet.b3": "Al volver a colocar el tanque de cuarzo, alinea la **pestaña de su base** con la muesca de la tapa del tanque.",
       "specs.type.label": "Tipo",
       "specs.type.value": "E-rig portátil",
       "specs.battery.label": "Batería",
@@ -212,7 +215,7 @@
       "specs.upc.label": "UPC",
       "specs.upc.value": "811736022620",
       "faq.f1.question": "La pantalla muestra una X",
-      "faq.f1.answer": "Una X que apunta hacia arriba, hacia el elemento calefactor, indica un cortocircuito o un problema de conexión. Comprueba que el tanque de cuarzo esté bien colocado y vuelve a intentarlo.",
+      "faq.f1.answer": "Una X que apunta hacia arriba, hacia el elemento calefactor, indica un cortocircuito o un problema de conexión. Deja que se enfríe al menos 5 minutos, comprueba que el tanque de cuarzo esté bien colocado y vuelve a intentarlo.",
       "faq.f2.question": "Aparece un símbolo de mano en la pantalla",
       "faq.f2.answer": "El Roam se sobrecalentó. Deja de calentar hasta volver a una temperatura segura y luego puedes volver a usarlo.",
       "faq.f3.question": "¿Cómo cambio entre °F y °C?",
@@ -222,9 +225,12 @@
       "faq.f5.question": "¿Cuánto dura una carga?",
       "faq.f5.answer": "Una carga completa rinde unas 15 sesiones de calentamiento automático. La carga tarda menos de 90 minutos con un cargador de 1A, y el nivel de batería se muestra en la pantalla LED.",
       "faq.f6.question": "El flujo de aire se siente bloqueado",
-      "faq.f6.answer": "Deja que se enfríe y luego saca el tanque de cuarzo, la tapa del tanque, el conducto de aire de acero que va dentro de la tapa abatible y la tira de silicona para el flujo de aire. Remoja todas estas piezas, menos la tira de silicona, en alcohol isopropílico (ISO) durante al menos una hora, y limpia la tira con un hisopo de algodón e ISO. Deja secar todo, vuelve a armar el Roam y caliéntalo una vez en MAX para quemar cualquier resto de alcohol. Para evitar obstrucciones, no pongas más concentrado que el equivalente a un par de granos de arroz.",
+      "faq.f6.answer": "Espera al menos 5 minutos después de calentar y luego saca el tanque de cuarzo, la tapa del tanque, el conducto de aire de acero que va dentro de la tapa abatible y la tira de silicona para el flujo de aire. Remoja todas estas piezas, menos la tira de silicona, en alcohol isopropílico (ISO) durante al menos una hora, y limpia la tira con un hisopo de algodón e ISO. Deja que todas las piezas se sequen por completo antes de volver a armar el Roam y calentarlo. Para evitar obstrucciones, no pongas más concentrado que el equivalente a un par de granos de arroz.",
       "faq.f7.question": "El Roam no calienta",
-      "faq.f7.answer": "Si en la pantalla parpadea una batería vacía, necesita carga. Si está cargado, saca el tanque y la tapa del tanque, encaja la pestaña de la base del tanque en la tapa de modo que quede plana, y vuelve a colocarlos con la pestaña hacia la boquilla y el frente de la tapa al ras de la batería. Si sigue sin calentar, comunícate con el soporte de G Pen."
+      "faq.f7.answer": "Si en la pantalla parpadea una batería vacía, necesita carga. Si está cargado, deja que se enfríe al menos 5 minutos y luego saca el tanque y la tapa del tanque. Alinea la pestaña de la base del tanque con la muesca de la tapa para que el tanque quede plano, y vuelve a colocarlos con la pestaña hacia la boquilla y el frente de la tapa al ras de la batería. Si sigue sin calentar, comunícate con el soporte de G Pen.",
+      "step.clean.bullet.b4": "Deja que todas las piezas se **sequen por completo** antes de volver a armar el dispositivo y calentarlo.",
+      "faq.f8.question": "El dispositivo no enciende",
+      "faq.f8.answer": "Presiona cinco veces rápidamente el botón de encendido, en la parte frontal de la batería. Si no pasa nada, carga el Roam con un cable Micro USB e inténtalo de nuevo. Si sigue sin encender después de una carga completa, comunícate con el soporte de G Pen."
     }
   },
   "DE": {
@@ -267,7 +273,7 @@
       "step.fill-load.title": "Befüllen",
       "step.fill-load.imageAlt": "Zerlegter G Pen Roam: Glasrohr, Akku, Tankabdeckung und Quarztank",
       "step.fill-load.bullet.b1": "Ziehe den **Akku** vorsichtig nach oben vom Mundstück weg und ziehe dann das **Mundstück** nach oben vom **Glasrohr** ab. Fülle das Rohr mit Wasser, höchstens bis zur **eingravierten Wasserlinie**, und setze alles wieder zusammen.",
-      "step.fill-load.bullet.b2": "Klappe den Deckel hoch und gib dein Konzentrat mit dem mitgelieferten G Pen Werkzeug in die **Mitte der Quarzschale**.",
+      "step.fill-load.bullet.b2": "Klappe den Deckel hoch und gib mit dem mitgelieferten G Pen Werkzeug eine kleine Menge Konzentrat, höchstens so groß wie ein paar Reiskörner, in die **Mitte der Quarzschale**.",
       "step.fill-load.bullet.b3": "Schließe vor dem Erhitzen den Deckel. Die **Tankabdeckung** muss dabei eingesetzt sein.",
       "step.fill-load.note": "**Heiße Oberfläche:** Warte nach dem Erhitzen mindestens 5 Minuten, bevor du die Tankabdeckung anfasst.",
       "step.set-temp.title": "Temperatur einstellen",
@@ -326,7 +332,7 @@
       "specs.upc.label": "UPC",
       "specs.upc.value": "811736022620",
       "faq.f1.question": "Auf dem Display erscheint ein X",
-      "faq.f1.answer": "Ein X, das nach oben zum Heizelement zeigt, bedeutet einen Kurzschluss oder ein Verbindungsproblem. Prüfe, ob der Quarztank richtig sitzt, und versuche es dann erneut.",
+      "faq.f1.answer": "Ein X, das nach oben zum Heizelement zeigt, bedeutet einen Kurzschluss oder ein Verbindungsproblem. Lass das Gerät mindestens 5 Minuten abkühlen, prüfe, ob der Quarztank richtig sitzt, und versuche es dann erneut.",
       "faq.f2.question": "Auf dem Display ist ein Handsymbol zu sehen",
       "faq.f2.answer": "Der Roam ist überhitzt. Er hört auf zu heizen, bis er wieder eine sichere Temperatur erreicht hat. Danach kannst du ihn wieder benutzen.",
       "faq.f3.question": "Wie wechsle ich zwischen °F und °C?",
@@ -336,9 +342,12 @@
       "faq.f5.question": "Wie lange hält eine Akkuladung?",
       "faq.f5.answer": "Eine volle Ladung reicht für etwa 15 automatische Heiz-Sessions. Das Aufladen dauert mit einem 1-A-Ladegerät weniger als 90 Minuten, und der Akkustand wird auf dem LED-Display angezeigt.",
       "faq.f6.question": "Der Luftstrom fühlt sich blockiert an",
-      "faq.f6.answer": "Lass das Gerät abkühlen und nimm dann den Quarztank, die Tankabdeckung, den Luftkanal aus Stahl im Deckel und den Silikon-Luftstromstreifen heraus. Lege alles außer dem Silikonstreifen mindestens eine Stunde lang in Isopropylalkohol (ISO) ein und wische den Streifen mit einem Wattestäbchen und ISO ab. Lass alles trocknen, setze es wieder zusammen und lass das Gerät einmal auf MAX laufen, um restlichen Alkohol zu verbrennen. Damit nichts verstopft, gib pro Füllung höchstens eine Menge in der Größe von ein paar Reiskörnern hinein.",
+      "faq.f6.answer": "Warte nach dem Erhitzen mindestens 5 Minuten und nimm dann den Quarztank, die Tankabdeckung, den Luftkanal aus Stahl im Deckel und den Silikon-Luftstromstreifen heraus. Lege alle diese Teile außer dem Silikonstreifen mindestens eine Stunde lang in Isopropylalkohol (ISO) ein und wische den Streifen mit einem Wattestäbchen und ISO ab. Lass jedes Teil vollständig trocknen, bevor du das Gerät wieder zusammensetzt und erhitzt. Damit nichts verstopft, gib pro Füllung höchstens eine Menge in der Größe von ein paar Reiskörnern hinein.",
       "faq.f7.question": "Das Gerät heizt nicht",
-      "faq.f7.answer": "Blinkt auf dem Display ein leeres Akkusymbol, muss das Gerät geladen werden. Ist es geladen, nimm Tank und Tankabdeckung heraus und setze die Lasche an der Unterseite des Tanks flach in die Abdeckung ein. Setze beides so wieder ein, dass die Lasche zum Mundstück zeigt und die Vorderseite der Abdeckung bündig mit dem Akku abschließt. Heizt es immer noch nicht, wende dich an den G Pen Support."
+      "faq.f7.answer": "Blinkt auf dem Display ein leeres Akkusymbol, muss das Gerät geladen werden. Ist es geladen, lass es mindestens 5 Minuten abkühlen und nimm dann Tank und Tankabdeckung heraus. Richte die Lasche an der Unterseite des Tanks an der Aussparung in der Abdeckung aus, sodass der Tank flach aufliegt. Setze beides so wieder ein, dass die Lasche zum Mundstück zeigt und die Vorderseite der Abdeckung bündig mit dem Akku abschließt. Heizt es immer noch nicht, wende dich an den G Pen Support.",
+      "step.clean.bullet.b4": "Lass jedes Teil **vollständig trocknen**, bevor du das Gerät wieder zusammensetzt und erhitzt.",
+      "faq.f8.question": "Das Gerät lässt sich nicht einschalten",
+      "faq.f8.answer": "Drücke die Ein-/Aus-Taste an der Vorderseite des Akkus fünfmal schnell hintereinander. Passiert nichts, lade das Gerät mit einem Micro-USB-Kabel auf und versuche es erneut. Lässt es sich auch vollständig geladen nicht einschalten, wende dich an den G Pen Support."
     }
   },
   "IT": {
@@ -381,7 +390,7 @@
       "step.fill-load.title": "Riempi e carica",
       "step.fill-load.imageAlt": "G Pen Roam smontato: tubo in vetro, batteria, coperchio del serbatoio e serbatoio in quarzo",
       "step.fill-load.bullet.b1": "Tira delicatamente la **batteria** verso l'alto, allontanandola dal bocchino, poi sfila il **bocchino** dal **tubo in vetro** tirandolo verso l'alto. Riempi d'acqua il tubo, senza superare la **linea dell'acqua incisa**, e rimonta il tutto.",
-      "step.fill-load.bullet.b2": "Solleva lo sportellino e posiziona il concentrato al **centro della coppetta in quarzo** con lo strumento G Pen incluso.",
+      "step.fill-load.bullet.b2": "Solleva lo sportellino e posiziona una piccola quantità di concentrato, non superiore a un paio di chicchi di riso, al **centro della coppetta in quarzo** con lo strumento G Pen incluso.",
       "step.fill-load.bullet.b3": "Con il **coperchio del serbatoio** al suo posto, chiudi lo sportellino prima di riscaldare.",
       "step.fill-load.note": "**Superficie calda:** attendi almeno 5 minuti dopo il riscaldamento prima di toccare il coperchio del serbatoio.",
       "step.set-temp.title": "Imposta la temperatura",
@@ -440,7 +449,7 @@
       "specs.upc.label": "UPC",
       "specs.upc.value": "811736022620",
       "faq.f1.question": "Sul display compare una X",
-      "faq.f1.answer": "Una X rivolta verso l'alto, verso l'elemento riscaldante, indica un cortocircuito o un problema di collegamento. Controlla che il serbatoio in quarzo sia inserito correttamente, poi riprova.",
+      "faq.f1.answer": "Una X rivolta verso l'alto, verso l'elemento riscaldante, indica un cortocircuito o un problema di collegamento. Lascia raffreddare il dispositivo per almeno 5 minuti, controlla che il serbatoio in quarzo sia inserito correttamente, poi riprova.",
       "faq.f2.question": "Sul display compare il simbolo di una mano",
       "faq.f2.answer": "Il Roam si è surriscaldato. Smette di riscaldare finché non torna a una temperatura sicura, poi puoi usarlo di nuovo.",
       "faq.f3.question": "Come passo da °F a °C e viceversa?",
@@ -450,9 +459,12 @@
       "faq.f5.question": "Quanto dura una carica?",
       "faq.f5.answer": "Una ricarica completa offre circa 15 sessioni di riscaldamento automatico. La ricarica richiede meno di 90 minuti con un caricabatterie da 1 A, e il livello della batteria è visualizzato sul display LED.",
       "faq.f6.question": "Il flusso d'aria sembra bloccato",
-      "faq.f6.answer": "Lascia raffreddare il dispositivo, poi togli il serbatoio in quarzo, il coperchio del serbatoio, il condotto dell'aria in acciaio dentro lo sportellino e la striscia in silicone per il flusso d'aria. Metti in ammollo tutti questi pezzi, tranne la striscia in silicone, in alcol isopropilico (ISO) per almeno un'ora, e pulisci la striscia con un cotton fioc e ISO. Lascia asciugare tutto, rimonta il dispositivo e fallo riscaldare una volta su MAX per eliminare eventuali residui di alcol. Per evitare ostruzioni, non caricare mai più concentrato dell'equivalente di un paio di chicchi di riso.",
+      "faq.f6.answer": "Attendi almeno 5 minuti dopo il riscaldamento, poi togli il serbatoio in quarzo, il coperchio del serbatoio, il condotto dell'aria in acciaio dentro lo sportellino e la striscia in silicone per il flusso d'aria. Metti in ammollo tutti questi pezzi, tranne la striscia in silicone, in alcol isopropilico (ISO) per almeno un'ora, e pulisci la striscia con un cotton fioc e ISO. Lascia asciugare completamente tutti i pezzi prima di rimontare il dispositivo e riscaldarlo. Per evitare ostruzioni, usa una quantità di concentrato non superiore a un paio di chicchi di riso.",
       "faq.f7.question": "Il dispositivo non si riscalda",
-      "faq.f7.answer": "Se sul display lampeggia una batteria vuota, il dispositivo è da ricaricare. Se è carico, togli il serbatoio e il suo coperchio, inserisci la linguetta sul fondo del serbatoio ben piatta nel coperchio, poi rimettili a posto con la linguetta rivolta verso il bocchino e la parte anteriore del coperchio a filo con la batteria. Se continua a non riscaldarsi, contatta l'assistenza G Pen."
+      "faq.f7.answer": "Se sul display lampeggia una batteria vuota, il dispositivo è da ricaricare. Se è carico, lascialo raffreddare per almeno 5 minuti, poi togli il serbatoio e il suo coperchio. Allinea la linguetta sul fondo del serbatoio con l'incavo nel coperchio, in modo che il serbatoio poggi in piano, poi rimettili a posto con la linguetta rivolta verso il bocchino e la parte anteriore del coperchio a filo con la batteria. Se continua a non riscaldarsi, contatta l'assistenza G Pen.",
+      "step.clean.bullet.b4": "Lascia **asciugare completamente** tutti i pezzi prima di rimontare il dispositivo e riscaldarlo.",
+      "faq.f8.question": "Il dispositivo non si accende",
+      "faq.f8.answer": "Premi cinque volte rapidamente il pulsante di accensione sulla parte anteriore della batteria. Se non succede nulla, ricarica il dispositivo con un cavo Micro USB e riprova. Se continua a non accendersi dopo una ricarica completa, contatta l'assistenza G Pen."
     }
   },
   "FR": {
@@ -495,7 +507,7 @@
       "step.fill-load.title": "Remplir",
       "step.fill-load.imageAlt": "G Pen Roam démonté : tube en verre, batterie, capuchon du réservoir et réservoir en quartz",
       "step.fill-load.bullet.b1": "Tirez doucement la **batterie** vers le haut en l'écartant de l'embout, puis retirez l'**embout** du **tube en verre** en le tirant vers le haut. Remplissez le tube d'eau, sans dépasser la **ligne d'eau gravée**, puis remontez le tout.",
-      "step.fill-load.bullet.b2": "Relevez le couvercle et déposez votre concentré au **centre de la coupelle en quartz** à l'aide de l'outil G Pen fourni.",
+      "step.fill-load.bullet.b2": "Relevez le couvercle et déposez une petite quantité de concentré, pas plus de deux grains de riz environ, au **centre de la coupelle en quartz** à l'aide de l'outil G Pen fourni.",
       "step.fill-load.bullet.b3": "Vérifiez que le **capuchon du réservoir** est en place et refermez le couvercle avant de chauffer.",
       "step.fill-load.note": "**Surface chaude :** attendez au moins 5 minutes après la chauffe avant de manipuler le capuchon du réservoir.",
       "step.set-temp.title": "Réglage de la température",
@@ -530,7 +542,7 @@
       "step.clean.imageAlt": "Réservoir en quartz du G Pen Roam",
       "step.clean.bullet.b1": "Laissez-le d'abord refroidir. Utilisez des **cotons-tiges et de l'alcool isopropylique** sur le réservoir en quartz, le capuchon du réservoir et l'embout en silicone.",
       "step.clean.bullet.b2": "La **bande de flux d'air en silicone** à l'arrière de la batterie se retire pour être nettoyée séparément.",
-      "step.clean.bullet.b3": "Lorsque vous remettez le réservoir en quartz en place, alignez l'**ergot situé en dessous** avec la cavité du capuchon du réservoir.",
+      "step.clean.bullet.b3": "Lorsque vous remettez le réservoir en quartz en place, alignez l'**ergot situé en dessous** avec l'encoche du capuchon du réservoir.",
       "specs.type.label": "Type",
       "specs.type.value": "E-rig portable",
       "specs.battery.label": "Batterie",
@@ -554,7 +566,7 @@
       "specs.upc.label": "UPC",
       "specs.upc.value": "811736022620",
       "faq.f1.question": "L'écran affiche un X",
-      "faq.f1.answer": "Un X pointant vers le haut, vers l'élément chauffant, indique un court-circuit ou un problème de connexion. Vérifiez que le réservoir en quartz est bien en place, puis réessayez.",
+      "faq.f1.answer": "Un X pointant vers le haut, vers l'élément chauffant, indique un court-circuit ou un problème de connexion. Laissez l'appareil refroidir au moins 5 minutes, vérifiez que le réservoir en quartz est bien en place, puis réessayez.",
       "faq.f2.question": "Un symbole de main s'affiche à l'écran",
       "faq.f2.answer": "Le Roam a surchauffé. Il cesse de chauffer jusqu'à revenir à une température sûre, puis vous pouvez l'utiliser à nouveau.",
       "faq.f3.question": "Comment passer des °F aux °C ?",
@@ -564,9 +576,12 @@
       "faq.f5.question": "Combien de temps dure une charge ?",
       "faq.f5.answer": "Une charge complète permet environ 15 sessions de chauffe automatique. La recharge prend moins de 90 minutes avec un chargeur 1 A, et le niveau de batterie s'affiche sur l'écran LED.",
       "faq.f6.question": "Le flux d'air semble bloqué",
-      "faq.f6.answer": "Laissez l'appareil refroidir, puis retirez le réservoir en quartz, le capuchon du réservoir, le conduit d'air en acier situé dans le couvercle et la bande de flux d'air en silicone. Faites tremper toutes ces pièces, sauf la bande en silicone, dans de l'alcool isopropylique (ISO) pendant au moins une heure, et essuyez la bande avec un coton-tige et de l'ISO. Laissez tout sécher, remontez l'appareil et faites-le chauffer une fois sur MAX pour éliminer les restes d'alcool. Pour éviter qu'il ne se bouche, ne mettez jamais plus de concentré que l'équivalent de deux grains de riz environ.",
+      "faq.f6.answer": "Attendez au moins 5 minutes après la chauffe, puis retirez le réservoir en quartz, le capuchon du réservoir, le conduit d'air en acier situé dans le couvercle et la bande de flux d'air en silicone. Faites tremper toutes ces pièces, sauf la bande en silicone, dans de l'alcool isopropylique (ISO) pendant au moins une heure, et essuyez la bande avec un coton-tige et de l'ISO. Laissez toutes les pièces sécher complètement avant de remonter l'appareil et de le faire chauffer. Pour éviter que l'appareil ne se bouche, ne mettez jamais plus de concentré que l'équivalent de deux grains de riz environ.",
       "faq.f7.question": "L'appareil ne chauffe pas",
-      "faq.f7.answer": "Si une batterie vide clignote à l'écran, il faut recharger l'appareil. S'il est chargé, retirez le réservoir et son capuchon, insérez l'ergot situé sous le réservoir bien à plat dans le capuchon, puis remettez-les en place avec l'ergot du côté de l'embout et l'avant du capuchon au ras de la batterie. S'il ne chauffe toujours pas, contactez l'assistance G Pen."
+      "faq.f7.answer": "Si une batterie vide clignote à l'écran, il faut recharger l'appareil. S'il est chargé, laissez-le refroidir au moins 5 minutes, puis retirez le réservoir et son capuchon. Alignez l'ergot situé sous le réservoir avec l'encoche du capuchon pour que le réservoir repose bien à plat, puis remettez-les en place avec l'ergot du côté de l'embout et l'avant du capuchon au ras de la batterie. S'il ne chauffe toujours pas, contactez l'assistance G Pen.",
+      "step.clean.bullet.b4": "Laissez toutes les pièces **sécher complètement** avant de remonter l'appareil et de le faire chauffer.",
+      "faq.f8.question": "L'appareil ne s'allume pas",
+      "faq.f8.answer": "Appuyez rapidement cinq fois sur le bouton d'alimentation, à l'avant de la batterie. Si rien ne se passe, rechargez l'appareil avec un câble Micro USB et réessayez. S'il ne s'allume toujours pas après une charge complète, contactez l'assistance G Pen."
     }
   },
   "PT": {
@@ -609,7 +624,7 @@
       "step.fill-load.title": "Encher e abastecer",
       "step.fill-load.imageAlt": "G Pen Roam desmontado: tubo de vidro, bateria, tampa do tanque e tanque de quartzo",
       "step.fill-load.bullet.b1": "Com cuidado, puxe a **bateria** para cima, afastando-a do bocal, e depois puxe o **bocal** para cima para soltá-lo do **tubo de vidro**. Encha o tubo com água, sem ultrapassar a **linha de água gravada**, e monte tudo de novo.",
-      "step.fill-load.bullet.b2": "Levante a tampa articulada e coloque o concentrado no **centro do prato de quartzo** com a ferramenta G Pen incluída.",
+      "step.fill-load.bullet.b2": "Levante a tampa articulada e coloque uma pequena quantidade de concentrado, não maior que uns dois grãos de arroz, no **centro do prato de quartzo** com a ferramenta G Pen incluída.",
       "step.fill-load.bullet.b3": "Feche a tampa articulada, com a **tampa do tanque** no lugar, antes de aquecer.",
       "step.fill-load.note": "**Superfície quente:** aguarde pelo menos 5 minutos após o aquecimento antes de tocar na tampa do tanque.",
       "step.set-temp.title": "Ajustar a temperatura",
@@ -644,7 +659,7 @@
       "step.clean.imageAlt": "Tanque de quartzo do G Pen Roam",
       "step.clean.bullet.b1": "Deixe esfriar primeiro. Use **cotonetes e álcool isopropílico** no tanque de quartzo, na tampa do tanque e no bocal de silicone.",
       "step.clean.bullet.b2": "A **tira de silicone para fluxo de ar** na parte traseira da bateria é removível, para que você possa limpá-la separadamente.",
-      "step.clean.bullet.b3": "Ao recolocar o tanque de quartzo, alinhe a **lingueta na parte inferior dele** com a cavidade da tampa do tanque.",
+      "step.clean.bullet.b3": "Ao recolocar o tanque de quartzo, alinhe a **lingueta na parte inferior dele** com o entalhe da tampa do tanque.",
       "specs.type.label": "Tipo",
       "specs.type.value": "E-rig portátil",
       "specs.battery.label": "Bateria",
@@ -668,7 +683,7 @@
       "specs.upc.label": "UPC",
       "specs.upc.value": "811736022620",
       "faq.f1.question": "O visor mostra um X",
-      "faq.f1.answer": "Um X apontando para cima, em direção ao aquecedor, indica um curto-circuito ou um problema de conexão. Verifique se o tanque de quartzo está bem encaixado e tente novamente.",
+      "faq.f1.answer": "Um X apontando para cima, em direção ao aquecedor, indica um curto-circuito ou um problema de conexão. Deixe esfriar por pelo menos 5 minutos, verifique se o tanque de quartzo está bem encaixado e tente novamente.",
       "faq.f2.question": "Aparece um símbolo de mão no visor",
       "faq.f2.answer": "O Roam superaqueceu. Ele para de aquecer até voltar a uma temperatura segura e, depois disso, você pode usá-lo novamente.",
       "faq.f3.question": "Como alternar entre °F e °C?",
@@ -678,9 +693,12 @@
       "faq.f5.question": "Quanto tempo dura uma carga?",
       "faq.f5.answer": "Uma carga completa rende cerca de 15 sessões de aquecimento automático. O carregamento leva menos de 90 minutos com um carregador de 1A, e o nível da bateria aparece no visor LED.",
       "faq.f6.question": "O fluxo de ar parece bloqueado",
-      "faq.f6.answer": "Deixe esfriar e depois retire o tanque de quartzo, a tampa do tanque, o canal de ar de aço que fica dentro da tampa articulada e a tira de silicone para fluxo de ar. Deixe todas essas peças, menos a tira de silicone, de molho em álcool isopropílico (ISO) por pelo menos uma hora e limpe a tira com um cotonete e ISO. Deixe tudo secar, monte o Roam de novo e aqueça-o uma vez no MAX para queimar qualquer resto de álcool. Para evitar entupimentos, não coloque mais concentrado do que o equivalente a uns dois grãos de arroz.",
+      "faq.f6.answer": "Aguarde pelo menos 5 minutos após o aquecimento e depois retire o tanque de quartzo, a tampa do tanque, o canal de ar de aço que fica dentro da tampa articulada e a tira de silicone para fluxo de ar. Deixe todas essas peças, menos a tira de silicone, de molho em álcool isopropílico (ISO) por pelo menos uma hora e limpe a tira com um cotonete e ISO. Deixe todas as peças secarem completamente antes de montar o Roam de novo e aquecê-lo. Para evitar entupimentos, não coloque mais concentrado do que o equivalente a uns dois grãos de arroz.",
       "faq.f7.question": "O Roam não aquece",
-      "faq.f7.answer": "Uma bateria vazia piscando no visor significa que ele precisa ser carregado. Se estiver carregado, retire o tanque e a tampa do tanque, encaixe a lingueta da parte inferior do tanque na tampa, de modo que fique plana, e recoloque-os com a lingueta voltada para o bocal e a frente da tampa rente à bateria. Se ainda não aquecer, entre em contato com o suporte da G Pen."
+      "faq.f7.answer": "Uma bateria vazia piscando no visor significa que ele precisa ser carregado. Se estiver carregado, deixe esfriar por pelo menos 5 minutos e depois retire o tanque e a tampa do tanque. Alinhe a lingueta da parte inferior do tanque com o entalhe da tampa, para que o tanque fique plano, e recoloque-os com a lingueta voltada para o bocal e a frente da tampa rente à bateria. Se ainda não aquecer, entre em contato com o suporte da G Pen.",
+      "step.clean.bullet.b4": "Deixe todas as peças **secarem completamente** antes de montar o dispositivo de novo e aquecê-lo.",
+      "faq.f8.question": "O dispositivo não liga",
+      "faq.f8.answer": "Pressione cinco vezes rapidamente o botão liga/desliga, na parte frontal da bateria. Se nada acontecer, carregue o Roam com um cabo Micro USB e tente novamente. Se ainda não ligar depois de uma carga completa, entre em contato com o suporte da G Pen."
     }
   },
   "SV": {
@@ -722,8 +740,8 @@
       "step.charge.note": "**Full laddning:** cirka 15 automatiska värmesessioner. Du kan också använda Roam medan den är ansluten.",
       "step.fill-load.title": "Fyll vatten & lägg i",
       "step.fill-load.imageAlt": "G Pen Roam isärtagen: glasrör, batteri, tanklock och kvartstank",
-      "step.fill-load.bullet.b1": "Dra försiktigt **batteriet** uppåt och bort från munstycket och dra sedan **munstycket** uppåt av **glasröret**. Fyll röret med vatten, men inte över den **graverade vattenlinjen**, och sätt ihop allt igen.",
-      "step.fill-load.bullet.b2": "Fäll upp locket och lägg koncentratet **mitt i kvartsskålen** med det medföljande G Pen-verktyget.",
+      "step.fill-load.bullet.b1": "Dra försiktigt **batteriet** uppåt och bort från munstycket och dra sedan av **munstycket** uppåt från **glasröret**. Fyll röret med vatten, men inte över den **graverade vattenlinjen**, och sätt ihop allt igen.",
+      "step.fill-load.bullet.b2": "Fäll upp locket och lägg en liten mängd koncentrat, inte mer än vad som motsvarar ett par riskorn, **mitt i kvartsskålen** med det medföljande G Pen-verktyget.",
       "step.fill-load.bullet.b3": "Stäng locket, med **tanklocket** på plats, innan du värmer.",
       "step.fill-load.note": "**Het yta:** Vänta minst 5 minuter efter uppvärmning innan du rör tanklocket.",
       "step.set-temp.title": "Ställ in temperatur",
@@ -782,7 +800,7 @@
       "specs.upc.label": "UPC",
       "specs.upc.value": "811736022620",
       "faq.f1.question": "Displayen visar ett X",
-      "faq.f1.answer": "Ett X som pekar uppåt mot värmeelementet betyder en kortslutning eller ett anslutningsproblem. Kontrollera att kvartstanken sitter ordentligt och försök sedan igen.",
+      "faq.f1.answer": "Ett X som pekar uppåt mot värmeelementet betyder en kortslutning eller ett anslutningsproblem. Låt enheten svalna i minst 5 minuter, kontrollera att kvartstanken sitter ordentligt och försök sedan igen.",
       "faq.f2.question": "En hand visas på displayen",
       "faq.f2.answer": "Roam har överhettats. Den slutar värma tills den är nere på en säker temperatur, och sedan kan du använda den igen.",
       "faq.f3.question": "Hur växlar jag mellan °F och °C?",
@@ -792,9 +810,12 @@
       "faq.f5.question": "Hur länge räcker en laddning?",
       "faq.f5.answer": "En full laddning räcker till cirka 15 automatiska värmesessioner. Laddningen tar mindre än 90 minuter med en laddare på 1 A, och batterinivån visas på LED-displayen.",
       "faq.f6.question": "Luftflödet känns blockerat",
-      "faq.f6.answer": "Låt enheten svalna och ta sedan ut kvartstanken, tanklocket, luftvägen i stål inuti locket och luftflödeslisten i silikon. Blötlägg allt utom silikonlisten i isopropylalkohol (ISO) i minst en timme och torka av listen med en bomullspinne och ISO. Låt allt torka, sätt ihop enheten igen och kör den en gång på MAX för att bränna bort kvarvarande alkohol. Undvik stopp genom att aldrig fylla på mer än vad som motsvarar ett par riskorn.",
+      "faq.f6.answer": "Vänta minst 5 minuter efter uppvärmning och ta sedan ut kvartstanken, tanklocket, luftvägen i stål inuti locket och luftflödeslisten i silikon. Blötlägg alla dessa delar utom silikonlisten i isopropylalkohol (ISO) i minst en timme och torka av listen med en bomullspinne och ISO. Låt varje del torka helt innan du sätter ihop enheten igen och värmer den. Undvik stopp genom att aldrig fylla på mer än vad som motsvarar ett par riskorn.",
       "faq.f7.question": "Enheten värmer inte",
-      "faq.f7.answer": "Om en tom batterisymbol blinkar på displayen behöver enheten laddas. Om den är laddad tar du ut tanken och tanklocket och passar in fliken på tankens undersida så att den ligger plant i locket. Sätt sedan tillbaka dem med fliken mot munstycket och lockets framsida kant i kant med batteriet. Om den fortfarande inte värmer kontaktar du G Pen-supporten."
+      "faq.f7.answer": "Om en tom batterisymbol blinkar på displayen behöver enheten laddas. Om den är laddad låter du den svalna i minst 5 minuter och tar sedan ut tanken och tanklocket. Passa in fliken på tankens undersida mot urtaget i tanklocket så att tanken ligger plant. Sätt sedan tillbaka dem med fliken mot munstycket och tanklockets framsida kant i kant med batteriet. Om den fortfarande inte värmer kontaktar du G Pen-supporten.",
+      "step.clean.bullet.b4": "Låt varje del **torka helt** innan du sätter ihop enheten igen och värmer den.",
+      "faq.f8.question": "Enheten går inte att slå på",
+      "faq.f8.answer": "Tryck snabbt fem gånger på strömknappen på framsidan av batteriet. Om inget händer laddar du enheten med en Micro USB-kabel och försöker igen. Om den fortfarande inte går att slå på när den är fulladdad kontaktar du G Pen-supporten."
     }
   },
   "PL": {
@@ -837,7 +858,7 @@
       "step.fill-load.title": "Napełnianie i nakładanie",
       "step.fill-load.imageAlt": "Rozłożony G Pen Roam: szklana rurka, bateria, pokrywka zbiornika i kwarcowy zbiornik",
       "step.fill-load.bullet.b1": "Delikatnie pociągnij **baterię** do góry i odsuń ją od ustnika, a następnie zdejmij **ustnik** ze **szklanej rurki**, pociągając go do góry. Napełnij rurkę wodą, nie wyżej niż do **wygrawerowanej linii wody**, i złóż wszystko z powrotem.",
-      "step.fill-load.bullet.b2": "Odchyl klapkę i za pomocą dołączonego narzędzia G Pen nałóż koncentrat na **środek kwarcowej miseczki**.",
+      "step.fill-load.bullet.b2": "Odchyl klapkę i za pomocą dołączonego narzędzia G Pen nałóż niewielką ilość koncentratu, nie większą niż dwa ziarenka ryżu, na **środek kwarcowej miseczki**.",
       "step.fill-load.bullet.b3": "Przed grzaniem zamknij klapkę, upewniając się, że **pokrywka zbiornika** jest na miejscu.",
       "step.fill-load.note": "**Gorąca powierzchnia:** po grzaniu odczekaj co najmniej 5 minut, zanim dotkniesz pokrywki zbiornika.",
       "step.set-temp.title": "Ustawianie temperatury",
@@ -896,7 +917,7 @@
       "specs.upc.label": "UPC",
       "specs.upc.value": "811736022620",
       "faq.f1.question": "Na wyświetlaczu widać X",
-      "faq.f1.answer": "X skierowany w górę, w stronę grzałki, oznacza zwarcie lub problem z połączeniem. Sprawdź, czy kwarcowy zbiornik jest prawidłowo osadzony, i spróbuj ponownie.",
+      "faq.f1.answer": "X skierowany w górę, w stronę grzałki, oznacza zwarcie lub problem z połączeniem. Odczekaj co najmniej 5 minut, aż urządzenie ostygnie, sprawdź, czy kwarcowy zbiornik jest prawidłowo osadzony, i spróbuj ponownie.",
       "faq.f2.question": "Na wyświetlaczu widać symbol dłoni",
       "faq.f2.answer": "Roam się przegrzał. Nie będzie grzać, dopóki nie wróci do bezpiecznej temperatury, a potem możesz go znowu używać.",
       "faq.f3.question": "Jak przełączać między °F a °C?",
@@ -906,9 +927,12 @@
       "faq.f5.question": "Na jak długo wystarcza ładowanie?",
       "faq.f5.answer": "Pełne naładowanie wystarcza na około 15 automatycznych sesji grzania. Ładowanie trwa mniej niż 90 minut z ładowarką 1 A, a poziom naładowania baterii widać na wyświetlaczu LED.",
       "faq.f6.question": "Powietrze nie przepływa swobodnie",
-      "faq.f6.answer": "Odczekaj, aż urządzenie ostygnie, a następnie wyjmij kwarcowy zbiornik, pokrywkę zbiornika, stalowy kanał powietrzny z wnętrza klapki i silikonowy pasek przepływu powietrza. Wszystko oprócz silikonowego paska namocz w alkoholu izopropylowym (ISO) przez co najmniej godzinę, a pasek przetrzyj patyczkiem higienicznym nasączonym ISO. Odczekaj, aż wszystko wyschnie, złóż urządzenie i uruchom je raz na MAX, aby wypalić ewentualne resztki alkoholu. Aby uniknąć zatykania, nakładaj porcje nie większe niż dwa ziarenka ryżu.",
+      "faq.f6.answer": "Po grzaniu odczekaj co najmniej 5 minut, a następnie wyjmij kwarcowy zbiornik, pokrywkę zbiornika, stalowy kanał powietrzny z wnętrza klapki i silikonowy pasek przepływu powietrza. Wszystkie te części oprócz silikonowego paska namocz w alkoholu izopropylowym (ISO) przez co najmniej godzinę, a pasek przetrzyj patyczkiem higienicznym nasączonym ISO. Zanim złożysz urządzenie i zaczniesz grzać, odczekaj, aż każda część całkowicie wyschnie. Aby uniknąć zatykania, nakładaj porcje nie większe niż dwa ziarenka ryżu.",
       "faq.f7.question": "Urządzenie nie grzeje",
-      "faq.f7.answer": "Migający symbol pustej baterii na wyświetlaczu oznacza, że urządzenie wymaga naładowania. Jeśli jest naładowane, wyjmij zbiornik i pokrywkę zbiornika, dopasuj wypustkę na spodzie zbiornika tak, aby leżała płasko w pokrywce, i włóż je z powrotem wypustką w stronę ustnika, tak aby przód pokrywki zrównał się z baterią. Jeśli urządzenie nadal nie grzeje, skontaktuj się z pomocą techniczną G Pen."
+      "faq.f7.answer": "Migający symbol pustej baterii na wyświetlaczu oznacza, że urządzenie wymaga naładowania. Jeśli jest naładowane, odczekaj co najmniej 5 minut, aż ostygnie, a następnie wyjmij zbiornik i pokrywkę zbiornika. Dopasuj wypustkę na spodzie zbiornika do wgłębienia w pokrywce, aby zbiornik leżał płasko, i włóż je z powrotem wypustką w stronę ustnika, tak aby przód pokrywki zrównał się z baterią. Jeśli urządzenie nadal nie grzeje, skontaktuj się z pomocą techniczną G Pen.",
+      "step.clean.bullet.b4": "Zanim złożysz urządzenie i zaczniesz grzać, odczekaj, aż każda część **całkowicie wyschnie**.",
+      "faq.f8.question": "Urządzenie nie chce się włączyć",
+      "faq.f8.answer": "Naciśnij szybko pięć razy przycisk zasilania z przodu baterii. Jeśli nic się nie dzieje, naładuj urządzenie kablem Micro USB i spróbuj ponownie. Jeśli po pełnym naładowaniu nadal się nie włącza, skontaktuj się z pomocą techniczną G Pen."
     }
   },
   "DA": {
@@ -951,7 +975,7 @@
       "step.fill-load.title": "Fyld vand & koncentrat i",
       "step.fill-load.imageAlt": "G Pen Roam skilt ad: glasrør, batteri, tankdæksel og kvartstank",
       "step.fill-load.bullet.b1": "Træk forsigtigt **batteriet** op og væk fra mundstykket, og løft derefter **mundstykket** af **glasrøret**. Fyld røret med vand, dog ikke over den **indgraverede vandlinje**, og saml det hele igen.",
-      "step.fill-load.bullet.b2": "Vip låget op, og læg dit koncentrat **midt i kvartsskålen** med det medfølgende G Pen-værktøj.",
+      "step.fill-load.bullet.b2": "Vip låget op, og læg en lille mængde koncentrat, højst på størrelse med et par riskorn, **midt i kvartsskålen** med det medfølgende G Pen-værktøj.",
       "step.fill-load.bullet.b3": "Luk låget, med **tankdækslet** på plads, før du opvarmer.",
       "step.fill-load.note": "**Varm overflade:** Vent mindst 5 minutter efter opvarmning, før du rører ved tankdækslet.",
       "step.set-temp.title": "Indstil temperatur",
@@ -1010,7 +1034,7 @@
       "specs.upc.label": "UPC",
       "specs.upc.value": "811736022620",
       "faq.f1.question": "Displayet viser et X",
-      "faq.f1.answer": "Et X, der peger op mod varmeelementet, betyder en kortslutning eller et forbindelsesproblem. Tjek, at kvartstanken sidder korrekt, og prøv så igen.",
+      "faq.f1.answer": "Et X, der peger op mod varmeelementet, betyder en kortslutning eller et forbindelsesproblem. Lad enheden køle af i mindst 5 minutter, tjek, at kvartstanken sidder korrekt, og prøv så igen.",
       "faq.f2.question": "Der er et håndsymbol på displayet",
       "faq.f2.answer": "Roam er blevet overophedet. Den stopper opvarmningen, indtil den er nede på en sikker temperatur, og derefter kan du bruge den igen.",
       "faq.f3.question": "Hvordan skifter jeg mellem °F og °C?",
@@ -1020,9 +1044,12 @@
       "faq.f5.question": "Hvor længe holder en opladning?",
       "faq.f5.answer": "En fuld opladning giver ca. 15 automatiske varmesessioner. Opladningen tager under 90 minutter med en 1 A-oplader, og batteriniveauet vises på LED-displayet.",
       "faq.f6.question": "Luftstrømmen føles blokeret",
-      "faq.f6.answer": "Lad den køle af, og tag derefter kvartstanken, tankdækslet, luftvejen af stål inde i låget og luftstrømslisten i silikone ud. Læg alt undtagen silikonelisten i blød i isopropylalkohol (ISO) i mindst en time, og tør listen af med en vatpind med ISO. Lad det hele tørre, saml enheden igen, og kør den én gang på MAX for at brænde eventuelle alkoholrester af. Undgå tilstopning ved højst at bruge en mængde på størrelse med et par riskorn ad gangen.",
+      "faq.f6.answer": "Vent mindst 5 minutter efter opvarmning, og tag derefter kvartstanken, tankdækslet, luftvejen af stål inde i låget og luftstrømslisten i silikone ud. Læg alle disse dele undtagen silikonelisten i blød i isopropylalkohol (ISO) i mindst en time, og tør listen af med en vatpind med ISO. Lad hver del tørre helt, før du samler enheden igen og varmer den op. Undgå tilstopning ved højst at bruge en mængde på størrelse med et par riskorn ad gangen.",
       "faq.f7.question": "Den varmer ikke op",
-      "faq.f7.answer": "Et tomt batteri, der blinker på displayet, betyder, at enheden skal oplades. Hvis den er opladet, så tag tanken og tankdækslet ud, læg tappen i bunden af tanken fladt ned i dækslet, og sæt dem i igen, så tappen vender mod mundstykket, og forsiden af dækslet flugter med batteriet. Hvis den stadig ikke varmer op, så kontakt G Pen-support."
+      "faq.f7.answer": "Et tomt batteri, der blinker på displayet, betyder, at enheden skal oplades. Hvis den er opladet, så lad den køle af i mindst 5 minutter, og tag derefter tanken og tankdækslet ud. Få tappen i bunden af tanken til at flugte med fordybningen i dækslet, så tanken ligger plant, og sæt dem i igen, så tappen vender mod mundstykket, og forsiden af dækslet flugter med batteriet. Hvis den stadig ikke varmer op, så kontakt G Pen-support.",
+      "step.clean.bullet.b4": "Lad hver del **tørre helt**, før du samler enheden igen og varmer den op.",
+      "faq.f8.question": "Enheden vil ikke tænde",
+      "faq.f8.answer": "Tryk hurtigt fem gange på tænd/sluk-knappen på forsiden af batteriet. Hvis der ikke sker noget, så oplad enheden med et Micro USB-kabel, og prøv igen. Hvis den stadig ikke vil tænde efter en fuld opladning, så kontakt G Pen-support."
     }
   }
 }

@@ -187,6 +187,18 @@ python3 scripts/gen_i18n.py <product>   # translate only the strings that change
 python3 build.py                        # pick up the new translations
 ```
 
+The first build stops and lists the strings whose English changed. That's expected: it won't
+publish new English beside old translations. It passes again once all 8 are updated, by the
+script or by hand in `i18n/<product>.json` (update the EN block there too).
+
+**Before publishing**, check the built pages:
+
+```bash
+python3 scripts/qa/static.py            # links, anchors, hreflang, structured data (1 second)
+node scripts/qa/behavior.mjs            # clicks through it like a customer (needs Chrome)
+node scripts/qa/sweep.mjs --shard 0/3   # layout at 5 widths; run shards 0/3, 1/3 and 2/3
+```
+
 `gen_i18n.py` needs the `claude` CLI signed in (it translates via Claude). It only
 sends strings whose English changed, keyed by each item's stable ID, so editing or
 reordering one bullet re-translates just that bullet. Each language uses one glossary

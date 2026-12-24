@@ -107,10 +107,11 @@ Guide: https://help.gpen.com/dash-ii/
     - Device settings (5x): Five quick presses
     - Note: Lower temperatures preserve flavor. Higher temperatures produce bigger clouds.
 4. **Clean**
-    - Clean the mouthpiece filter screen & bowl after every use with the pick tool.
+    - Turn it off and let it cool completely first.
+    - Clean the mouthpiece filter screen and chamber with the pick tool after every use.
     - Deep clean: remove the mouthpiece insert and clean it with isopropyl alcohol (ISO).
     - Let all parts dry completely before reassembling.
-    - Note: Never soak the battery in alcohol or any liquid.
+    - Note: Never soak the device in alcohol or any liquid.
 
 ### Specs
 
@@ -132,7 +133,7 @@ Guide: https://help.gpen.com/dash-ii/
 
 **How do I turn it on?**
 
-Hold the main button for 3 seconds. The device will vibrate and the display will turn on, indicating it is powered up and ready.
+Hold the center button for 3 seconds. The device will vibrate and the display will turn on, indicating it is powered up and ready.
 
 **How do I start a session?**
 
@@ -140,7 +141,7 @@ Once the device is on, set your temperature and double-tap the button within 2 s
 
 **My vapor tastes burnt. What's wrong?**
 
-You may have the temperature too high, or the bowl may need cleaning. Try a lower temperature setting and clean the screen and bowl with the pick tool after each session.
+You may have the temperature too high, or the chamber may need cleaning. Try a lower temperature setting. After each session, let the device cool, then clean the filter screen and chamber with the pick tool.
 
 **How tight should I pack the chamber?**
 
@@ -156,7 +157,11 @@ The Dash II comes with a 6-Month Limited Warranty, or a 1-Year Limited Warranty 
 
 **Device won't turn on**
 
-Hold the main button for a full 3 seconds. If nothing happens, charge it with a USB-C cable and try again. If it still won't turn on after a full charge, contact G Pen support.
+Hold the center button for a full 3 seconds. If nothing happens, charge it with a USB-C cable and try again. If it still won't turn on after a full charge, contact G Pen support.
+
+**Vapor is thin or weak**
+
+Use an even, consistent grind and make sure the chamber is full but not packed tight. Let the device cool, clean the filter screen and chamber, then try a higher temperature. Long, sustained draws work best.
 
 
 ## G Pen 510 Original (510 Cartridge Battery)
@@ -207,7 +212,7 @@ Guide: https://help.gpen.com/510-original/
 
 **Nothing happens when I press the button**
 
-Press the button five times quickly to power the device on. The LED will light up to confirm it is on. If the LED still doesn't respond, charge the device and try again.
+It turns itself off after 10 minutes. Press the button five times quickly to turn it back on, and the LED will light up to confirm. If the LED still doesn't respond, charge the device and try again.
 
 **My cart isn't producing vapor**
 
@@ -244,11 +249,11 @@ Guide: https://help.gpen.com/micro-ii/
 3. **Activate**
     - Turn on (5x): Five quick presses
     - Adjust temperature (3x): 1 cloud = ~295°F / 146°C (low) · 2 = ~340°F / 171°C (medium) · 3 = ~395°F / 202°C (high)
-    - Start session mode (2x): Double-tap for a 20-second cycle · vibrates when ready
+    - Start session mode (2x): Double-tap for a 20-second cycle · draw when it vibrates
     - Cancel session mode (2x): Double-tap again to stop early
     - Manual heat (hold): Hold to heat while you draw, up to 25 seconds
     - Turn off (5x): Auto shut-off after 10 minutes
-    - Note: Lower temperatures preserve flavor terpenes. Higher temperatures produce bigger, more intense vapor.
+    - Note: Lower temperatures preserve flavor terpenes. Higher temperatures produce bigger, more intense vapor. Airflow: use the slider on the side opposite the display.
 4. **Clean**
     - Allow the device to completely cool before cleaning.
     - Use a cotton swab + isopropyl alcohol (ISO).
@@ -257,8 +262,8 @@ Guide: https://help.gpen.com/micro-ii/
     - Note: Never soak the battery or the tank in alcohol or any liquid.
 5. **Alerts**
     - G logo flashing = the tank (the part with the ceramic chamber, under the mouthpiece) isn't screwed onto the battery all the way, or the battery is dead. Screw the tank in firmly; if it keeps flashing, charge the device.
-- Attachment, **Sidecar**: Remove the mouthpiece and attach the included silicone adapter. Fill the Sidecar with water to the fill line, then connect it with its mouthpiece facing the same way as the display. Cover the carb hole while you draw, then let go to clear the glass. The showerhead percolator filters and cools vapor for smoother sessions.
-- Attachment, **Rig Adapter**: Remove the mouthpiece and attach the Rig Adapter, then connect 14 mm glass to a compatible glass rig. Control airflow with the built-in carb hole. The L-shape design gives maximum flexibility when connected to a rig.
+- Attachment, **Sidecar**: The Sidecar is sold separately. Remove the mouthpiece and attach the silicone adapter that comes with the Sidecar. Fill the Sidecar with water to the fill line, then connect it with its mouthpiece facing the same way as the display. Cover the carb hole (the small air hole) while you draw, then let go to clear the glass. The showerhead percolator cools vapor for smoother sessions.
+- Attachment, **Rig Adapter**: The Rig Adapter is sold separately. Remove the mouthpiece, attach the Rig Adapter, then fit its 14 mm end into the 14 mm female joint of your glass rig. Control airflow with the built-in carb hole. The L-shape design gives maximum flexibility when connected to a rig.
 
 ### Specs
 
@@ -289,11 +294,11 @@ Start at ~295°F / 146°C for the most flavorful, terpene-rich experience. Step 
 
 **The G logo keeps flashing**
 
-A flashing G logo means the tank isn't screwed in all the way, or the battery is dead. Remove the mouthpiece, screw the tank in firmly, and try again. If it keeps flashing, charge the device. If it still flashes after charging, contact G Pen support.
+A flashing G logo means the tank isn't screwed in all the way, or the battery is dead. Let the device cool, remove the mouthpiece, screw the tank in firmly, and try again. If it keeps flashing, charge the device. If it still flashes after charging, contact G Pen support.
 
 **How do I use the device with a glass rig?**
 
-Remove the mouthpiece from the Micro II and attach the Rig Adapter (sold separately). Connect 14 mm glass to your compatible glass rig for water-cooled vapor.
+Remove the mouthpiece and attach the Rig Adapter (sold separately). Then fit its 14 mm end into the 14 mm female joint of your glass rig.
 
 **How often should I clean the chamber?**
 
@@ -305,7 +310,7 @@ The Micro II comes with a 6-Month Limited Warranty, or a 1-Year Limited Warranty
 
 **Vapor is thin or weak**
 
-A new tank may need a few heat cycles before it makes full vapor, especially on low. The heat comes from the ceramic plate at the bottom, so put your concentrate in the center of the plate and move any residue off the walls. Make sure the tank is screwed in all the way, or try a higher heat setting.
+A new tank may need a few heat cycles before it makes full vapor, especially on low. The heat comes from the ceramic plate at the bottom, so put your concentrate in the center of the plate. Once the device is cool, move any residue off the walls. Make sure the tank is screwed in all the way, or try a higher heat setting.
 
 **Airflow feels blocked**
 
@@ -340,7 +345,7 @@ Guide: https://help.gpen.com/melt/
     - Clean the tip and housing by wiping them with a clean cloth.
     - Clean the plastic connection points on the cap and the base of the tip.
     - Do not soak or submerge the device.
-    - Remove excess reclaim with a cotton swab dampened with isopropyl alcohol (ISO).
+    - Remove leftover concentrate with a cotton swab dampened with isopropyl alcohol (ISO), then let it dry completely before you heat it again.
 
 ### Specs
 
@@ -377,7 +382,7 @@ Yes. The Melt supports USB-C pass-through charging: plug it in and keep using it
 
 **Is the Melt easy to carry?**
 
-Its compact size (3.94" tall) and the included protective travel cap make it easy to carry, and the 5× click lock prevents accidental activation. Check local laws and airline rules before you travel with it.
+Its compact size (3.94" tall) and the included protective travel cap make it easy to carry, and the 5× click lock helps prevent accidental activation. Check local laws and airline rules before you travel with it.
 
 **What does the warranty cover?**
 
@@ -453,11 +458,15 @@ Try a finer grind and make sure the chamber isn't overpacked. Clean the mouthpie
 
 **What do the error codes mean?**
 
-The Dash+ shows a code when something needs attention. Overheating: turn it off, wait five minutes, and turn it back on. E02 (temperature sensor problem) or E08 (heating coil not connected): contact G Pen support. If the overheating message keeps coming back, contact support too.
+The Dash+ shows a code when something needs attention. E02 (temperature sensor problem) or E08 (heating coil not connected): contact G Pen support. If it shows an overheating message, turn it off, wait five minutes, and turn it back on. If the message keeps coming back, contact support too.
 
 **What does the warranty cover?**
 
 The Dash+ comes with a 2-Year Limited Warranty covering electronics and manufacturing defects. Physical damage is not covered.
+
+**How do I change the settings?**
+
+With the device on, press the power button five times to open the settings menu. Press Left or Right to move between session timer, temperature unit (°F/°C), brightness and haptics (vibration), then press the power button to confirm.
 
 
 ## G Pen 3-Piece Slim Grinder (Dry Herb Grinder)
@@ -543,7 +552,7 @@ Guide: https://help.gpen.com/elite-ii/
 4. **Draw**
     - Once the device vibrates, draw slowly and steadily through the mouthpiece.
     - Device powers off automatically after 1 minute of inactivity.
-    - Note: After your session: Let cool, then use the pick tool to stir the chamber and brush out residue. Regular cleaning keeps flavor at its best.
+    - Note: After your session: Let cool, then use the pick tool to stir the chamber and brush out residue. For the mouthpiece, see the cleaning answer under Common questions.
 
 ### Specs
 
@@ -572,7 +581,7 @@ After double-clicking to start a session, the device vibrates twice when it reac
 
 **Vapor is thin or tastes off**
 
-Try a finer grind and check that the chamber isn't overpacked. Use the built-in pick tool to stir the load mid-session. Clean the mouthpiece and chamber regularly.
+Try a finer grind and check that the chamber isn't overpacked. Between sessions, let it cool, then stir the load with the built-in pick tool. Clean the mouthpiece and chamber regularly.
 
 **What does the warranty cover?**
 
@@ -580,7 +589,11 @@ The Elite II comes with a 2-Year Limited Warranty covering electronics and manuf
 
 **How do I clean the mouthpiece?**
 
-Turn it off and let it cool. Dip a cotton swab in isopropyl alcohol (ISO), squeeze out the excess, and wipe around the silicone insert and over the filter screen. Then take out the insert and swab the inside of the mouthpiece and its air hole. For a deep clean, take the filter screen and the spiral air path out of the insert, soak all the mouthpiece parts in ISO, rinse them well with water and let them air dry before you put them back.
+Turn it off and let it cool. Dip a cotton swab in isopropyl alcohol (ISO), squeeze out the excess, and wipe around the silicone insert and over the filter screen. Then take out the insert and swab the inside of the mouthpiece and its air hole. For a deep clean, take the filter screen and the spiral air path out of the insert, soak all the mouthpiece parts in ISO, rinse them well with water and let them air dry before you put them back. Never soak the device itself.
+
+**How do I change the settings?**
+
+With the device on, press the power button five times to open the settings menu. Press + or − to move between brightness, haptics (vibration), °F/°C and firmware, then press the power button to select.
 
 
 ## G Pen Micro+ (Concentrate Vaporizer)
@@ -591,31 +604,33 @@ Guide: https://help.gpen.com/micro-plus/
 
 1. **Charge**
     - Plug a USB-C cable into the port on the bottom of the battery.
-    - Red LED = charging · Green LED = fully charged.
+    - Flashing red = charging · Solid green = fully charged.
     - LED flashes 5 times when the battery is low.
     - Pass-through charging: you can use it while it charges.
 2. **Load**
     - Twist off the mouthpiece assembly, then twist off the tank.
     - Add your concentrate to the ceramic chamber inside the tank.
     - Reassemble the tank and mouthpiece before use.
-    - Note: Less is more. A small, rice-sized amount of concentrate works best. Overfilling the chamber clogs the airpath.
+    - Note: Less is more. A small, rice-sized amount of concentrate works best. Overfilling the chamber clogs the air path.
 3. **Set Heat**
     - Click 5 times to power on. The LED lights up.
     - Click 3 times to cycle through heat levels.
     - Power on / off (5x): 5 clicks to power on or off
     - Cycle heat level (3x): Blue = Low · Green = Medium · Red = High
 4. **Heat & Draw**
-    - The LED flashes, then goes solid, and the device vibrates when the chamber is ready.
+    - Double-click to start heating. The LED flashes, then goes solid, and the device vibrates when the chamber is ready.
     - Draw steadily through the mouthpiece while the LED is solid.
     - Device auto powers off after 5 minutes of inactivity.
     - Manual heat (Hold): Hold button · up to 10 seconds max
     - Auto heat (2x): Double-click · 10 seconds, then stops automatically
-    - Note: Hot surface: Do not touch the tank or tank cover for at least 5 minutes after use.
+    - Note: Hot surface: Do not touch the tank or take off the mouthpiece assembly for at least 5 minutes after use.
 5. **Clean**
     - Wait 5 minutes after use before you handle the tank.
     - Twist off the mouthpiece assembly, then twist off the tank.
-    - Separate the ceramic airpath from the mouthpiece's silicone sleeve to clean it.
-    - Soak the mouthpiece in isopropyl alcohol (ISO) and clean the airpath with a cotton swab.
+    - Separate the ceramic air path from the mouthpiece's silicone sleeve to clean it.
+    - Soak the mouthpiece in isopropyl alcohol (ISO) and clean the air path with a cotton swab.
+    - Let every part dry completely before you put it back together and heat it.
+    - Note: Never soak the battery in alcohol or any liquid.
 
 ### Specs
 
@@ -637,7 +652,7 @@ Guide: https://help.gpen.com/micro-plus/
 
 **Device won't turn on**
 
-Click the button 5 times quickly. If nothing happens, charge the device. The LED will turn red when charging. Make sure the tank is fully twisted onto the battery before trying again.
+Click the button 5 times quickly. If nothing happens, charge the device. The LED flashes red while it charges. Make sure the tank is fully twisted onto the battery before trying again.
 
 **Vapor is thin or weak**
 
@@ -645,11 +660,11 @@ Try a higher heat setting. Make sure the concentrate is loaded into the chamber 
 
 **Airflow feels blocked**
 
-Remove the mouthpiece assembly and check for buildup. Soak the mouthpiece in isopropyl alcohol and clean the airpath with a cotton swab. Overfilling the chamber is the most common cause.
+Wait 5 minutes after use, then remove the mouthpiece assembly and check for buildup. Soak the mouthpiece in isopropyl alcohol (ISO), clean the air path with a cotton swab, and let every part dry completely before you put it back together. Overfilling the chamber is the most common cause.
 
 **The LED flashes red and green**
 
-Red and green flashing five times means a tank connection problem. Twist off the mouthpiece assembly and the tank, clean the connection threads, then screw the tank back on firmly.
+Red and green flashing five times means a tank connection problem. If you've just used it, wait 5 minutes first. Twist off the mouthpiece assembly and the tank, clean the connection threads, then screw the tank back on firmly.
 
 
 ## G Pen Hyer (Concentrate Vaporizer)
@@ -672,7 +687,7 @@ Guide: https://help.gpen.com/hyer/
     - Hold the power button for 3 seconds to turn on.
     - Press Left or Right to cycle through the 5 heat levels.
     - Power on / off (Hold): Hold the power button for 3 seconds
-    - Heat level (left/right): Blue 482°F / 250°C · Turquoise · Green · Yellow · Red 842°F / 450°C
+    - Heat level (left/right): Blue 482°F / 250°C · Turquoise 572°F / 300°C · Green 662°F / 350°C · Yellow 752°F / 400°C · Red 842°F / 450°C
     - Session timer (Hold): Hold both buttons 2s · 15 / 30 / 45 / 60 / 75 sec
     - Sound on / off (3x): 3 clicks to toggle audio notifications
 4. **Draw**
@@ -683,7 +698,7 @@ Guide: https://help.gpen.com/hyer/
     - Activate session (2x): Double-click to start
 5. **Clean**
     - After the session ends, wait at least 1 minute.
-    - Remove the tank cap. Screw your dab tool into its top or side hole for easy removal.
+    - Screw your dab tool into the top or side hole of the tank cap, then use the tool to lift the cap off. The cap and tank may still be hot.
     - Wipe down the quartz chamber with a cotton swab.
     - Keep the connection points clean so the tank connects properly.
     - Note: Tank life: replace the quartz tank after about 200 power cycles for the best performance.
@@ -724,7 +739,7 @@ While the device is on, hold the Left and Right buttons together for 2 seconds u
 
 **The light flashes five times**
 
-Blue flashing five times means a bad connection with the tank: check that it's screwed in properly and clean the connection points, and if that doesn't help, change the tank. If a new tank doesn't help either, contact G Pen support. Yellow flashing five times means a short circuit or a faulty tank: contact G Pen support.
+Red flashing five times on the first LED means the battery needs a charge. Blue flashing five times means a bad connection with the tank: check that it's screwed in properly and clean the connection points, and if that doesn't help, change the tank. If a new tank doesn't help either, contact G Pen support. Yellow flashing five times means a short circuit or a faulty tank: contact G Pen support.
 
 **What are the settings with the Dry Herb Tank?**
 
@@ -738,7 +753,7 @@ Guide: https://help.gpen.com/connect/
 ### How to use
 
 1. **Charge**
-    - Plug a Micro USB cable into the port on the side of the battery housing.
+    - Plug a Micro USB cable into the port on the battery, on the same side as the power button.
     - Red LED = charging · Green LED = fully charged.
     - The LED blinks red 8 times when the battery is low.
 2. **Set Up**
@@ -749,10 +764,10 @@ Guide: https://help.gpen.com/connect/
 3. **Load**
     - Remove the tank cover and load concentrate onto the ceramic plate inside.
     - Reattach the tank cover.
-    - Attach the battery to the tank to complete the connection.
+    - Attach the battery to the round plate on the side of the housing.
 4. **Heat & Draw**
     - Click 5 times to power on. LED lights up in your current voltage color.
-    - Draw through your water piece while heating.
+    - Double-click to start heating, then draw through your water piece.
     - Power on / off (5x): 5 clicks to power on or off
     - Voltage level (3x): Blue 3.1V · Green 3.6V · Red 4.1V
     - Auto heat (2x): 5s heat-up flash, then 10s max solid heat · 1 press cancels
@@ -780,15 +795,15 @@ Guide: https://help.gpen.com/connect/
 
 **Device won't turn on**
 
-Click the button 5 times quickly. Make sure the battery is attached to the tank. The connection must be complete for power to work. If nothing happens, charge the device first.
+Click the button 5 times quickly. Make sure the battery is attached to the side of the housing and the tank is screwed in all the way. If nothing happens, charge the device first.
 
 **The LED blinks 3 times**
 
-Three blinks as it turns on is normal: the Connect is on. Three red blinks at any other time mean a short circuit or a loose tank. Take off the battery, unscrew the tank, screw it back in tightly, reattach the battery and try again.
+Three blinks as it turns on is normal: the Connect is on. Three red blinks at any other time mean a short circuit or a loose tank. Let it cool for at least 2 minutes, then take off the battery, unscrew the tank, screw it back in tightly, reattach the battery and try again.
 
 **Vapor is thin or has poor flavor**
 
-Try a higher voltage setting (3× to cycle). Make sure the concentrate is on the ceramic plate, not the walls of the chamber. If it isn't heating well, loosen the tank, screw it back in tightly and fully charge the battery. Clean the tank regularly. Residue buildup is the most common cause of reduced performance.
+Try a higher voltage setting (3× to cycle). Make sure the concentrate is on the ceramic plate, not the walls of the chamber. If it isn't heating well, let it cool for at least 2 minutes, loosen the tank, screw it back in tightly and fully charge the battery. Clean the tank regularly. Residue buildup is the most common cause of reduced performance.
 
 **Tank cover is too hot to handle**
 
@@ -808,7 +823,7 @@ Guide: https://help.gpen.com/roam/
     - Note: Full charge: about 15 automatic heat sessions. You can also use the Roam while it's plugged in.
 2. **Fill & Load**
     - Gently pull the battery up and away from the mouthpiece, then pull the mouthpiece up off the glass tube. Fill the tube with water, no higher than the etched water line, and put it back together.
-    - Flip up the lid and place your concentrate in the center of the quartz dish with the included G Pen tool.
+    - Flip up the lid and place a small amount of concentrate, no bigger than a couple of grains of rice, in the center of the quartz dish with the included G Pen tool.
     - Close the lid, with the tank cover in place, before you heat.
     - Note: Hot surface: wait at least 5 minutes after heating before you handle the tank cover.
 3. **Set Temperature**
@@ -830,7 +845,8 @@ Guide: https://help.gpen.com/roam/
 5. **Clean**
     - Let it cool first. Use cotton swabs and isopropyl alcohol on the quartz tank, tank cover and silicone mouthpiece.
     - The silicone airflow strip at the back of the battery comes off so you can clean it separately.
-    - When you put the quartz tank back, line up the tab on its bottom with the cavity in the tank cover.
+    - When you put the quartz tank back, line up the tab on its bottom with the notch in the tank cover.
+    - Let every part dry completely before you put it back together and heat it.
 
 ### Specs
 
@@ -850,7 +866,7 @@ Guide: https://help.gpen.com/roam/
 
 **The screen shows an X**
 
-An X pointing up toward the heater means a short circuit or a connection problem. Check that the quartz tank is seated properly, then try again.
+An X pointing up toward the heater means a short circuit or a connection problem. Let it cool for at least 5 minutes, check that the quartz tank is seated properly, then try again.
 
 **A hand symbol is on the screen**
 
@@ -870,9 +886,13 @@ A full charge gives about 15 automatic heat sessions. Charging takes less than 9
 
 **Airflow feels blocked**
 
-Let it cool, then take out the quartz tank, the tank cover, the steel air path inside the lid and the silicone airflow strip. Soak all of these parts except the silicone strip in isopropyl alcohol (ISO) for at least an hour, and wipe the strip with a cotton swab and ISO. Let it all dry, put it back together and run it once on MAX to burn off any leftover alcohol. To prevent clogs, keep loads no bigger than a couple of grains of rice.
+Wait at least 5 minutes after heating, then take out the quartz tank, the tank cover, the steel air path inside the lid and the silicone airflow strip. Soak all of these parts except the silicone strip in isopropyl alcohol (ISO) for at least an hour, and wipe the strip with a cotton swab and ISO. Let every part dry completely before you put it back together and heat it. To prevent clogs, keep loads no bigger than a couple of grains of rice.
 
 **It won't heat**
 
-A flashing empty battery on the screen means it needs a charge. If it's charged, take out the tank and tank cover, line up the tab on the bottom of the tank with the notch in the cover so it sits flat, and put them back with the tab facing the mouthpiece and the front of the cover flush with the battery. If it still won't heat, contact G Pen support.
+A flashing empty battery on the screen means it needs a charge. If it's charged, let it cool for at least 5 minutes, then take out the tank and tank cover. Line up the tab on the bottom of the tank with the notch in the cover so it sits flat, and put them back with the tab facing the mouthpiece and the front of the cover flush with the battery. If it still won't heat, contact G Pen support.
+
+**Device won't turn on**
+
+Press the power button on the front of the battery five times quickly. If nothing happens, charge it with a Micro USB cable and try again. If it still won't turn on after a full charge, contact G Pen support.
 

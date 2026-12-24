@@ -135,7 +135,7 @@
       "press": [],
       "note": {
         "type": "tip",
-        "text": "**After your session:** Let cool, then use the pick tool to stir the chamber and brush out residue. Regular cleaning keeps flavor at its best."
+        "text": "**After your session:** Let cool, then use the pick tool to stir the chamber and brush out residue. For the mouthpiece, see the cleaning answer under Common questions."
       },
       "helpWidget": false
     }
@@ -217,7 +217,7 @@
     {
       "id": "f3",
       "question": "Vapor is thin or tastes off",
-      "answer": "Try a finer grind and check that the chamber isn't overpacked. Use the built-in pick tool to stir the load mid-session. Clean the mouthpiece and chamber regularly."
+      "answer": "Try a finer grind and check that the chamber isn't overpacked. Between sessions, let it cool, then stir the load with the built-in pick tool. Clean the mouthpiece and chamber regularly."
     },
     {
       "id": "f4",
@@ -227,7 +227,12 @@
     {
       "id": "f5",
       "question": "How do I clean the mouthpiece?",
-      "answer": "Turn it off and let it cool. Dip a cotton swab in isopropyl alcohol (ISO), squeeze out the excess, and wipe around the silicone insert and over the filter screen. Then take out the insert and swab the inside of the mouthpiece and its air hole. For a deep clean, take the filter screen and the spiral air path out of the insert, soak all the mouthpiece parts in ISO, rinse them well with water and let them air dry before you put them back."
+      "answer": "Turn it off and let it cool. Dip a cotton swab in isopropyl alcohol (ISO), squeeze out the excess, and wipe around the silicone insert and over the filter screen. Then take out the insert and swab the inside of the mouthpiece and its air hole. For a deep clean, take the filter screen and the spiral air path out of the insert, soak all the mouthpiece parts in ISO, rinse them well with water and let them air dry before you put them back. Never soak the device itself."
+    },
+    {
+      "id": "f6",
+      "question": "How do I change the settings?",
+      "answer": "With the device on, press the power button five times to open the settings menu. Press + or − to move between brightness, haptics (vibration), °F/°C and firmware, then press the power button to select."
     }
   ],
   "videos": [

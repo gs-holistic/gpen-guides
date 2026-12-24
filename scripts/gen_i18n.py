@@ -115,14 +115,14 @@ Translate product guide strings naturally and accurately. Rules:
 
 
 def translate_strings(en_strings, slug):
-    """Call the Claude CLI to translate all EN strings to all 5 languages at once."""
+    """Call the Claude CLI to translate all EN strings to every language at once."""
     lang_list = "\n".join(f'- {code}: {name}' for code, name in LANGUAGES.items())
     en_json = json.dumps(en_strings, ensure_ascii=False, indent=2)
 
     prompt = f"""Translate these G Pen "{slug}" product guide strings from English into these languages:
 {lang_list}
 
-Return a single JSON object with one key per language code (ES, DE, IT, FR, PT).
+Return a single JSON object with one key per language code ({', '.join(LANGUAGES)}).
 Each language's value is an object with the same keys as the input, containing the translated strings.
 For any HTML tags present, translate only the visible text content — preserve all tags and attributes.
 
@@ -150,6 +150,11 @@ def process_product(slug, built_html_path, force=False):
 
     html = built_html_path.read_text(encoding='utf-8')
     shell_en = extract_shell_strings(html)
+    # Upgrades cards: the source text, not the built page's (which holds no-break spaces)
+    cards = json.loads((ROOT / "src" / "accessories.json").read_text()).get(slug, [])
+    shell_en = {k: v for k, v in shell_en.items() if not re.match(r"acc\d+_(name|note)$", k)}
+    for i, c in enumerate(cards, start=1):
+        shell_en[f"acc{i}_name"], shell_en[f"acc{i}_note"] = c["name"], c["note"]
     content = load_content(slug)
     leaf_en = extract_content_leaves(content) if content else {}
 

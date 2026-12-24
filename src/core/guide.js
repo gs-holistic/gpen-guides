@@ -213,11 +213,18 @@
   var vmOpen = false, closeVideo = function(){};
   if (vm && vmFrame && vmBackdrop){
     var vmReturn = null;
+    /* A new frame each time, with its address set before it goes in. Changing the address of
+       the one on the page adds a step to the browser history, and Back seems to do nothing. */
+    var setFrame = function(src){
+      var fresh = vmFrame.cloneNode(false);
+      fresh.setAttribute('src', src);
+      vmFrame.parentNode.replaceChild(fresh, vmFrame); vmFrame = fresh;
+    };
     var openVideo = function(card){
       var id = card.getAttribute('data-vimeo'); if (!id) return;
       var hash = card.getAttribute('data-vimeo-hash');
-      vmFrame.src = 'https://player.vimeo.com/video/' + encodeURIComponent(id) +
-                    '?autoplay=1&dnt=1' + (hash ? '&h=' + encodeURIComponent(hash) : '');
+      setFrame('https://player.vimeo.com/video/' + encodeURIComponent(id) +
+               '?autoplay=1&dnt=1' + (hash ? '&h=' + encodeURIComponent(hash) : ''));
       var title = card.querySelector('.vid-title');
       vmFrame.title = title ? title.textContent.trim() : 'Video';
       vmReturn = card;
@@ -228,11 +235,7 @@
     closeVideo = function(){
       if (!vmOpen) return;
       vmOpen = false;
-      /* A fresh, empty frame stops playback. Pointing this one at about:blank instead added a
-         step to the browser history, so Back seemed to do nothing after a video. */
-      var fresh = vmFrame.cloneNode(false);
-      fresh.setAttribute('src', 'about:blank');
-      vmFrame.parentNode.replaceChild(fresh, vmFrame); vmFrame = fresh;
+      setFrame('about:blank');   /* stops playback */
       vmBackdrop.hidden = true; vm.hidden = true;
       setInert(false, []); unlock();
       refocus(vmReturn);
@@ -333,5 +336,15 @@
       if (vmOpen) trapTab(vm, e);
       else if (sheetOpen) trapTab(sheet, e);
     }
+  });
+
+  /* ---------- printing: the specs and answers print open ---------- */
+  var opened = [];
+  window.addEventListener('beforeprint', function(){
+    opened = [].slice.call(d.querySelectorAll('main details:not([open])'));
+    opened.forEach(function(x){ x.open = true; });
+  });
+  window.addEventListener('afterprint', function(){
+    opened.forEach(function(x){ x.open = false; }); opened = [];
   });
 })();

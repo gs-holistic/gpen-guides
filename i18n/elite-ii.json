@@ -60,7 +60,7 @@
       "step.draw.imageAlt": "Drawing from the G Pen Elite II",
       "step.draw.bullet.b1": "Once the device vibrates, **draw slowly and steadily** through the mouthpiece.",
       "step.draw.bullet.b3": "Device powers off automatically after **1 minute** of inactivity.",
-      "step.draw.note": "**After your session:** Let cool, then use the pick tool to stir the chamber and brush out residue. Regular cleaning keeps flavor at its best.",
+      "step.draw.note": "**After your session:** Let cool, then use the pick tool to stir the chamber and brush out residue. For the mouthpiece, see the cleaning answer under Common questions.",
       "specs.type.label": "Type",
       "specs.type.value": "Dry Herb Vaporizer",
       "specs.battery.label": "Battery",
@@ -90,13 +90,15 @@
       "faq.f2.question": "How do I know it's ready?",
       "faq.f2.answer": "After double-clicking to start a session, the device vibrates twice when it reaches your set temperature.",
       "faq.f3.question": "Vapor is thin or tastes off",
-      "faq.f3.answer": "Try a finer grind and check that the chamber isn't overpacked. Use the built-in pick tool to stir the load mid-session. Clean the mouthpiece and chamber regularly.",
+      "faq.f3.answer": "Try a finer grind and check that the chamber isn't overpacked. Between sessions, let it cool, then stir the load with the built-in pick tool. Clean the mouthpiece and chamber regularly.",
       "faq.f4.question": "What does the warranty cover?",
       "faq.f4.answer": "The Elite II comes with a **2-Year Limited Warranty** covering electronics and manufacturing defects. Physical damage is not covered.",
       "video.v1.title": "Using the Elite II",
       "video.v2.title": "Cleaning the Elite II",
       "faq.f5.question": "How do I clean the mouthpiece?",
-      "faq.f5.answer": "Turn it off and let it cool. Dip a cotton swab in isopropyl alcohol (ISO), squeeze out the excess, and wipe around the silicone insert and over the filter screen. Then take out the insert and swab the inside of the mouthpiece and its air hole. For a deep clean, take the filter screen and the spiral air path out of the insert, soak all the mouthpiece parts in ISO, rinse them well with water and let them air dry before you put them back."
+      "faq.f5.answer": "Turn it off and let it cool. Dip a cotton swab in isopropyl alcohol (ISO), squeeze out the excess, and wipe around the silicone insert and over the filter screen. Then take out the insert and swab the inside of the mouthpiece and its air hole. For a deep clean, take the filter screen and the spiral air path out of the insert, soak all the mouthpiece parts in ISO, rinse them well with water and let them air dry before you put them back. Never soak the device itself.",
+      "faq.f6.question": "How do I change the settings?",
+      "faq.f6.answer": "With the device on, press the power button five times to open the settings menu. Press + or − to move between brightness, haptics (vibration), °F/°C and firmware, then press the power button to select."
     }
   },
   "ES": {
@@ -160,7 +162,7 @@
       "step.draw.imageAlt": "Inhalación con el G Pen Elite II",
       "step.draw.bullet.b1": "Cuando el dispositivo vibre, **inhala de forma lenta y constante** por la boquilla.",
       "step.draw.bullet.b3": "El dispositivo se apaga automáticamente tras **1 minuto** de inactividad.",
-      "step.draw.note": "**Después de tu sesión:** Deja que se enfríe y luego usa la herramienta integrada para revolver el contenido de la cámara y cepillar los residuos. Una limpieza regular mantiene el mejor sabor.",
+      "step.draw.note": "**Después de tu sesión:** Deja que se enfríe y luego usa la herramienta integrada para revolver el contenido de la cámara y cepillar los residuos. Para limpiar la boquilla, consulta la respuesta sobre limpieza en Preguntas frecuentes.",
       "specs.type.label": "Tipo",
       "specs.type.value": "Vaporizador de hierba seca",
       "specs.battery.label": "Batería",
@@ -190,13 +192,15 @@
       "faq.f2.question": "¿Cómo sé que está listo?",
       "faq.f2.answer": "Después de hacer doble clic para iniciar una sesión, el dispositivo vibra dos veces cuando alcanza la temperatura configurada.",
       "faq.f3.question": "El vapor es escaso o tiene mal sabor",
-      "faq.f3.answer": "Prueba con una molienda más fina y verifica que la cámara no esté demasiado llena. Usa la herramienta integrada para revolver la hierba durante la sesión. Limpia la boquilla y la cámara con regularidad.",
+      "faq.f3.answer": "Prueba con una molienda más fina y verifica que la cámara no esté demasiado llena. Entre sesiones, deja que se enfríe y luego revuelve la hierba con la herramienta integrada. Limpia la boquilla y la cámara con regularidad.",
       "faq.f4.question": "¿Qué cubre la garantía?",
       "faq.f4.answer": "El Elite II incluye una **garantía limitada de 2 años** que cubre los componentes electrónicos y defectos de fabricación. Los daños físicos no están cubiertos.",
       "video.v1.title": "Cómo usar el Elite II",
       "video.v2.title": "Cómo limpiar el Elite II",
       "faq.f5.question": "¿Cómo limpio la boquilla?",
-      "faq.f5.answer": "Apágalo y deja que se enfríe. Moja un hisopo en alcohol isopropílico (ISO), exprime el exceso y pásalo alrededor del inserto de silicona y sobre la malla. Luego saca el inserto y pasa el hisopo por el interior de la boquilla y su orificio de aire. Para una limpieza profunda, saca la malla y el conducto de aire espiral del inserto, remoja todas las piezas de la boquilla en ISO, enjuágalas bien con agua y deja que se sequen al aire antes de volver a colocarlas."
+      "faq.f5.answer": "Apágalo y deja que se enfríe. Moja un hisopo en alcohol isopropílico (ISO), exprime el exceso y pásalo alrededor del inserto de silicona y sobre la malla. Luego saca el inserto y pasa el hisopo por el interior de la boquilla y su orificio de aire. Para una limpieza profunda, saca la malla y el conducto de aire espiral del inserto, remoja todas las piezas de la boquilla en ISO, enjuágalas bien con agua y deja que se sequen al aire antes de volver a colocarlas. Nunca sumerjas el dispositivo.",
+      "faq.f6.question": "¿Cómo cambio la configuración?",
+      "faq.f6.answer": "Con el dispositivo encendido, presiona el botón de encendido cinco veces para abrir el menú de configuración. Presiona + o − para moverte entre brillo, vibración, °F/°C y firmware, y luego presiona el botón de encendido para seleccionar."
     }
   },
   "DE": {
@@ -260,7 +264,7 @@
       "step.draw.imageAlt": "Ziehen am G Pen Elite II",
       "step.draw.bullet.b1": "Sobald das Gerät vibriert, **ziehe langsam und gleichmäßig** am Mundstück.",
       "step.draw.bullet.b3": "Das Gerät schaltet sich nach **1 Minute** Inaktivität automatisch aus.",
-      "step.draw.note": "**Nach deiner Session:** Lass das Gerät abkühlen, rühre dann das Material in der Kammer mit dem Stopfer um und bürste Rückstände aus. Regelmäßiges Reinigen sorgt für den besten Geschmack.",
+      "step.draw.note": "**Nach deiner Session:** Lass das Gerät abkühlen, rühre dann das Material in der Kammer mit dem Stopfer um und bürste Rückstände aus. Wie du das Mundstück reinigst, steht unter „Häufige Fragen“.",
       "specs.type.label": "Typ",
       "specs.type.value": "Kräuter-Vaporizer",
       "specs.battery.label": "Akku",
@@ -290,13 +294,15 @@
       "faq.f2.question": "Woran erkenne ich, dass es bereit ist?",
       "faq.f2.answer": "Nachdem du per Doppelklick eine Session gestartet hast, vibriert das Gerät zweimal, sobald deine eingestellte Temperatur erreicht ist.",
       "faq.f3.question": "Der Dampf ist dünn oder schmeckt unangenehm",
-      "faq.f3.answer": "Probiere ein feineres Mahlgut und achte darauf, dass die Kammer nicht zu voll gepackt ist. Rühre die Füllung während der Session mit dem integrierten Stopfer um. Reinige Mundstück und Kammer regelmäßig.",
+      "faq.f3.answer": "Probiere ein feineres Mahlgut und achte darauf, dass die Kammer nicht zu voll gepackt ist. Lass das Gerät zwischen den Sessions abkühlen und rühre dann die Füllung mit dem integrierten Stopfer um. Reinige Mundstück und Kammer regelmäßig.",
       "faq.f4.question": "Was deckt die Garantie ab?",
       "faq.f4.answer": "Für den Elite II gilt eine **eingeschränkte Garantie von 2 Jahren** auf Elektronik und Herstellungsfehler. Physische Schäden sind nicht abgedeckt.",
       "video.v1.title": "Den Elite II verwenden",
       "video.v2.title": "Den Elite II reinigen",
       "faq.f5.question": "Wie reinige ich das Mundstück?",
-      "faq.f5.answer": "Schalte das Gerät aus und lass es abkühlen. Tauche ein Wattestäbchen in Isopropylalkohol (ISO), drücke es aus und wische damit rund um den Silikoneinsatz und über das Sieb. Nimm dann den Einsatz heraus und reinige das Innere des Mundstücks und sein Luftloch mit dem Wattestäbchen. Für eine Tiefenreinigung nimmst du das Sieb und den spiralförmigen Luftkanal aus dem Einsatz, legst alle Teile des Mundstücks in ISO ein, spülst sie gründlich mit Wasser ab und lässt sie an der Luft trocknen, bevor du sie wieder einsetzt."
+      "faq.f5.answer": "Schalte das Gerät aus und lass es abkühlen. Tauche ein Wattestäbchen in Isopropylalkohol (ISO), drücke es aus und wische damit rund um den Silikoneinsatz und über das Sieb. Nimm dann den Einsatz heraus und reinige das Innere des Mundstücks und sein Luftloch mit dem Wattestäbchen. Für eine Tiefenreinigung nimmst du das Sieb und den spiralförmigen Luftkanal aus dem Einsatz, legst alle Teile des Mundstücks in ISO ein, spülst sie gründlich mit Wasser ab und lässt sie an der Luft trocknen, bevor du sie wieder einsetzt. Lege das Gerät selbst niemals in Flüssigkeit ein.",
+      "faq.f6.question": "Wie ändere ich die Einstellungen?",
+      "faq.f6.answer": "Drücke bei eingeschaltetem Gerät fünfmal die Ein-/Aus-Taste, um das Einstellungsmenü zu öffnen. Wechsle mit + oder − zwischen Helligkeit, Haptik (Vibration), °F/°C und Firmware und drücke dann zum Auswählen die Ein-/Aus-Taste."
     }
   },
   "IT": {
@@ -360,7 +366,7 @@
       "step.draw.imageAlt": "Inalazione dal G Pen Elite II",
       "step.draw.bullet.b1": "Quando il dispositivo vibra, **inala lentamente e con regolarità** attraverso il bocchino.",
       "step.draw.bullet.b3": "Il dispositivo si spegne automaticamente dopo **1 minuto** di inattività.",
-      "step.draw.note": "**Dopo la sessione:** Lascia raffreddare, poi usa lo strumento integrato per mescolare il contenuto della camera e spazzolare via i residui. Una pulizia regolare mantiene il sapore al meglio.",
+      "step.draw.note": "**Dopo la sessione:** Lascia raffreddare, poi usa lo strumento integrato per mescolare il contenuto della camera e spazzolare via i residui. Per il bocchino, consulta la risposta sulla pulizia in Domande frequenti.",
       "specs.type.label": "Tipo",
       "specs.type.value": "Vaporizzatore per erbe secche",
       "specs.battery.label": "Batteria",
@@ -390,13 +396,15 @@
       "faq.f2.question": "Come faccio a sapere che è pronto?",
       "faq.f2.answer": "Premi due volte per avviare una sessione: il dispositivo vibra due volte quando raggiunge la temperatura impostata.",
       "faq.f3.question": "Il vapore è scarso o ha un sapore strano",
-      "faq.f3.answer": "Prova con una macinatura più fine e controlla che la camera non sia troppo piena. Usa lo strumento integrato per mescolare il contenuto durante la sessione. Pulisci regolarmente il bocchino e la camera.",
+      "faq.f3.answer": "Prova con una macinatura più fine e controlla che la camera non sia troppo piena. Tra una sessione e l'altra, lascia raffreddare il dispositivo, poi mescola il contenuto con lo strumento integrato. Pulisci regolarmente il bocchino e la camera.",
       "faq.f4.question": "Cosa copre la garanzia?",
       "faq.f4.answer": "L'Elite II è coperto da una **garanzia limitata di 2 anni** che copre l'elettronica e i difetti di fabbricazione. I danni fisici non sono coperti.",
       "video.v1.title": "Come usare l'Elite II",
       "video.v2.title": "Come pulire l'Elite II",
       "faq.f5.question": "Come pulisco il bocchino?",
-      "faq.f5.answer": "Spegni il dispositivo e lascialo raffreddare. Imbevi un cotton fioc di alcol isopropilico (ISO), strizza l'eccesso e passalo intorno all'inserto in silicone e sul retino. Poi togli l'inserto e pulisci con il cotton fioc l'interno del bocchino e il suo foro dell'aria. Per una pulizia profonda, estrai dall'inserto il retino e il percorso dell'aria a spirale, metti in ammollo nell'ISO tutti i pezzi del bocchino, sciacquali bene con acqua e lasciali asciugare all'aria prima di rimontarli."
+      "faq.f5.answer": "Spegni il dispositivo e lascialo raffreddare. Imbevi un cotton fioc di alcol isopropilico (ISO), strizza l'eccesso e passalo intorno all'inserto in silicone e sul retino. Poi togli l'inserto e pulisci con il cotton fioc l'interno del bocchino e il suo foro dell'aria. Per una pulizia profonda, estrai dall'inserto il retino e il percorso dell'aria a spirale, metti in ammollo nell'ISO tutti i pezzi del bocchino, sciacquali bene con acqua e lasciali asciugare all'aria prima di rimontarli. Non immergere mai il dispositivo.",
+      "faq.f6.question": "Come cambio le impostazioni?",
+      "faq.f6.answer": "Con il dispositivo acceso, premi cinque volte il pulsante di accensione per aprire il menu delle impostazioni. Premi + o − per passare tra luminosità, vibrazione, °F/°C e firmware, poi premi il pulsante di accensione per selezionare."
     }
   },
   "FR": {
@@ -460,7 +468,7 @@
       "step.draw.imageAlt": "Inhalation avec le G Pen Elite II",
       "step.draw.bullet.b1": "Une fois que l'appareil a vibré, **aspirez lentement et régulièrement** à travers l'embout.",
       "step.draw.bullet.b3": "L'appareil s'éteint automatiquement après **1 minute** d'inactivité.",
-      "step.draw.note": "**Après votre session :** Laissez refroidir, puis utilisez l'outil intégré pour remuer le contenu de la chambre et brosser les résidus. Un nettoyage régulier préserve toute la saveur.",
+      "step.draw.note": "**Après votre session :** Laissez refroidir, puis utilisez l'outil intégré pour remuer le contenu de la chambre et brosser les résidus. Pour l'embout, consultez la réponse sur le nettoyage dans Questions fréquentes.",
       "specs.type.label": "Type",
       "specs.type.value": "Vaporisateur d'herbes sèches",
       "specs.battery.label": "Batterie",
@@ -490,13 +498,15 @@
       "faq.f2.question": "Comment savoir s'il est prêt ?",
       "faq.f2.answer": "Appuyez deux fois pour démarrer une session : l'appareil vibre deux fois lorsqu'il atteint la température réglée.",
       "faq.f3.question": "La vapeur est faible ou a mauvais goût",
-      "faq.f3.answer": "Essayez une mouture plus fine et vérifiez que la chambre n'est pas trop tassée. Utilisez l'outil intégré pour remuer le contenu en cours de session. Nettoyez régulièrement l'embout et la chambre.",
+      "faq.f3.answer": "Essayez une mouture plus fine et vérifiez que la chambre n'est pas trop tassée. Entre deux sessions, laissez l'appareil refroidir, puis remuez le contenu avec l'outil intégré. Nettoyez régulièrement l'embout et la chambre.",
       "faq.f4.question": "Que couvre la garantie ?",
       "faq.f4.answer": "L'Elite II bénéficie d'une **garantie limitée de 2 ans** couvrant l'électronique et les défauts de fabrication. Les dommages physiques ne sont pas couverts.",
       "video.v1.title": "Utiliser l'Elite II",
       "video.v2.title": "Nettoyer l'Elite II",
       "faq.f5.question": "Comment nettoyer l'embout ?",
-      "faq.f5.answer": "Éteignez l'appareil et laissez-le refroidir. Imbibez un coton-tige d'alcool isopropylique (ISO), essorez l'excédent, puis passez-le autour de l'insert en silicone et sur la grille. Retirez ensuite l'insert et nettoyez au coton-tige l'intérieur de l'embout et son orifice d'air. Pour un nettoyage en profondeur, retirez la grille et le circuit d'air en spirale de l'insert, faites tremper toutes les pièces de l'embout dans l'ISO, rincez-les bien à l'eau et laissez-les sécher à l'air avant de les remettre en place."
+      "faq.f5.answer": "Éteignez l'appareil et laissez-le refroidir. Imbibez un coton-tige d'alcool isopropylique (ISO), essorez l'excédent, puis passez-le autour de l'insert en silicone et sur la grille. Retirez ensuite l'insert et nettoyez au coton-tige l'intérieur de l'embout et son orifice d'air. Pour un nettoyage en profondeur, retirez la grille et le circuit d'air en spirale de l'insert, faites tremper toutes les pièces de l'embout dans l'ISO, rincez-les bien à l'eau et laissez-les sécher à l'air avant de les remettre en place. Ne trempez jamais l'appareil lui-même.",
+      "faq.f6.question": "Comment modifier les réglages ?",
+      "faq.f6.answer": "Lorsque l'appareil est allumé, appuyez cinq fois sur le bouton d'alimentation pour ouvrir le menu des réglages. Appuyez sur + ou − pour passer de la luminosité aux vibrations, aux °F/°C et au firmware, puis appuyez sur le bouton d'alimentation pour sélectionner."
     }
   },
   "PT": {
@@ -560,7 +570,7 @@
       "step.draw.imageAlt": "Tragando pelo G Pen Elite II",
       "step.draw.bullet.b1": "Quando o aparelho vibrar, **trague de forma lenta e constante** pelo bocal.",
       "step.draw.bullet.b3": "O aparelho desliga automaticamente após **1 minuto** de inatividade.",
-      "step.draw.note": "**Depois da sua sessão:** Deixe esfriar e use a ferramenta embutida para mexer o conteúdo da câmara e escovar os resíduos. A limpeza regular mantém o sabor sempre no melhor nível.",
+      "step.draw.note": "**Depois da sua sessão:** Deixe esfriar e use a ferramenta embutida para mexer o conteúdo da câmara e escovar os resíduos. Para limpar o bocal, veja a resposta sobre limpeza em Perguntas frequentes.",
       "specs.type.label": "Tipo",
       "specs.type.value": "Vaporizador de ervas secas",
       "specs.battery.label": "Bateria",
@@ -590,13 +600,15 @@
       "faq.f2.question": "Como sei que está pronto?",
       "faq.f2.answer": "Depois de clicar duas vezes para iniciar uma sessão, o aparelho vibra duas vezes ao atingir a temperatura definida.",
       "faq.f3.question": "O vapor está fraco ou com gosto estranho",
-      "faq.f3.answer": "Experimente uma moagem mais fina e verifique se a câmara não está muito cheia. Use a ferramenta embutida para mexer o conteúdo durante a sessão. Limpe o bocal e a câmara regularmente.",
+      "faq.f3.answer": "Experimente uma moagem mais fina e verifique se a câmara não está muito cheia. Entre uma sessão e outra, deixe esfriar e depois mexa o conteúdo com a ferramenta embutida. Limpe o bocal e a câmara regularmente.",
       "faq.f4.question": "O que a garantia cobre?",
       "faq.f4.answer": "O Elite II tem **garantia limitada de 2 anos** que cobre a parte eletrônica e defeitos de fabricação. Danos físicos não são cobertos.",
       "video.v1.title": "Como usar o Elite II",
       "video.v2.title": "Como limpar o Elite II",
       "faq.f5.question": "Como limpo o bocal?",
-      "faq.f5.answer": "Desligue o aparelho e deixe esfriar. Umedeça um cotonete com álcool isopropílico (ISO), retire o excesso e passe-o ao redor do inserto de silicone e sobre a tela. Depois, remova o inserto e passe o cotonete no interior do bocal e no orifício de ar dele. Para uma limpeza profunda, retire do inserto a tela e o duto de ar em espiral, deixe todas as peças do bocal de molho em ISO, enxágue bem com água e deixe secar ao ar antes de recolocá-las."
+      "faq.f5.answer": "Desligue o aparelho e deixe esfriar. Umedeça um cotonete com álcool isopropílico (ISO), retire o excesso e passe-o ao redor do inserto de silicone e sobre a tela. Depois, remova o inserto e passe o cotonete no interior do bocal e no orifício de ar dele. Para uma limpeza profunda, retire do inserto a tela e o duto de ar em espiral, deixe todas as peças do bocal de molho em ISO, enxágue bem com água e deixe secar ao ar antes de recolocá-las. Nunca mergulhe o aparelho em si.",
+      "faq.f6.question": "Como altero as configurações?",
+      "faq.f6.answer": "Com o aparelho ligado, pressione o botão liga/desliga cinco vezes para abrir o menu de configurações. Pressione + ou − para alternar entre brilho, vibração, °F/°C e firmware e, em seguida, pressione o botão liga/desliga para selecionar."
     }
   },
   "DA": {
@@ -660,7 +672,7 @@
       "step.draw.imageAlt": "Et træk fra G Pen Elite II",
       "step.draw.bullet.b1": "Når enheden vibrerer, så **træk langsomt og jævnt** gennem mundstykket.",
       "step.draw.bullet.b3": "Enheden slukker automatisk efter **1 minut** uden aktivitet.",
-      "step.draw.note": "**Efter din session:** Lad enheden køle af, og brug så stoppeværktøjet til at røre rundt i kammeret og børste rester ud. Regelmæssig rengøring holder smagen på toppen.",
+      "step.draw.note": "**Efter din session:** Lad enheden køle af, og brug så stoppeværktøjet til at røre rundt i kammeret og børste rester ud. Se, hvordan du rengør mundstykket, under »Ofte stillede spørgsmål«.",
       "specs.type.label": "Type",
       "specs.type.value": "Vaporizer til tørre urter",
       "specs.battery.label": "Batteri",
@@ -690,13 +702,15 @@
       "faq.f2.question": "Hvordan ved jeg, at den er klar til brug?",
       "faq.f2.answer": "Når du har dobbelttrykket for at starte en session, vibrerer enheden to gange, når den når din indstillede temperatur.",
       "faq.f3.question": "Dampen er tynd eller smager forkert",
-      "faq.f3.answer": "Prøv en finere kværning, og sørg for, at kammeret ikke er pakket for hårdt. Brug det indbyggede stoppeværktøj til at røre rundt i materialet midt i sessionen. Rengør mundstykket og kammeret regelmæssigt.",
+      "faq.f3.answer": "Prøv en finere kværning, og sørg for, at kammeret ikke er pakket for hårdt. Lad enheden køle af mellem sessionerne, og brug derefter det indbyggede stoppeværktøj til at røre rundt i materialet. Rengør mundstykket og kammeret regelmæssigt.",
       "faq.f4.question": "Hvad dækker garantien?",
       "faq.f4.answer": "Elite II leveres med **2 års begrænset garanti**, der dækker elektronik og fabrikationsfejl. Fysisk skade er ikke dækket.",
       "video.v1.title": "Sådan bruger du Elite II",
       "video.v2.title": "Sådan rengør du Elite II",
       "faq.f5.question": "Hvordan rengør jeg mundstykket?",
-      "faq.f5.answer": "Sluk enheden, og lad den køle af. Dyp en vatpind i isopropylalkohol (ISO), pres det overskydende ud, og rens rundt om silikoneindsatsen og hen over sien. Tag derefter indsatsen ud, og rens indersiden af mundstykket og dets lufthul med vatpinden. Til en grundig rengøring skal du tage sien og den spiralformede luftvej ud af indsatsen, lægge alle mundstykkets dele i blød i ISO, skylle dem grundigt med vand og lade dem lufttørre, før du sætter dem i igen."
+      "faq.f5.answer": "Sluk enheden, og lad den køle af. Dyp en vatpind i isopropylalkohol (ISO), pres det overskydende ud, og rens rundt om silikoneindsatsen og hen over sien. Tag derefter indsatsen ud, og rens indersiden af mundstykket og dets lufthul med vatpinden. Til en grundig rengøring skal du tage sien og den spiralformede luftvej ud af indsatsen, lægge alle mundstykkets dele i blød i ISO, skylle dem grundigt med vand og lade dem lufttørre, før du sætter dem i igen. Læg aldrig selve enheden i blød.",
+      "faq.f6.question": "Hvordan ændrer jeg indstillingerne?",
+      "faq.f6.answer": "Tryk fem gange på tænd/sluk-knappen, mens enheden er tændt, for at åbne indstillingsmenuen. Tryk på + eller − for at skifte mellem lysstyrke, haptik (vibration), °F/°C og firmware, og tryk derefter på tænd/sluk-knappen for at vælge."
     }
   },
   "SV": {
@@ -760,7 +774,7 @@
       "step.draw.imageAlt": "Ett drag från G Pen Elite II",
       "step.draw.bullet.b1": "När enheten vibrerar **drar du långsamt och jämnt** genom munstycket.",
       "step.draw.bullet.b3": "Enheten stängs av automatiskt efter **1 minut** utan aktivitet.",
-      "step.draw.note": "**Efter sessionen:** Låt enheten svalna, rör sedan om i kammaren med petverktyget och borsta ur rester. Regelbunden rengöring håller smaken på topp.",
+      "step.draw.note": "**Efter sessionen:** Låt enheten svalna, rör sedan om i kammaren med petverktyget och borsta ur rester. Hur du rengör munstycket står under ”Vanliga frågor”.",
       "specs.type.label": "Typ",
       "specs.type.value": "Örtvaporizer",
       "specs.battery.label": "Batteri",
@@ -790,13 +804,15 @@
       "faq.f2.question": "Hur vet jag att den är redo?",
       "faq.f2.answer": "När du har dubbelklickat för att starta en session vibrerar enheten två gånger när den når din inställda temperatur.",
       "faq.f3.question": "Ångan är tunn eller smakar konstigt",
-      "faq.f3.answer": "Prova att mala finare och kontrollera att kammaren inte är för hårt packad. Rör om i fyllningen med det inbyggda petverktyget mitt i sessionen. Rengör munstycket och kammaren regelbundet.",
+      "faq.f3.answer": "Prova att mala finare och kontrollera att kammaren inte är för hårt packad. Låt enheten svalna mellan sessionerna och rör sedan om i fyllningen med det inbyggda petverktyget. Rengör munstycket och kammaren regelbundet.",
       "faq.f4.question": "Vad täcker garantin?",
       "faq.f4.answer": "Elite II har **2 års begränsad garanti** som täcker elektronik och tillverkningsfel. Fysiska skador täcks inte.",
       "video.v1.title": "Så använder du Elite II",
       "video.v2.title": "Så rengör du Elite II",
       "faq.f5.question": "Hur rengör jag munstycket?",
-      "faq.f5.answer": "Stäng av enheten och låt den svalna. Doppa en bomullspinne i isopropylalkohol (ISO), pressa ur överskottet och torka runt silikoninsatsen och över silen. Ta sedan ur insatsen och rengör munstyckets insida och lufthål med bomullspinnen. För en djuprengöring tar du ut silen och den spiralformade luftvägen ur insatsen, blötlägger alla munstycksdelar i ISO, sköljer dem noga med vatten och låter dem lufttorka innan du sätter tillbaka dem."
+      "faq.f5.answer": "Stäng av enheten och låt den svalna. Doppa en bomullspinne i isopropylalkohol (ISO), pressa ur överskottet och torka runt silikoninsatsen och över silen. Ta sedan ur insatsen och rengör munstyckets insida och lufthål med bomullspinnen. För en djuprengöring tar du ut silen och den spiralformade luftvägen ur insatsen, blötlägger alla munstycksdelar i ISO, sköljer dem noga med vatten och låter dem lufttorka innan du sätter tillbaka dem. Blötlägg aldrig själva enheten.",
+      "faq.f6.question": "Hur ändrar jag inställningarna?",
+      "faq.f6.answer": "Tryck fem gånger på strömknappen när enheten är på för att öppna inställningsmenyn. Tryck på + eller − för att växla mellan ljusstyrka, haptik (vibration), °F/°C och firmware, och tryck sedan på strömknappen för att välja."
     }
   },
   "PL": {
@@ -860,7 +876,7 @@
       "step.draw.imageAlt": "Zaciąganie się przez G Pen Elite II",
       "step.draw.bullet.b1": "Gdy urządzenie zawibruje, **zaciągaj się powoli i równomiernie** przez ustnik.",
       "step.draw.bullet.b3": "Urządzenie wyłącza się automatycznie po **1 minucie** bezczynności.",
-      "step.draw.note": "**Po sesji:** odczekaj, aż urządzenie ostygnie, a następnie przemieszaj zawartość komory szpikulcem i usuń osady szczoteczką. Regularne czyszczenie zapewnia najlepszy smak.",
+      "step.draw.note": "**Po sesji:** odczekaj, aż urządzenie ostygnie, a następnie przemieszaj zawartość komory szpikulcem i usuń osady szczoteczką. Jak wyczyścić ustnik, przeczytasz w sekcji „Częste pytania”.",
       "specs.type.label": "Typ",
       "specs.type.value": "Waporyzator do suszu",
       "specs.battery.label": "Bateria",
@@ -890,13 +906,15 @@
       "faq.f2.question": "Skąd mam wiedzieć, że urządzenie jest gotowe?",
       "faq.f2.answer": "Po dwukrotnym kliknięciu, które rozpoczyna sesję, urządzenie zawibruje dwa razy, gdy osiągnie ustawioną temperaturę.",
       "faq.f3.question": "Para jest rzadka lub ma dziwny smak",
-      "faq.f3.answer": "Zmiel susz drobniej i upewnij się, że komora nie jest zbyt mocno ubita. W trakcie sesji przemieszaj susz wbudowanym szpikulcem. Regularnie czyść ustnik i komorę.",
+      "faq.f3.answer": "Zmiel susz drobniej i upewnij się, że komora nie jest zbyt mocno ubita. Między sesjami odczekaj, aż urządzenie ostygnie, a następnie przemieszaj susz wbudowanym szpikulcem. Regularnie czyść ustnik i komorę.",
       "faq.f4.question": "Co obejmuje gwarancja?",
       "faq.f4.answer": "Elite II jest objęty **ograniczoną gwarancją na 2 lata**, obejmującą elektronikę i wady produkcyjne. Gwarancja nie obejmuje uszkodzeń mechanicznych.",
       "video.v1.title": "Jak używać Elite II",
       "video.v2.title": "Jak czyścić Elite II",
       "faq.f5.question": "Jak wyczyścić ustnik?",
-      "faq.f5.answer": "Wyłącz urządzenie i odczekaj, aż ostygnie. Zanurz patyczek higieniczny w alkoholu izopropylowym (ISO), wyciśnij nadmiar i przetrzyj okolice silikonowego wkładu oraz sitko. Następnie wyjmij wkład i przetrzyj patyczkiem wnętrze ustnika i jego otwór powietrzny. Aby gruntownie wyczyścić ustnik, wyjmij z wkładu sitko i spiralny kanał powietrzny, namocz wszystkie części ustnika w ISO, dokładnie opłucz je wodą i pozostaw do wyschnięcia na powietrzu, zanim włożysz je z powrotem."
+      "faq.f5.answer": "Wyłącz urządzenie i odczekaj, aż ostygnie. Zanurz patyczek higieniczny w alkoholu izopropylowym (ISO), wyciśnij nadmiar i przetrzyj okolice silikonowego wkładu oraz sitko. Następnie wyjmij wkład i przetrzyj patyczkiem wnętrze ustnika i jego otwór powietrzny. Aby gruntownie wyczyścić ustnik, wyjmij z wkładu sitko i spiralny kanał powietrzny, namocz wszystkie części ustnika w ISO, dokładnie opłucz je wodą i pozostaw do wyschnięcia na powietrzu, zanim włożysz je z powrotem. Nigdy nie namaczaj samego urządzenia.",
+      "faq.f6.question": "Jak zmienić ustawienia?",
+      "faq.f6.answer": "Gdy urządzenie jest włączone, naciśnij pięć razy przycisk zasilania, aby otworzyć menu ustawień. Naciskaj + lub −, aby przechodzić między jasnością, wibracjami, °F/°C i oprogramowaniem, a następnie naciśnij przycisk zasilania, aby wybrać."
     }
   }
 }

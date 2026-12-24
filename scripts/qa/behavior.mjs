@@ -56,17 +56,25 @@ const tests = {
     ok("page behind is inert", await p.eval(`!!document.querySelector("main").closest("[inert]")`));
     await p.key("Escape"); await sleep(400); ok("Escape closes it and focus returns", await p.eval(`document.getElementById("product-sheet").hidden&&document.activeElement.id==="guides-btn"`), await p.eval("document.activeElement.id"));
     await p.click("#guides-btn"); await sleep(400); await p.click('#product-sheet a[href*="melt"]'); await p.idle(400); ok("sheet link opens the Melt guide", (await p.path()) === "/melt/", await p.path());
+    await p.click("#guides-btn"); await sleep(400); await p.click("#product-sheet .sheet-id"); await p.idle(400); ok("sheet link opens the identify page", (await p.path()) === "/identify/", await p.path());
     await done("menus", p);
     p = await open("/hydout/"); await p.eval(`document.getElementById("lang-btn").focus()`);
     await p.key("ArrowDown"); await p.key("End"); ok("menu arrows and End work", (await p.eval(`document.activeElement.dataset.lang`)) === "DA", await p.eval("document.activeElement.outerHTML.slice(0,90)"));
     await p.key("Escape"); ok("Escape closes the menu", await p.eval(`document.getElementById("lang-drop").hidden&&document.activeElement.id==="lang-btn"`)); await done("menu keyboard", p);
   },
   async links() {
+    let q = await open("/roam/");
+    for (const id of ["help", "upgrade", "use"]) {
+      await q.click(`.bottom-nav a[href="#${id}"]`); await sleep(1200);
+      const at = await q.eval(`(()=>{const s=document.getElementById("${id}"),h=s.querySelector("h2");return{focus:document.activeElement===h,top:Math.round(h.getBoundingClientRect().top),bar:Math.round(document.getElementById("bar").getBoundingClientRect().bottom),marked:!!document.querySelector('.bottom-nav a[href="#${id}"][aria-current="true"]')}})()`);
+      ok("nav tap to #" + id + " lands on its heading, focused and marked", at.focus && at.marked && at.top >= at.bar - 2 && at.top < at.bar + 90, at);
+    }
+    await done("nav taps", q);
     let p = await open("/dash-plus/#faq-3");
     ok("#faq-3 opens and is on screen", await p.eval(`(()=>{const e=document.getElementById("faq-3"),r=e.getBoundingClientRect(),t=(document.querySelector("header,.bar")||{getBoundingClientRect:()=>({bottom:0})}).getBoundingClientRect().bottom;return (e.open||e.closest("details[open]")!==null)&&r.top>=0&&r.top<innerHeight})()`)); await p.close();
     p = await open("/dash-plus/#50%"); await p.click("#guides-btn"); await sleep(300); await p.key("Escape"); await sleep(400);
     ok("a malformed #hash breaks nothing", await p.eval(`document.getElementById("product-sheet").hidden`) && !p.log.errors.length, p.log.errors); await p.close();
-    for (const [from, want] of [["/HYDOUT/", "/hydout/"], ["/dashplus", "/dash-plus/"], ["/es/Micro2/", "/es/micro-ii/"], ["/en/hydout/", "/hydout/"], ["/ES/", "/es/"], ["/pt-br/melt/", "/pt/melt/"], ["/hydout.", "/hydout/"], ["/hydout.html", "/hydout/"], ["/g-pen-hydout/", "/hydout/"], ["/dash%20ii/", "/dash-ii/"], ["/dash_ii/", "/dash-ii/"], ["/constructor/", "/constructor/"], ["/nope/", "/nope/"]]) {
+    for (const [from, want] of [["/HYDOUT/", "/hydout/"], ["/dashplus", "/dash-plus/"], ["/es/Micro2/", "/es/micro-ii/"], ["/en/hydout/", "/hydout/?lang=en"], ["/ES/", "/es/"], ["/pt-br/melt/", "/pt/melt/"], ["/hydout.", "/hydout/"], ["/hydout.html", "/hydout/"], ["/g-pen-hydout/", "/hydout/"], ["/dash%20ii/", "/dash-ii/"], ["/dash_ii/", "/dash-ii/"], ["/constructor/", "/constructor/"], ["/nope/", "/nope/"]]) {
       p = await open(from, { lang: (want.match(/^\/(es|pt)\//) || [])[1] || "en-US" }); ok(from + " goes to " + want, (await p.path()) === want, await p.path()); await p.close();
     }
   },

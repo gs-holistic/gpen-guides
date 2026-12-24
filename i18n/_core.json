@@ -36,7 +36,7 @@
     "cs_eyebrow": "Questions about a product?",
     "cs_title": "Talk to our team.",
     "cs_text": "Our customer service team has been with us since day one, with over 15 years of hands-on experience with our devices. They know these products inside and out, and they'd be happy to walk you through anything or go over any additional questions you might have. We love to chat all things cannabis and vaporizers with you.",
-    "cs_hours": "Mon–Fri · 10:00 AM – 6:00 PM EST"
+    "cs_hours": "Mon–Fri · 10:00 AM – 6:00 PM ET"
   },
   "ES": {
     "cat_hydout": "Batería para cartuchos 510",
@@ -74,7 +74,7 @@
     "cs_eyebrow": "¿Preguntas sobre un producto?",
     "cs_title": "Habla con nuestro equipo.",
     "cs_text": "Nuestro equipo de atención al cliente está con nosotros desde el primer día y tiene más de 15 años de experiencia práctica con nuestros dispositivos. Conocen estos productos a la perfección y con gusto te guiarán paso a paso o resolverán cualquier otra duda que tengas. Nos encanta conversar contigo sobre todo lo relacionado con el cannabis y los vaporizadores.",
-    "cs_hours": "Lun–Vie · 10:00 a. m. – 6:00 p. m. EST"
+    "cs_hours": "Lun–Vie · 10:00 a. m. – 6:00 p. m. ET"
   },
   "DE": {
     "cat_hydout": "510-Cartridge-Akku",
@@ -112,7 +112,7 @@
     "cs_eyebrow": "Fragen zu einem Produkt?",
     "cs_title": "Sprich mit unserem Team.",
     "cs_text": "Unser Kundenservice ist von Anfang an dabei und bringt über 15 Jahre praktische Erfahrung mit unseren Geräten mit. Das Team kennt diese Produkte wie seine Westentasche und führt dich gern Schritt für Schritt durch alles oder beantwortet weitere Fragen, die du hast. Wir sprechen gern mit dir über alles rund um Cannabis und Vaporizer.",
-    "cs_hours": "Mo–Fr · 10:00–18:00 Uhr EST"
+    "cs_hours": "Mo–Fr · 10:00–18:00 Uhr ET"
   },
   "IT": {
     "cat_hydout": "Batteria per cartucce 510",
@@ -150,7 +150,7 @@
     "cs_eyebrow": "Domande su un prodotto?",
     "cs_title": "Parla con il nostro team.",
     "cs_text": "Il nostro team di assistenza clienti è con noi fin dal primo giorno e vanta oltre 15 anni di esperienza diretta con i nostri dispositivi. Conosce questi prodotti alla perfezione e sarà felice di guidarti passo passo o di rispondere a qualsiasi altra domanda tu abbia. Ci piace chiacchierare con te di tutto ciò che riguarda la cannabis e i vaporizzatori.",
-    "cs_hours": "Lun–Ven · 10:00–18:00 EST"
+    "cs_hours": "Lun–Ven · 10:00–18:00 ET"
   },
   "FR": {
     "cat_hydout": "Batterie pour cartouches 510",
@@ -188,7 +188,7 @@
     "cs_eyebrow": "Une question sur un produit ?",
     "cs_title": "Parlez à notre équipe.",
     "cs_text": "Notre service client est à nos côtés depuis le premier jour et cumule plus de 15 ans d'expérience concrète avec nos appareils. Il connaît ces produits sur le bout des doigts et se fera un plaisir de vous accompagner pas à pas ou de répondre à toutes vos autres questions. Nous adorons échanger avec vous sur tout ce qui touche au cannabis et aux vaporisateurs.",
-    "cs_hours": "Lun–Ven · 10 h – 18 h EST"
+    "cs_hours": "Lun–Ven · 10 h – 18 h ET"
   },
   "PT": {
     "cat_hydout": "Bateria para cartuchos 510",
@@ -226,7 +226,7 @@
     "cs_eyebrow": "Dúvidas sobre algum produto?",
     "cs_title": "Fale com a nossa equipe.",
     "cs_text": "Nossa equipe de atendimento ao cliente está com a gente desde o primeiro dia e tem mais de 15 anos de experiência prática com nossos dispositivos. Eles conhecem esses produtos de cor e salteado e vão adorar ajudar você passo a passo ou tirar qualquer outra dúvida que você tenha. A gente adora bater um papo com você sobre tudo o que envolve cannabis e vaporizadores.",
-    "cs_hours": "Seg–Sex · 10h – 18h EST"
+    "cs_hours": "Seg–Sex · 10h – 18h ET"
   },
   "DA": {
     "cat_hydout": "510-patronbatteri",
@@ -264,7 +264,7 @@
     "cs_eyebrow": "Spørgsmål om et produkt?",
     "cs_title": "Tal med vores team.",
     "cs_text": "Vores kundeservice har været med os fra dag ét og har over 15 års praktisk erfaring med vores enheder. De kender produkterne ud og ind og guider dig gerne igennem alt eller svarer på de spørgsmål, du ellers måtte have. Vi elsker at snakke cannabis og vaporizere med dig.",
-    "cs_hours": "Man–fre · kl. 10.00–18.00 EST"
+    "cs_hours": "Man–fre · kl. 10.00–18.00 ET"
   },
   "SV": {
     "cat_hydout": "Batteri för 510-patroner",
@@ -302,7 +302,7 @@
     "cs_eyebrow": "Frågor om en produkt?",
     "cs_title": "Prata med vårt team.",
     "cs_text": "Vår kundtjänst har funnits med oss sedan dag ett och har över 15 års praktisk erfarenhet av våra enheter. De kan produkterna utan och innan och guidar dig gärna genom allt eller svarar på andra frågor du kan ha. Vi älskar att prata cannabis och vaporizers med dig.",
-    "cs_hours": "Mån–fre · 10.00–18.00 EST"
+    "cs_hours": "Mån–fre · 10.00–18.00 ET"
   },
   "PL": {
     "cat_hydout": "Bateria do kartridży 510",
@@ -340,6 +340,6 @@
     "cs_eyebrow": "Masz pytania o produkt?",
     "cs_title": "Porozmawiaj z naszym zespołem.",
     "cs_text": "Nasz zespół obsługi klienta jest z nami od pierwszego dnia i ma ponad 15 lat praktycznego doświadczenia z naszymi urządzeniami. Zna te produkty od podszewki i chętnie przeprowadzi cię przez wszystko krok po kroku albo odpowie na każde dodatkowe pytanie. Uwielbiamy rozmawiać z tobą o wszystkim, co dotyczy konopi i waporyzatorów.",
-    "cs_hours": "Pn–Pt · 10:00–18:00 EST"
+    "cs_hours": "Pn–Pt · 10:00–18:00 ET"
   }
 }

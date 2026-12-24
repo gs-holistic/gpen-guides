@@ -143,13 +143,17 @@
       "id": "clean",
       "title": "Clean",
       "image": "images/dash-ii-step-04-clean.jpg",
-      "imageAlt": "Cleaning the Dash II mouthpiece filter screen and bowl",
+      "imageAlt": "Cleaning the Dash II mouthpiece filter screen and chamber",
       "image2": null,
       "image2Alt": null,
       "bullets": [
         {
+          "id": "b4",
+          "text": "Turn it off and let it **cool completely** first."
+        },
+        {
           "id": "b1",
-          "text": "Clean the **mouthpiece filter screen & bowl** after every use with the pick tool."
+          "text": "Clean the **mouthpiece filter screen and chamber** with the pick tool after every use."
         },
         {
           "id": "b2",
@@ -163,7 +167,7 @@
       "press": [],
       "note": {
         "type": "warning",
-        "text": "**Never soak the battery** in alcohol or any liquid."
+        "text": "**Never soak the device** in alcohol or any liquid."
       },
       "helpWidget": false
     }
@@ -240,7 +244,7 @@
     {
       "id": "f1",
       "question": "How do I turn it on?",
-      "answer": "Hold the main button for 3 seconds. The device will vibrate and the display will turn on, indicating it is powered up and ready."
+      "answer": "Hold the center button for 3 seconds. The device will vibrate and the display will turn on, indicating it is powered up and ready."
     },
     {
       "id": "f2",
@@ -250,7 +254,7 @@
     {
       "id": "f3",
       "question": "My vapor tastes burnt. What's wrong?",
-      "answer": "You may have the temperature too high, or the bowl may need cleaning. Try a lower temperature setting and clean the screen and bowl with the pick tool after each session."
+      "answer": "You may have the temperature too high, or the chamber may need cleaning. Try a lower temperature setting. After each session, let the device cool, then clean the filter screen and chamber with the pick tool."
     },
     {
       "id": "f4",
@@ -270,7 +274,12 @@
     {
       "id": "f7",
       "question": "Device won't turn on",
-      "answer": "Hold the main button for a full 3 seconds. If nothing happens, charge it with a USB-C cable and try again. If it still won't turn on after a full charge, contact G Pen support."
+      "answer": "Hold the center button for a full 3 seconds. If nothing happens, charge it with a USB-C cable and try again. If it still won't turn on after a full charge, contact G Pen support."
+    },
+    {
+      "id": "f8",
+      "question": "Vapor is thin or weak",
+      "answer": "Use an even, consistent grind and make sure the chamber is full but not packed tight. Let the device cool, clean the filter screen and chamber, then try a higher temperature. Long, sustained draws work best."
     }
   ],
   "videos": [

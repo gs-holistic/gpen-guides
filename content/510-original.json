@@ -213,7 +213,7 @@
     {
       "id": "f1",
       "question": "Nothing happens when I press the button",
-      "answer": "Press the button five times quickly to power the device on. The LED will light up to confirm it is on. If the LED still doesn't respond, charge the device and try again."
+      "answer": "It turns itself off after 10 minutes. Press the button five times quickly to turn it back on, and the LED will light up to confirm. If the LED still doesn't respond, charge the device and try again."
     },
     {
       "id": "f2",

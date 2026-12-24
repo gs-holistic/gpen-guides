@@ -46,6 +46,16 @@ for u, t in pages.items():
         if page in pages:
             if q.fragment and unquote(q.fragment) not in ids[page]: err(u, "missing anchor", r)
         elif not (ROOT / unquote(q.path.lstrip("/"))).is_file(): err(u, "broken link", r)
+# English pages show the template's own text: it must match the English the translations came from
+norm = lambda s: re.sub(r"[\u00a0\u202f]", " ", s).replace("\u2011", "-").strip()
+core = json.loads((ROOT / "i18n/_core.json").read_text())["EN"]
+for u, t in pages.items():
+    slug = u.replace(SITE, "").strip("/")
+    if "/" in slug or len(slug) == 2: continue
+    f = ROOT / f"i18n/{slug}.json"; d = json.loads(f.read_text())["EN"] if f.is_file() else {}
+    en = {**core, **d.get("shell", d)}
+    for tag, key, text in re.findall(r'<(\w+)[^>]*\sdata-i18n="([^"]+)"[^>]*>([^<]*)</\1>', t):
+        if isinstance(en.get(key), str) and norm(html.unescape(text)) != norm(en[key]): err(u, "English text differs from i18n EN:", key, text[:50])
 for u, a in alts.items():
     for h, v in a.items():
         if v not in alts: err(u, "hreflang to a page that isn't there", v)

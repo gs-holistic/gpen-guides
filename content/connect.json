@@ -10,7 +10,7 @@
       "bullets": [
         {
           "id": "b1",
-          "text": "Plug a **Micro USB cable** into the port on the side of the battery housing."
+          "text": "Plug a **Micro USB cable** into the port on the battery, on the same side as the power button."
         },
         {
           "id": "b2",
@@ -71,7 +71,7 @@
         },
         {
           "id": "b3",
-          "text": "Attach the **battery** to the tank to complete the connection."
+          "text": "Attach the **battery** to the round plate on the side of the housing."
         }
       ],
       "press": [],
@@ -92,7 +92,7 @@
         },
         {
           "id": "b2",
-          "text": "Draw through your water piece while heating."
+          "text": "Double-click to start heating, then draw through your water piece."
         }
       ],
       "press": [
@@ -221,17 +221,17 @@
     {
       "id": "f1",
       "question": "Device won't turn on",
-      "answer": "Click the button 5 times quickly. Make sure the battery is attached to the tank. The connection must be complete for power to work. If nothing happens, charge the device first."
+      "answer": "Click the button 5 times quickly. Make sure the battery is attached to the side of the housing and the tank is screwed in all the way. If nothing happens, charge the device first."
     },
     {
       "id": "f2",
       "question": "The LED blinks 3 times",
-      "answer": "Three blinks as it turns on is normal: the Connect is on. Three **red** blinks at any other time mean a short circuit or a loose tank. Take off the battery, unscrew the tank, screw it back in tightly, reattach the battery and try again."
+      "answer": "Three blinks as it turns on is normal: the Connect is on. Three **red** blinks at any other time mean a short circuit or a loose tank. Let it cool for at least 2 minutes, then take off the battery, unscrew the tank, screw it back in tightly, reattach the battery and try again."
     },
     {
       "id": "f3",
       "question": "Vapor is thin or has poor flavor",
-      "answer": "Try a higher voltage setting (3× to cycle). Make sure the concentrate is on the ceramic plate, not the walls of the chamber. If it isn't heating well, loosen the tank, screw it back in tightly and fully charge the battery. Clean the tank regularly. Residue buildup is the most common cause of reduced performance."
+      "answer": "Try a higher voltage setting (3× to cycle). Make sure the concentrate is on the ceramic plate, not the walls of the chamber. If it isn't heating well, let it cool for at least 2 minutes, loosen the tank, screw it back in tightly and fully charge the battery. Clean the tank regularly. Residue buildup is the most common cause of reduced performance."
     },
     {
       "id": "f4",

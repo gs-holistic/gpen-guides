@@ -14,7 +14,7 @@
         },
         {
           "id": "b2",
-          "text": "**Red LED** = charging · **Green LED** = fully charged."
+          "text": "**Flashing red** = charging · **Solid green** = fully charged."
         },
         {
           "id": "b3",
@@ -53,7 +53,7 @@
       "press": [],
       "note": {
         "type": "tip",
-        "text": "**Less is more.** A small, rice-sized amount of concentrate works best. Overfilling the chamber clogs the airpath."
+        "text": "**Less is more.** A small, rice-sized amount of concentrate works best. Overfilling the chamber clogs the air path."
       },
       "helpWidget": false
     },
@@ -107,7 +107,7 @@
       "bullets": [
         {
           "id": "b1",
-          "text": "The LED **flashes, then goes solid**, and the device **vibrates** when the chamber is ready."
+          "text": "Double-click to start heating. The LED **flashes, then goes solid**, and the device **vibrates** when the chamber is ready."
         },
         {
           "id": "b2",
@@ -140,7 +140,7 @@
       ],
       "note": {
         "type": "hazard",
-        "text": "**Hot surface:** Do not touch the tank or tank cover for at least 5 minutes after use."
+        "text": "**Hot surface:** Do not touch the tank or take off the mouthpiece assembly for at least 5 minutes after use."
       },
       "helpWidget": false
     },
@@ -162,15 +162,22 @@
         },
         {
           "id": "b3",
-          "text": "Separate the **ceramic airpath** from the mouthpiece's **silicone sleeve** to clean it."
+          "text": "Separate the **ceramic air path** from the mouthpiece's **silicone sleeve** to clean it."
         },
         {
           "id": "b4",
-          "text": "Soak the mouthpiece in **isopropyl alcohol (ISO)** and clean the airpath with a **cotton swab**."
+          "text": "Soak the mouthpiece in **isopropyl alcohol (ISO)** and clean the air path with a **cotton swab**."
+        },
+        {
+          "id": "b5",
+          "text": "Let every part **dry completely** before you put it back together and heat it."
         }
       ],
       "press": [],
-      "note": null,
+      "note": {
+        "type": "warning",
+        "text": "**Never soak the battery** in alcohol or any liquid."
+      },
       "helpWidget": false
     }
   ],
@@ -246,7 +253,7 @@
     {
       "id": "f1",
       "question": "Device won't turn on",
-      "answer": "Click the button 5 times quickly. If nothing happens, charge the device. The LED will turn red when charging. Make sure the tank is fully twisted onto the battery before trying again."
+      "answer": "Click the button 5 times quickly. If nothing happens, charge the device. The LED flashes red while it charges. Make sure the tank is fully twisted onto the battery before trying again."
     },
     {
       "id": "f2",
@@ -256,12 +263,12 @@
     {
       "id": "f3",
       "question": "Airflow feels blocked",
-      "answer": "Remove the mouthpiece assembly and check for buildup. Soak the mouthpiece in isopropyl alcohol and clean the airpath with a cotton swab. Overfilling the chamber is the most common cause."
+      "answer": "Wait 5 minutes after use, then remove the mouthpiece assembly and check for buildup. Soak the mouthpiece in isopropyl alcohol (ISO), clean the air path with a cotton swab, and let every part dry completely before you put it back together. Overfilling the chamber is the most common cause."
     },
     {
       "id": "f4",
       "question": "The LED flashes red and green",
-      "answer": "Red and green flashing five times means a tank connection problem. Twist off the mouthpiece assembly and the tank, clean the connection threads, then screw the tank back on firmly."
+      "answer": "Red and green flashing five times means a tank connection problem. If you've just used it, wait 5 minutes first. Twist off the mouthpiece assembly and the tank, clean the connection threads, then screw the tank back on firmly."
     }
   ],
   "videos": [

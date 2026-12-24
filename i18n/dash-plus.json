@@ -105,11 +105,13 @@
       "faq.f3.question": "Vapor is thin or tastes off",
       "faq.f3.answer": "Try a finer grind and make sure the chamber isn't overpacked. Clean the mouthpiece and air path regularly. Residue buildup is the most common cause of reduced vapor and off flavor.",
       "faq.f4.question": "What do the error codes mean?",
-      "faq.f4.answer": "The Dash+ shows a code when something needs attention. **Overheating:** turn it off, wait five minutes, and turn it back on. **E02** (temperature sensor problem) or **E08** (heating coil not connected): contact G Pen support. If the overheating message keeps coming back, contact support too.",
+      "faq.f4.answer": "The Dash+ shows a code when something needs attention. **E02** (temperature sensor problem) or **E08** (heating coil not connected): contact G Pen support. If it shows an **overheating** message, turn it off, wait five minutes, and turn it back on. If the message keeps coming back, contact support too.",
       "faq.f5.question": "What does the warranty cover?",
       "faq.f5.answer": "The Dash+ comes with a **2-Year Limited Warranty** covering electronics and manufacturing defects. Physical damage is not covered.",
       "video.v1.title": "Using the Dash+",
-      "video.v2.title": "Cleaning the Dash+"
+      "video.v2.title": "Cleaning the Dash+",
+      "faq.f6.question": "How do I change the settings?",
+      "faq.f6.answer": "With the device on, press the power button five times to open the settings menu. Press Left or Right to move between session timer, temperature unit (°F/°C), brightness and haptics (vibration), then press the power button to confirm."
     }
   },
   "ES": {
@@ -218,11 +220,13 @@
       "faq.f3.question": "El vapor es escaso o tiene mal sabor",
       "faq.f3.answer": "Prueba con una molienda más fina y asegúrate de que la cámara no esté demasiado llena. Limpia la boquilla y el conducto de aire con regularidad. La acumulación de residuos es la causa más común de menos vapor y sabor desagradable.",
       "faq.f4.question": "¿Qué significan los códigos de error?",
-      "faq.f4.answer": "El Dash+ muestra un código cuando algo requiere atención. **Sobrecalentamiento:** apágalo, espera cinco minutos y vuelve a encenderlo. **E02** (problema con el sensor de temperatura) o **E08** (resistencia de calentamiento sin conexión): comunícate con el soporte de G Pen. Si el aviso de sobrecalentamiento vuelve a aparecer, comunícate también con soporte.",
+      "faq.f4.answer": "El Dash+ muestra un código cuando algo requiere atención. **E02** (problema con el sensor de temperatura) o **E08** (resistencia de calentamiento sin conexión): comunícate con el soporte de G Pen. Si muestra un aviso de **sobrecalentamiento**, apágalo, espera cinco minutos y vuelve a encenderlo. Si el aviso vuelve a aparecer, comunícate también con soporte.",
       "faq.f5.question": "¿Qué cubre la garantía?",
       "faq.f5.answer": "El Dash+ incluye una **garantía limitada de 2 años** que cubre los componentes electrónicos y defectos de fabricación. Los daños físicos no están cubiertos.",
       "video.v1.title": "Cómo usar el Dash+",
-      "video.v2.title": "Cómo limpiar el Dash+"
+      "video.v2.title": "Cómo limpiar el Dash+",
+      "faq.f6.question": "¿Cómo cambio la configuración?",
+      "faq.f6.answer": "Con el dispositivo encendido, presiona el botón de encendido cinco veces para abrir el menú de configuración. Presiona Izquierda o Derecha para moverte entre temporizador de sesión, unidad de temperatura (°F/°C), brillo y vibración, y luego presiona el botón de encendido para confirmar."
     }
   },
   "DE": {
@@ -331,11 +335,13 @@
       "faq.f3.question": "Der Dampf ist dünn oder schmeckt komisch",
       "faq.f3.answer": "Probiere ein feineres Mahlgut und achte darauf, dass die Kammer nicht zu voll ist. Reinige Mundstück und Luftweg regelmäßig. Ablagerungen sind die häufigste Ursache für weniger Dampf und einen unangenehmen Geschmack.",
       "faq.f4.question": "Was bedeuten die Fehlercodes?",
-      "faq.f4.answer": "Der Dash+ zeigt einen Code an, wenn etwas nicht stimmt. **Überhitzung:** Schalte das Gerät aus, warte fünf Minuten und schalte es wieder ein. **E02** (Problem mit dem Temperatursensor) oder **E08** (Heizspule nicht verbunden): Wende dich an den G Pen Support. Erscheint die Überhitzungsmeldung immer wieder, wende dich ebenfalls an den Support.",
+      "faq.f4.answer": "Der Dash+ zeigt einen Code an, wenn etwas nicht stimmt. **E02** (Problem mit dem Temperatursensor) oder **E08** (Heizspule nicht verbunden): Wende dich an den G Pen Support. Zeigt er eine Meldung zur **Überhitzung** an, schalte das Gerät aus, warte fünf Minuten und schalte es wieder ein. Erscheint die Meldung immer wieder, wende dich ebenfalls an den Support.",
       "faq.f5.question": "Was deckt die Garantie ab?",
       "faq.f5.answer": "Für den Dash+ gilt eine **eingeschränkte Garantie von 2 Jahren** auf Elektronik und Herstellungsfehler. Physische Schäden sind nicht abgedeckt.",
       "video.v1.title": "Den Dash+ verwenden",
-      "video.v2.title": "Den Dash+ reinigen"
+      "video.v2.title": "Den Dash+ reinigen",
+      "faq.f6.question": "Wie ändere ich die Einstellungen?",
+      "faq.f6.answer": "Drücke bei eingeschaltetem Gerät fünfmal die Ein-/Aus-Taste, um das Einstellungsmenü zu öffnen. Wechsle mit Links oder Rechts zwischen Session-Timer, Temperatureinheit (°F/°C), Helligkeit und Haptik (Vibration) und drücke dann zum Bestätigen die Ein-/Aus-Taste."
     }
   },
   "IT": {
@@ -444,11 +450,13 @@
       "faq.f3.question": "Il vapore è scarso o ha un sapore strano",
       "faq.f3.answer": "Prova con una macinatura più fine e assicurati che la camera non sia troppo piena. Pulisci regolarmente il bocchino e il percorso dell'aria. L'accumulo di residui è la causa più comune di vapore ridotto e sapore sgradevole.",
       "faq.f4.question": "Cosa significano i codici di errore?",
-      "faq.f4.answer": "Il Dash+ mostra un codice quando qualcosa richiede attenzione. **Surriscaldamento:** spegnilo, attendi cinque minuti e riaccendilo. **E02** (problema al sensore di temperatura) o **E08** (resistenza di riscaldamento non collegata): contatta l'assistenza G Pen. Se il messaggio di surriscaldamento si ripresenta, contatta l'assistenza anche in questo caso.",
+      "faq.f4.answer": "Il Dash+ mostra un codice quando qualcosa richiede attenzione. **E02** (problema al sensore di temperatura) o **E08** (resistenza di riscaldamento non collegata): contatta l'assistenza G Pen. Se mostra un messaggio di **surriscaldamento**, spegnilo, attendi cinque minuti e riaccendilo. Se il messaggio si ripresenta, contatta l'assistenza anche in questo caso.",
       "faq.f5.question": "Cosa copre la garanzia?",
       "faq.f5.answer": "Il Dash+ è coperto da una **garanzia limitata di 2 anni** che copre l'elettronica e i difetti di fabbricazione. I danni fisici non sono coperti.",
       "video.v1.title": "Come usare il Dash+",
-      "video.v2.title": "Come pulire il Dash+"
+      "video.v2.title": "Come pulire il Dash+",
+      "faq.f6.question": "Come cambio le impostazioni?",
+      "faq.f6.answer": "Con il dispositivo acceso, premi cinque volte il pulsante di accensione per aprire il menu impostazioni. Premi Sinistra o Destra per passare tra timer sessione, unità di temperatura (°F/°C), luminosità e feedback aptico (vibrazione), poi premi il pulsante di accensione per confermare."
     }
   },
   "FR": {
@@ -557,11 +565,13 @@
       "faq.f3.question": "La vapeur est faible ou a un mauvais goût",
       "faq.f3.answer": "Essayez une mouture plus fine et assurez-vous que la chambre n'est pas trop remplie. Nettoyez régulièrement l'embout et le circuit d'air. L'accumulation de résidus est la cause la plus fréquente d'une vapeur réduite et d'un mauvais goût.",
       "faq.f4.question": "Que signifient les codes d'erreur ?",
-      "faq.f4.answer": "Le Dash+ affiche un code lorsqu'un problème survient. **Surchauffe :** éteignez-le, attendez cinq minutes, puis rallumez-le. **E02** (problème de capteur de température) ou **E08** (résistance de chauffe non connectée) : contactez l'assistance G Pen. Si le message de surchauffe revient, contactez là aussi l'assistance.",
+      "faq.f4.answer": "Le Dash+ affiche un code lorsqu'un problème survient. **E02** (problème de capteur de température) ou **E08** (résistance de chauffe non connectée) : contactez l'assistance G Pen. S'il affiche un message de **surchauffe**, éteignez-le, attendez cinq minutes, puis rallumez-le. Si le message revient, contactez là aussi l'assistance.",
       "faq.f5.question": "Que couvre la garantie ?",
       "faq.f5.answer": "Le Dash+ bénéficie d'une **garantie limitée de 2 ans** couvrant l'électronique et les défauts de fabrication. Les dommages physiques ne sont pas couverts.",
       "video.v1.title": "Utiliser le Dash+",
-      "video.v2.title": "Nettoyer le Dash+"
+      "video.v2.title": "Nettoyer le Dash+",
+      "faq.f6.question": "Comment modifier les paramètres ?",
+      "faq.f6.answer": "Lorsque l'appareil est allumé, appuyez cinq fois sur le bouton d'alimentation pour ouvrir le menu des paramètres. Appuyez sur Gauche ou Droite pour parcourir le minuteur de session, l'unité de température (°F/°C), la luminosité et le retour haptique (vibration), puis appuyez sur le bouton d'alimentation pour confirmer."
     }
   },
   "PT": {
@@ -670,11 +680,13 @@
       "faq.f3.question": "O vapor está fraco ou com gosto estranho",
       "faq.f3.answer": "Experimente uma moagem mais fina e verifique se a câmara não está cheia demais. Limpe o bocal e o duto de ar regularmente. O acúmulo de resíduos é a causa mais comum de menos vapor e sabor desagradável.",
       "faq.f4.question": "O que significam os códigos de erro?",
-      "faq.f4.answer": "O Dash+ mostra um código quando algo precisa de atenção. **Superaquecimento:** desligue-o, espere cinco minutos e ligue-o novamente. **E02** (problema no sensor de temperatura) ou **E08** (resistência de aquecimento sem conexão): entre em contato com o suporte da G Pen. Se o aviso de superaquecimento continuar aparecendo, entre em contato com o suporte também.",
+      "faq.f4.answer": "O Dash+ mostra um código quando algo precisa de atenção. **E02** (problema no sensor de temperatura) ou **E08** (resistência de aquecimento sem conexão): entre em contato com o suporte da G Pen. Se mostrar um aviso de **superaquecimento**, desligue-o, espere cinco minutos e ligue-o novamente. Se o aviso continuar aparecendo, entre em contato com o suporte também.",
       "faq.f5.question": "O que a garantia cobre?",
       "faq.f5.answer": "O Dash+ tem **garantia limitada de 2 anos** que cobre a parte eletrônica e defeitos de fabricação. Danos físicos não são cobertos.",
       "video.v1.title": "Como usar o Dash+",
-      "video.v2.title": "Como limpar o Dash+"
+      "video.v2.title": "Como limpar o Dash+",
+      "faq.f6.question": "Como altero as configurações?",
+      "faq.f6.answer": "Com o dispositivo ligado, pressione o botão liga/desliga cinco vezes para abrir o menu de configurações. Pressione Esquerda ou Direita para alternar entre temporizador da sessão, unidade de temperatura (°F/°C), brilho e vibração e, em seguida, pressione o botão liga/desliga para confirmar."
     }
   },
   "DA": {
@@ -783,11 +795,13 @@
       "faq.f3.question": "Dampen er tynd eller smager forkert",
       "faq.f3.answer": "Prøv en finere kværning, og sørg for, at kammeret ikke er pakket for hårdt. Rengør mundstykket og luftvejen regelmæssigt. Ophobede rester er den hyppigste årsag til mindre damp og dårlig smag.",
       "faq.f4.question": "Hvad betyder fejlkoderne?",
-      "faq.f4.answer": "Dash+ viser en kode, når noget kræver din opmærksomhed. **Overophedning:** Sluk den, vent fem minutter, og tænd den igen. **E02** (problem med temperatursensoren) eller **E08** (varmespiralen er ikke tilsluttet): Kontakt G Pen-support. Hvis meldingen om overophedning bliver ved med at komme igen, så kontakt også support.",
+      "faq.f4.answer": "Dash+ viser en kode, når noget kræver din opmærksomhed. **E02** (problem med temperatursensoren) eller **E08** (varmespiralen er ikke tilsluttet): Kontakt G Pen-support. Hvis den viser en melding om **overophedning**, så sluk den, vent fem minutter, og tænd den igen. Hvis meldingen bliver ved med at komme igen, så kontakt også support.",
       "faq.f5.question": "Hvad dækker garantien?",
       "faq.f5.answer": "Dash+ leveres med **2 års begrænset garanti**, der dækker elektronik og fabrikationsfejl. Fysisk skade er ikke dækket.",
       "video.v1.title": "Sådan bruger du Dash+",
-      "video.v2.title": "Sådan rengør du Dash+"
+      "video.v2.title": "Sådan rengør du Dash+",
+      "faq.f6.question": "Hvordan ændrer jeg indstillingerne?",
+      "faq.f6.answer": "Tryk fem gange på tænd/sluk-knappen, mens enheden er tændt, for at åbne indstillingsmenuen. Tryk på venstre eller højre knap for at skifte mellem sessionstimer, temperaturenhed (°F/°C), lysstyrke og haptik (vibration), og tryk derefter på tænd/sluk-knappen for at bekræfte."
     }
   },
   "SV": {
@@ -896,11 +910,13 @@
       "faq.f3.question": "Ångan är tunn eller smakar konstigt",
       "faq.f3.answer": "Prova att mala finare och se till att kammaren inte är för hårt packad. Rengör munstycket och luftvägen regelbundet. Avlagringar är den vanligaste orsaken till mindre ånga och bismak.",
       "faq.f4.question": "Vad betyder felkoderna?",
-      "faq.f4.answer": "Dash+ visar en kod när något behöver åtgärdas. **Överhettning:** stäng av den, vänta fem minuter och slå på den igen. **E02** (problem med temperatursensorn) eller **E08** (värmespiralen är inte ansluten): kontakta G Pen-supporten. Om meddelandet om överhettning fortsätter att visas ska du också kontakta supporten.",
+      "faq.f4.answer": "Dash+ visar en kod när något behöver åtgärdas. **E02** (problem med temperatursensorn) eller **E08** (värmespiralen är inte ansluten): kontakta G Pen-supporten. Om den visar ett meddelande om **överhettning** stänger du av den, väntar fem minuter och slår på den igen. Om meddelandet fortsätter att visas ska du också kontakta supporten.",
       "faq.f5.question": "Vad täcker garantin?",
       "faq.f5.answer": "Dash+ har **2 års begränsad garanti** som täcker elektronik och tillverkningsfel. Fysiska skador täcks inte.",
       "video.v1.title": "Så använder du Dash+",
-      "video.v2.title": "Så rengör du Dash+"
+      "video.v2.title": "Så rengör du Dash+",
+      "faq.f6.question": "Hur ändrar jag inställningarna?",
+      "faq.f6.answer": "Tryck fem gånger på strömknappen när enheten är på för att öppna inställningsmenyn. Tryck på Vänster eller Höger för att växla mellan sessionstimer, temperaturenhet (°F/°C), ljusstyrka och haptik (vibration), och tryck sedan på strömknappen för att bekräfta."
     }
   },
   "PL": {
@@ -1009,11 +1025,13 @@
       "faq.f3.question": "Para jest rzadka lub ma dziwny smak",
       "faq.f3.answer": "Zmiel susz drobniej i upewnij się, że komora nie jest zbyt mocno ubita. Regularnie czyść ustnik i kanał powietrzny. Osady to najczęstsza przyczyna słabszej pary i nieprzyjemnego smaku.",
       "faq.f4.question": "Co oznaczają kody błędów?",
-      "faq.f4.answer": "Dash+ wyświetla kod, gdy coś wymaga uwagi. **Przegrzanie:** wyłącz urządzenie, odczekaj pięć minut i włącz je ponownie. **E02** (problem z czujnikiem temperatury) lub **E08** (grzałka niepodłączona): skontaktuj się z pomocą techniczną G Pen. Jeśli komunikat o przegrzaniu wciąż powraca, również skontaktuj się z pomocą techniczną.",
+      "faq.f4.answer": "Dash+ wyświetla kod, gdy coś wymaga uwagi. **E02** (problem z czujnikiem temperatury) lub **E08** (grzałka niepodłączona): skontaktuj się z pomocą techniczną G Pen. Jeśli pojawi się komunikat o **przegrzaniu**, wyłącz urządzenie, odczekaj pięć minut i włącz je ponownie. Jeśli komunikat wciąż powraca, również skontaktuj się z pomocą techniczną.",
       "faq.f5.question": "Co obejmuje gwarancja?",
       "faq.f5.answer": "Dash+ jest objęty **ograniczoną gwarancją na 2 lata**, obejmującą elektronikę i wady produkcyjne. Gwarancja nie obejmuje uszkodzeń mechanicznych.",
       "video.v1.title": "Jak używać Dash+",
-      "video.v2.title": "Jak czyścić Dash+"
+      "video.v2.title": "Jak czyścić Dash+",
+      "faq.f6.question": "Jak zmienić ustawienia?",
+      "faq.f6.answer": "Gdy urządzenie jest włączone, naciśnij pięć razy przycisk zasilania, aby otworzyć menu ustawień. Naciskaj lewy lub prawy przycisk, aby przechodzić między czasem sesji, jednostką temperatury (°F/°C), jasnością i wibracjami, a następnie naciśnij przycisk zasilania, aby potwierdzić."
     }
   }
 }

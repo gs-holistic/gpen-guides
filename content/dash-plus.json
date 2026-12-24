@@ -268,12 +268,17 @@
     {
       "id": "f4",
       "question": "What do the error codes mean?",
-      "answer": "The Dash+ shows a code when something needs attention. **Overheating:** turn it off, wait five minutes, and turn it back on. **E02** (temperature sensor problem) or **E08** (heating coil not connected): contact G Pen support. If the overheating message keeps coming back, contact support too."
+      "answer": "The Dash+ shows a code when something needs attention. **E02** (temperature sensor problem) or **E08** (heating coil not connected): contact G Pen support. If it shows an **overheating** message, turn it off, wait five minutes, and turn it back on. If the message keeps coming back, contact support too."
     },
     {
       "id": "f5",
       "question": "What does the warranty cover?",
       "answer": "The Dash+ comes with a **2-Year Limited Warranty** covering electronics and manufacturing defects. Physical damage is not covered."
+    },
+    {
+      "id": "f6",
+      "question": "How do I change the settings?",
+      "answer": "With the device on, press the power button five times to open the settings menu. Press Left or Right to move between session timer, temperature unit (°F/°C), brightness and haptics (vibration), then press the power button to confirm."
     }
   ],
   "videos": [

@@ -90,7 +90,7 @@
             "kind": "arrows"
           },
           "action": "Heat level",
-          "sub": "Blue 482°F / 250°C · Turquoise · Green · Yellow · Red 842°F / 450°C"
+          "sub": "Blue 482°F / 250°C · Turquoise 572°F / 300°C · Green 662°F / 350°C · Yellow 752°F / 400°C · Red 842°F / 450°C"
         },
         {
           "id": "p3",
@@ -167,7 +167,7 @@
         },
         {
           "id": "b2",
-          "text": "Remove the **tank cap**. Screw your dab tool into its top or side hole for easy removal."
+          "text": "Screw your dab tool into the top or side hole of the **tank cap**, then use the tool to lift the cap off. The cap and tank may still be hot."
         },
         {
           "id": "b3",
@@ -278,7 +278,7 @@
     {
       "id": "f5",
       "question": "The light flashes five times",
-      "answer": "**Blue** flashing five times means a bad connection with the tank: check that it's screwed in properly and clean the connection points, and if that doesn't help, change the tank. If a new tank doesn't help either, contact G Pen support. **Yellow** flashing five times means a short circuit or a faulty tank: contact G Pen support."
+      "answer": "**Red** flashing five times on the first LED means the battery needs a charge. **Blue** flashing five times means a bad connection with the tank: check that it's screwed in properly and clean the connection points, and if that doesn't help, change the tank. If a new tank doesn't help either, contact G Pen support. **Yellow** flashing five times means a short circuit or a faulty tank: contact G Pen support."
     },
     {
       "id": "f6",

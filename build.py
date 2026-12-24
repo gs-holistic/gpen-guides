@@ -733,7 +733,9 @@ def write_lang_pages(pre: str, path: str, translations: dict, meta_key: str, tit
         desc = meta.get(key, {}).get(meta_key)
         if not desc:
             raise ContentError(f"i18n/_meta.json has no {key} description for {meta_key!r}")
-        title = title_for(key, strings)
+        title = meta[key].get(f"{meta_key}.title") or title_for(key, strings)
+        if key == "FR":   # French spacing before : ; ? !
+            title, desc = (re.sub(r" ([:;?!])", "\u00a0\\1", x) for x in (title, desc))
         page = translate_static(pre, strings)
         page = set_lang_ui(page, key)
         page = page.replace('<html lang="en"', f'<html lang="{hreflang}"', 1)
@@ -785,7 +787,7 @@ def badge_text(badge: dict) -> str:
     """How a button press is done, in words: "5x", "hold", "+/−"."""
     kind = badge["kind"]
     return {"count": lambda: f"{badge['n']}x", "pill": lambda: badge["label"],
-            "text": lambda: badge["value"], "arrows": lambda: "< >"}.get(kind, lambda: "")()
+            "text": lambda: badge["value"], "arrows": lambda: "←/→"}.get(kind, lambda: "")()
 
 
 def step_text(step: dict) -> str:
@@ -1204,7 +1206,7 @@ def _build_product(slug, spec, template, content, body, out_dir, img_dir) -> Non
     # after translating, written out so search engines can index it.
     core_t = merge_translations(None)
     def title_for(key, strings):
-        return strings.get("doc_title") or title.rsplit(": ", 1)[0] + ("\u00a0: " if key == "FR" else ": ") + strings.get("nav_use", "How to use")
+        return strings.get("doc_title") or title.rsplit(": ", 1)[0] + (" : " if key == "FR" else ": ") + strings.get("nav_use", "How to use")
     def head_for(key, folder, t, d):
         leaf = (cache or {}).get(key, {}).get("content", {})
         jl = (guide_jsonld(slug, spec, localize_content(content, leaf), t, d, LANG_NAMES[key], folder,
@@ -1305,7 +1307,7 @@ def build_index() -> None:
               'Pick your device below to get to its guide.</p>\n')
     nf = inject_i18n(page_plain, titled("doc_title_404"))
     nf = nf.replace("<head>", f'<head>\n<base href="{BASE_URL}">\n{alias_script()}', 1)
-    nf = nf.replace("<title>", "<title>Page not found: ", 1)
+    nf = re.sub(r"<title>.*?</title>", "<title>Page not found: G Pen Product Guides</title>", nf, count=1)
     # the not-found message comes first, above the home page's heading and intro
     nf = nf.replace('<header class="intro wrap">', '<header class="intro wrap">\n    ' + notice.strip(), 1)
     nf = inject_core(nf, core_head("", False, BASE_URL, "Page not found: G Pen Product Guides", desc, None, noindex=True))
@@ -1460,7 +1462,7 @@ ALIASES = {
     "dashplus": "dash-plus", "dash+": "dash-plus", "dash-+": "dash-plus",
     "dash": "dash-ii", "dash2": "dash-ii", "dash-2": "dash-ii", "dashii": "dash-ii",
     "micro": "micro-ii", "micro2": "micro-ii", "micro-2": "micro-ii", "microii": "micro-ii",
-    "microplus": "micro-plus", "micro+": "micro-plus", "micro-ll": "micro-ii", "microll": "micro-ii", "dash-ll": "dash-ii",
+    "microplus": "micro-plus", "micro+": "micro-plus", "micro-ll": "micro-ii", "microll": "micro-ii", "dash-ll": "dash-ii", "dashll": "dash-ii", "elite-ll": "elite-ii", "elitell": "elite-ii", "micro-+": "micro-plus",
     "elite": "elite-ii", "elite2": "elite-ii", "elite-2": "elite-ii", "eliteii": "elite-ii",
     "510": "510-original", "510original": "510-original", "original": "510-original",
     "hydout-510": "hydout", "hideout": "hydout", "grinders": "grinder", "3-piece-grinder": "grinder",
@@ -1477,13 +1479,16 @@ def alias_script() -> str:
     return """<script>(function(){try{
 var K=%s,A=%s,F=%s,has=function(o,k){return Object.prototype.hasOwnProperty.call(o,k)},p=location.pathname.toLowerCase();
 try{p=decodeURIComponent(p)}catch(e){}
-p=p.split('/').map(function(s){return s.trim().replace(/[\\s_]+/g,'-').replace(/(\\.html?)?[^a-z0-9+]*$/,'')}).filter(Boolean);
-var f='';if(p.length&&has(F,p[0]))f=F[p.shift()];
+p=p.split('/').map(function(s){return s.trim().replace(/[\\s_\u2010-\u2015]+/g,'-').replace(/(\\.html?)?[^a-z0-9+]*$/,'')}).filter(Boolean);
+var f='',e=p[0]==='en';if(p.length&&has(F,p[0]))f=F[p.shift()];
+if(p[p.length-1]==='index')p.pop();
 if(p.length>1)return;
-var s=(p[0]||'').replace(/^g-?pen-(?=.)/,''),t='';
-if(s==='register'){location.replace('https://gpen.com/pages/register');return}
+var s=(p[0]||'').replace(/^g-?pen-?(?=.)/,''),t='';
+if(s==='register'){var r=/[?&]store=(ca|eu)\\b/.exec(location.search);r=r?r[1]:localStorage.getItem('gpen-store');
+location.replace(r==='ca'||r==='eu'?'https://'+r+'.gpen.com/register/':'https://gpen.com/pages/register');return}
 if(s){t=has(A,s)?A[s]:K.indexOf(s)>=0?s:'';if(!t)return}
-var u=(f?'/'+f:'')+'/'+(t?t+'/':'');if(u!==location.pathname)location.replace(u+location.search+location.hash)
+var u=(f?'/'+f:'')+'/'+(t?t+'/':'');var q=location.search;if(e&&!/[?&]lang=/.test(q))q+=(q?'&':'?')+'lang=en';
+if(u!==location.pathname)location.replace(u+q+location.hash)
 }catch(e){}})();</script>""" % tuple(json.dumps(x, separators=(",", ":")) for x in (known, aliases, folders))
 
 

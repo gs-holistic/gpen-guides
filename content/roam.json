@@ -42,7 +42,7 @@
         },
         {
           "id": "b2",
-          "text": "Flip up the lid and place your concentrate in the **center of the quartz dish** with the included G Pen tool."
+          "text": "Flip up the lid and place a small amount of concentrate, no bigger than a couple of grains of rice, in the **center of the quartz dish** with the included G Pen tool."
         },
         {
           "id": "b3",
@@ -197,7 +197,11 @@
         },
         {
           "id": "b3",
-          "text": "When you put the quartz tank back, line up the **tab on its bottom** with the cavity in the tank cover."
+          "text": "When you put the quartz tank back, line up the **tab on its bottom** with the notch in the tank cover."
+        },
+        {
+          "id": "b4",
+          "text": "Let every part **dry completely** before you put it back together and heat it."
         }
       ],
       "press": [],
@@ -267,7 +271,7 @@
     {
       "id": "f1",
       "question": "The screen shows an X",
-      "answer": "An X pointing up toward the heater means a short circuit or a connection problem. Check that the quartz tank is seated properly, then try again."
+      "answer": "An X pointing up toward the heater means a short circuit or a connection problem. Let it cool for at least 5 minutes, check that the quartz tank is seated properly, then try again."
     },
     {
       "id": "f2",
@@ -292,12 +296,17 @@
     {
       "id": "f6",
       "question": "Airflow feels blocked",
-      "answer": "Let it cool, then take out the quartz tank, the tank cover, the steel air path inside the lid and the silicone airflow strip. Soak all of these parts except the silicone strip in isopropyl alcohol (ISO) for at least an hour, and wipe the strip with a cotton swab and ISO. Let it all dry, put it back together and run it once on MAX to burn off any leftover alcohol. To prevent clogs, keep loads no bigger than a couple of grains of rice."
+      "answer": "Wait at least 5 minutes after heating, then take out the quartz tank, the tank cover, the steel air path inside the lid and the silicone airflow strip. Soak all of these parts except the silicone strip in isopropyl alcohol (ISO) for at least an hour, and wipe the strip with a cotton swab and ISO. Let every part dry completely before you put it back together and heat it. To prevent clogs, keep loads no bigger than a couple of grains of rice."
     },
     {
       "id": "f7",
       "question": "It won't heat",
-      "answer": "A flashing empty battery on the screen means it needs a charge. If it's charged, take out the tank and tank cover, line up the tab on the bottom of the tank with the notch in the cover so it sits flat, and put them back with the tab facing the mouthpiece and the front of the cover flush with the battery. If it still won't heat, contact G Pen support."
+      "answer": "A flashing empty battery on the screen means it needs a charge. If it's charged, let it cool for at least 5 minutes, then take out the tank and tank cover. Line up the tab on the bottom of the tank with the notch in the cover so it sits flat, and put them back with the tab facing the mouthpiece and the front of the cover flush with the battery. If it still won't heat, contact G Pen support."
+    },
+    {
+      "id": "f8",
+      "question": "Device won't turn on",
+      "answer": "Press the power button on the front of the battery five times quickly. If nothing happens, charge it with a Micro USB cable and try again. If it still won't turn on after a full charge, contact G Pen support."
     }
   ],
   "videos": []

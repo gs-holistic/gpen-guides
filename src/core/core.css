@@ -412,7 +412,7 @@ header.intro p, .notfound, .cs-text, .group-sub, .tip p{text-wrap:pretty}
 .sheet-id:hover{border-color:var(--accent)}
 /* paper: the steps, specs and answers, all open, without the controls */
 @media print{
-  .bar-actions, .lang-wrap, .guides-btn, nav.jump, .bottom-nav, .sheet, .sheet-backdrop, .vm, .vm-backdrop, #videos, #upgrade, hr.rule{display:none!important}
+  .lang-wrap, .guides-btn, nav.jump, .bottom-nav, .sheet, .sheet-backdrop, .vm, .vm-backdrop, #videos, #upgrade, hr.rule{display:none!important}
   header.bar{position:static}
   details::details-content{content-visibility:visible!important; block-size:auto!important; opacity:1!important}
   .step, .faq details, .specs tr, .attach-item{break-inside:avoid}
