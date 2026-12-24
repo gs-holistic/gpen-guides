@@ -22,6 +22,7 @@ for u, t in pages.items():
     title, desc = html.unescape(one(r"<title>(.*?)</title>", t) or ""), html.unescape(one(r'<meta name="description" content="([^"]*)"', t) or "")
     titles[title].append(u); descs[desc].append(u)
     if not 10 <= len(title) <= 75: err(u, "title length", len(title), title)
+    if "/fr/" in f"/{u.lstrip('/')}" and re.search(r"[^\s\d][:;?!](\s|$)", title + " " + desc): err(u, "French needs a space before : ; ? !", title)
     if not 50 <= len(desc) <= 170: err(u, "description length", len(desc))
     if one(r'<link rel="canonical" href="([^"]+)"', t) != u: err(u, "canonical")
     alts[u] = dict(re.findall(r'<link rel="alternate" hreflang="([^"]+)" href="([^"]+)"', t))
