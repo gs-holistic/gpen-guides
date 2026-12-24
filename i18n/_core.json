@@ -111,7 +111,7 @@
     "a11y_close_video": "Video schließen",
     "cs_eyebrow": "Fragen zu einem Produkt?",
     "cs_title": "Sprich mit unserem Team.",
-    "cs_text": "Unser Kundenservice ist von Anfang an dabei und bringt über 15 Jahre praktische Erfahrung mit unseren Geräten mit. Das Team kennt diese Produkte wie seine Westentasche und führt dich gern durch alles Schritt für Schritt oder beantwortet weitere Fragen, die du hast. Wir sprechen gern mit dir über alles rund um Cannabis und Vaporizer.",
+    "cs_text": "Unser Kundenservice ist von Anfang an dabei und bringt über 15 Jahre praktische Erfahrung mit unseren Geräten mit. Das Team kennt diese Produkte wie seine Westentasche und führt dich gern Schritt für Schritt durch alles oder beantwortet weitere Fragen, die du hast. Wir sprechen gern mit dir über alles rund um Cannabis und Vaporizer.",
     "cs_hours": "Mo–Fr · 10:00–18:00 Uhr EST"
   },
   "IT": {
@@ -302,7 +302,7 @@
     "cs_eyebrow": "Frågor om en produkt?",
     "cs_title": "Prata med vårt team.",
     "cs_text": "Vår kundtjänst har funnits med oss sedan dag ett och har över 15 års praktisk erfarenhet av våra enheter. De kan produkterna utan och innan och guidar dig gärna genom allt eller svarar på andra frågor du kan ha. Vi älskar att prata cannabis och vaporizers med dig.",
-    "cs_hours": "Mån–Fre · 10.00–18.00 EST"
+    "cs_hours": "Mån–fre · 10.00–18.00 EST"
   },
   "PL": {
     "cat_hydout": "Bateria do kartridży 510",
@@ -319,7 +319,7 @@
     "cat_roam": "Przenośny e-rig",
     "legacy_title": "Starsze produkty",
     "idx_title": "Instrukcje produktów",
-    "idx_intro": "Wybierz swoje urządzenie poniżej. Następnym razem zeskanuj kod na urządzeniu lub jego opakowaniu, aby od razu przejść do instrukcji: jak je naładować, napełnić, używać i utrzymać w czystości.",
+    "idx_intro": "Wybierz swoje urządzenie poniżej. Następnym razem zeskanuj kod na urządzeniu lub jego opakowaniu, aby od razu przejść do instrukcji: jak je naładować, napełnić i wyczyścić oraz jak go używać.",
     "idx_help": "Potrzebujesz pomocy?",
     "doc_title_index": "Instrukcje produktów G Pen",
     "nf_text": "Nie znaleźliśmy tej strony. Wybierz swoje urządzenie poniżej, aby przejść do jego instrukcji.",

@@ -65,19 +65,21 @@ hreflang alternates. The G Pen stores read it twice a day to decide which produc
 get a guide link, so keep its address and the `/<slug>/`, `/<lang>/<slug>/` paths stable.
 New guides must use the slugs the stores expect: elite-ii, micro-plus, hyer, connect, roam.
 
-**Store region (`?store=`).** The static pages link to the US store. `?store=ca` (sent by
-ca.gpen.com) switches every `https://gpen.com/...` link to the same path on
-ca.gpen.com, Register to `/register/`, and adds `/fr` when the page is in French. Same rule
-as `?lang=`: `?store=` > saved choice > US, and it sticks. Stores are one config object,
+**Store region.** The static pages link to the US store. A visitor who arrives with
+`?store=ca` / `?store=eu`, or straight from ca.gpen.com or eu.gpen.com, gets that store. For
+Canada that switches every `https://gpen.com/...` link to the same path on
+ca.gpen.com, Register to `/register/`, and adds `/fr` when the page is in French. EU links
+work the same, with a language folder for de, es, fr, it, pl and pt. Order: `?store=` > the
+store they came from > saved choice > US, and it sticks. No time-zone or IP guess. Stores are one config object,
 `STORES` in `src/core/guide.js`; add an entry for another region. Phone and email are the
 same for every store.
 
-Both stores are WooCommerce (since October 2026): product links are
+The stores are WooCommerce (since October 2026): product links are
 `https://gpen.com/products/<product slug>`, collections `https://gpen.com/collections/<category slug>`.
-The Canada store doesn't sell everything under the same slug: an Upgrades card in
-`src/accessories.json` takes `"ca": "<Canada slug>"`, or `"ca": null` where Canada doesn't
-sell it (the card is hidden there); a `shop_button` in `build.py` takes a third item,
-`{"ca": "<US-style URL>"}`. Each store's catalog is open JSON, so check a slug with
+The stores don't all sell everything, or under the same slug: an Upgrades card in
+`src/accessories.json` takes `"ca"` or `"eu": "<that store's slug>"`, and `null` under `"us"`,
+`"ca"` or `"eu"` hides the card for that store's visitors (not sold there, or sold out). A
+`shop_button` in `build.py` takes a third item, `{"ca": "<US-style URL>", "eu": ...}`. Each store's catalog is open JSON, so check a slug with
 `https://gpen.com/wp-json/wc/store/v1/products?slug=<slug>` (or `ca.gpen.com/...`).
 Card pictures live in `src/upgrades/` (copied from the old Shopify CDN, which will go away);
 the build makes a 320px WebP of each.
@@ -174,8 +176,8 @@ content hash. Output is deterministic: rebuilding an unchanged tree changes no f
 ## Editing content
 
 Edit `content/<product>.json` (steps, specs, FAQ, videos) or `src/accessories.json`
-(Upgrades cards) directly. Text fields support `**bold**`. Upgrades prices follow
-the live gpen.com store price.
+(Upgrades cards) directly. Text fields support `**bold**`. Cards show no price: it
+would go stale, and each store has its own.
 
 **After any content change:**
 
@@ -232,8 +234,8 @@ isn't built, listed or linked; to publish one, set `hidden` to `False` and run `
 Product copy, specs, SKU/UPC and manual PDFs come from the brand asset portal
 (<https://assets.gpen.com>, whose `assets/data/*.js` files hold the full data) and
 the print manuals on the Grenco drive (`GPEN/Packaging/<product>/Manual/`). The
-Register button goes to `gpen.com/pages/register`, or to the Canada store's when the
-visitor arrived with `?store=ca` (see "Store region" above); there is no time-zone or IP guess.
+Register button goes to `gpen.com/pages/register`, or to the Canada or EU store's page
+(see "Store region" above).
 
 The Grinder has no print manual; its guide was written from its one-sheet, box
 and store listing.

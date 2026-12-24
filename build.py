@@ -68,7 +68,8 @@ PRODUCTS = {
         "images": {},
         "text": {},
         "shop_button": ("Shop the Hydout collection", "https://gpen.com/collections/g-pen-hydout-collection",
-                        {"ca": "https://gpen.com/collections/hydout-collection"}),
+                        {"ca": "https://gpen.com/collections/hydout-collection",
+                         "eu": "https://gpen.com/collections/hydout-collection"}),
     },
     "dash-ii": {
         "template": "dash-ii.template.html",
@@ -131,7 +132,8 @@ PRODUCTS = {
         "images": {},
         "text": {},
         "shop_button": ("Shop dry herb vaporizers", "https://gpen.com/collections/dry-herb-vaporizers",
-                        {"ca": "https://gpen.com/collections/vaporizers/dry-herb-vaporizers"}),
+                        {"ca": "https://gpen.com/collections/vaporizers/dry-herb-vaporizers",
+                         "eu": "https://gpen.com/collections/vaporizers/dry-herb-vaporizers"}),
         "register": False,  # no warranty, so nothing to register (Tim, 2026-09-30)
     },
     "elite-ii": {
@@ -286,19 +288,18 @@ def accessories_html(slug: str) -> str:
             if not img.startswith("{{"):   # a picture under src/ (src/upgrades/): see ACCIMG in build_product
                 img = "{{ACCIMG:%s}}" % img
             href = c.get("url") or f"https://gpen.com/products/{c['handle']}"
-            # "ca": the Canada store's own handle for it, or null where that store doesn't sell
-            # it (guide.js swaps the link, or hides the card, for ?store=ca visitors)
-            alt = (f' data-ca-href="{STORE_PRODUCT}{c["ca"]}"' if c["ca"] else ' data-ca-href=""') if "ca" in c else ""
+            # "ca" / "eu": that store's own handle for it. null under any store ("us" too) =
+            # not sold there or sold out: the card is hidden for that store's visitors (core.css)
+            alt = "".join(f' data-{s}-href="{STORE_PRODUCT + c[s] if c[s] else ""}"' for s in ("us", "ca", "eu") if s in c)
             # alt attribute needs full escaping; the visible text is set via data-i18n's
             # textContent (not innerHTML), so it must stay UNescaped or entities like
             # &amp;/&#x27; would show up literally once a translation is applied.
-            name, note, price = c["name"], c["note"], c["price"]
+            name, note = c["name"], c["note"]
             out.append(
                 f'      <a class="acc-card" href="{href}"{alt} target="_blank" rel="noopener noreferrer">\n'
                 f'        <span class="acc-img"><img src="{img}" alt="" loading="lazy"></span>\n'
                 '        <div class="acc-card-body">\n'
                 f'          <span class="acc-card-name" data-i18n="acc{i}_name">{keep_together(name)}</span>\n'
-                f'          <span class="acc-card-price">{price}</span>\n'
                 f'          <span class="acc-card-note" data-i18n="acc{i}_note">{keep_together(note)}</span>\n'
                 '          <span class="acc-shop" data-i18n="acc_shop">Shop</span>\n'
                 '        </div>\n'
@@ -693,6 +694,13 @@ def write_lang_pages(pre: str, path: str, translations: dict, meta_key: str, tit
     finished English page body before the i18n runtime and core head go in;
     title_for(key, strings) gives the tab title, head_for(key, folder, title, desc) the core
     <head> block."""
+    # a translated Upgrades card with no card on the page means the cards and accN_ strings no
+    # longer line up, and the translations would sit on the wrong products
+    on_page = set(re.findall(r'data-i18n="(acc\d+_\w+)"', pre))
+    extra = sorted({k for t in translations.values() for k in t if re.match(r"acc\d+_", k)} - on_page)
+    if extra:
+        raise ContentError(f"{path} has Upgrades strings for cards that aren't there ({', '.join(extra)}): "
+                           "renumber the accN_ keys in its i18n file to match src/accessories.json")
     gaps = missing_strings(pre, translations)
     if gaps:
         raise ContentError(f"{path or 'home page'} has untranslated strings:\n    " + "\n    ".join(gaps))

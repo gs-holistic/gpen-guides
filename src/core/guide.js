@@ -240,41 +240,44 @@
   }
 
   /* ---------- store region: which G Pen store the store links go to ---------- */
-  /* The static pages link to the US store. A visitor sent from another store's site
-     (ca.gpen.com links here with ?store=ca) gets that store instead, same rule as ?lang=:
-     ?store= > saved choice > US, and a ?store= link sticks for the next guides they open.
-     To add a store: one entry here. base replaces https://gpen.com on every store
-     link; register replaces /pages/register; langPrefix puts a language folder in front
-     of the path (Canada's French pages live under /fr); slash ends paths the way that
+  /* The static pages link to the US store. A visitor who belongs to another store gets that
+     store instead, decided in this order: ?store= in the link, the store site they just came
+     from, the store saved from last time, then the US. Nothing is guessed from a time zone or IP.
+     To add a store: one entry here, a line in core.css, and build.py's accessories_html. base
+     replaces https://gpen.com on every store link; register replaces /pages/register;
+     langPrefix puts a language folder in front of the path; slash ends paths the way that
      store's own links do (saves a redirect). Where a store sells something under another
      address, the link carries data-<store>-href (the US-style address of that store's
-     product), or data-<store>-href="" where that store doesn't sell it: the card is hidden. */
+     product), or data-<store>-href="" where that store doesn't sell it: core.css hides it. */
   var STORES = {
     us: { base: 'https://gpen.com', register: '/pages/register' },
-    ca: { base: 'https://ca.gpen.com', register: '/register/', langPrefix: { fr: '/fr' }, slash: true }
+    ca: { base: 'https://ca.gpen.com', register: '/register/', langPrefix: { fr: '/fr' }, slash: true },
+    eu: { base: 'https://eu.gpen.com', register: '/register/', slash: true,
+          langPrefix: { de: '/de', es: '/es', fr: '/fr', it: '/it', pl: '/pl', pt: '/pt' } }
   };
   var STORE_LINK = /^https?:\/\/(?:www\.)?gpen\.com(?=[\/?#]|$)/i;
   var REGISTER = /^\/pages\/register\/?(?=[?#]|$)/;
-  var store = 'us';
+  var store;
+  var from = d.referrer.match(/^https:\/\/(?:(ca|eu|www)\.)?gpen\.com(?:\/|$)/i);
+  var chosen = ((location.search.match(/[?&]store=([a-z]{2})\b/i) || [])[1] || '').toLowerCase();
+  if (!STORES[chosen]) chosen = from ? (STORES[from[1]] ? from[1] : 'us') : '';
   try {
-    var qStore = ((location.search.match(/[?&]store=([a-z]{2})\b/i) || [])[1] || '').toLowerCase();
-    if (STORES[qStore]){ store = qStore; localStorage.setItem('gpen-store', store); }
-    else { var saved = localStorage.getItem('gpen-store'); if (STORES[saved]) store = saved; }
+    if (chosen) localStorage.setItem('gpen-store', chosen);
+    else { var saved = localStorage.getItem('gpen-store'); if (STORES[saved]) chosen = saved; }
   } catch (x) {}
+  store = chosen || 'us';
   function applyStore(){
-    /* the Upgrades prices are the US store's: other stores' differ, so they're hidden there */
+    /* core.css hides anything this store doesn't sell */
     d.documentElement.setAttribute('data-store', store);
-    if (store === 'us' && !d.querySelector('a[data-us-href]')) return;
+    if (store === 'us') return;
     var cfg = STORES[store];
     var prefix = (cfg.langPrefix || {})[(d.documentElement.lang || 'en').slice(0, 2).toLowerCase()] || '';
     arr(d.querySelectorAll('a[href]')).forEach(function(a){
       /* the US address is the source of truth: a language switch re-renders some links */
-      var us = a.getAttribute('data-us-href') || a.getAttribute('href');
+      var us = a.getAttribute('data-src-href') || a.getAttribute('href');
       if (!STORE_LINK.test(us)) return;
-      a.setAttribute('data-us-href', us);
-      var alt = a.getAttribute('data-' + store + '-href');
-      a.style.display = alt === '' ? 'none' : '';
-      var path = (alt || us).replace(STORE_LINK, '') || '/';
+      a.setAttribute('data-src-href', us);
+      var path = (a.getAttribute('data-' + store + '-href') || us).replace(STORE_LINK, '') || '/';
       if (REGISTER.test(path)) path = path.replace(REGISTER, cfg.register);
       if (cfg.slash) path = path.replace(/^([^?#]*[^\/?#])(?=[?#]|$)/, '$1/');
       a.setAttribute('href', cfg.base + prefix + path);

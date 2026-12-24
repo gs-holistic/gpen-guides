@@ -319,8 +319,10 @@ section{scroll-margin-top:8px}
 /* The Upgrades shop button on the narrowest phones: one line, even in German. */
 @media (max-width:360px){ .upgrade-btn{font-size:12px; padding:12px 16px; letter-spacing:0} }
 
-/* Upgrades prices are US store prices: hidden when the visitor came from another store (?store=ca) */
-html[data-store]:not([data-store="us"]) .acc-card-price{display:none}
+/* an Upgrades card this store doesn't sell or has sold out (no data-store = no JS = US) */
+html:not([data-store="ca"]):not([data-store="eu"]) [data-us-href=""],
+html[data-store="ca"] [data-ca-href=""],
+html[data-store="eu"] [data-eu-href=""]{display:none}
 
 /* 44px tap targets */
 .reg-btn{min-height:44px}

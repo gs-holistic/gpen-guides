@@ -4,15 +4,13 @@
       "handle": "g-pen-dash-ii-mouthpiece-assembly",
       "name": "Mouthpiece + 5 Screens",
       "note": "Official replacement mouthpiece with five replacement screens to keep airflow clean.",
-      "image": "upgrades/g-pen-dash-ii-mouthpiece-assembly.jpg",
-      "price": "$9.95"
+      "image": "upgrades/g-pen-dash-ii-mouthpiece-assembly.jpg"
     },
     {
       "handle": "g-pen-grinder-3-pc-aluminum",
       "name": "3-Piece Slim Grinder",
       "note": "Micro-rounded teeth for a consistent grind that helps preserve terpenes and cannabinoids.",
-      "image": "upgrades/g-pen-grinder-3-pc-aluminum.jpg",
-      "price": "$24.95"
+      "image": "upgrades/g-pen-grinder-3-pc-aluminum.jpg"
     }
   ],
   "micro-ii": [
@@ -20,36 +18,31 @@
       "handle": "g-pen-micro-ii-sidecar-assembly",
       "name": "Sidecar Showerhead Bubbler",
       "note": "Glass attachment with a showerhead percolator that filters and cools vapor. Connects with the included silicone adapter.",
-      "image": "upgrades/g-pen-micro-ii-sidecar-assembly.png",
-      "price": "$34.95"
+      "image": "upgrades/g-pen-micro-ii-sidecar-assembly.png"
     },
     {
       "handle": "g-pen-micro-ii-rig-adapter-assembly",
       "name": "Rig Adapter",
       "note": "A 14 mm male connection that pairs your Micro II with compatible 14 mm female glass rigs.",
-      "image": "upgrades/g-pen-micro-ii-rig-adapter-assembly.jpg",
-      "price": "$19.95"
+      "image": "upgrades/g-pen-micro-ii-rig-adapter-assembly.jpg"
     },
     {
       "handle": "g-pen-micro-ii-tank-ceramic",
       "name": "Ceramic Tank",
       "note": "Replacement all-ceramic tank for concentrates, with consistent heating across all three heat settings.",
-      "image": "upgrades/g-pen-micro-ii-tank-ceramic.jpg",
-      "price": "$14.95"
+      "image": "upgrades/g-pen-micro-ii-tank-ceramic.jpg"
     },
     {
       "handle": "micro-ii-ceramic-tank-5-pack-u3hfz",
       "name": "Ceramic Tank 5-Pack",
       "note": "Stock up on replacement tanks: five all-ceramic tanks for consistent heating across every session.",
-      "image": "upgrades/micro-ii-ceramic-tank-5-pack-u3hfz.jpg",
-      "price": "$49.95"
+      "image": "upgrades/micro-ii-ceramic-tank-5-pack-u3hfz.jpg"
     },
     {
       "handle": "g-pen-micro-ii-mouthpiece",
       "name": "Mouthpiece",
       "note": "Replacement silicone mouthpiece for the standard Micro II setup.",
-      "image": "upgrades/g-pen-micro-ii-mouthpiece.jpg",
-      "price": "$7.95"
+      "image": "upgrades/g-pen-micro-ii-mouthpiece.jpg"
     }
   ],
   "dash-plus": [
@@ -57,31 +50,30 @@
       "handle": "g-pen-grinder-3-pc-aluminum",
       "name": "3-Piece Slim Grinder",
       "note": "Micro-rounded teeth for a consistent grind that helps preserve terpenes and cannabinoids.",
-      "image": "upgrades/g-pen-grinder-3-pc-aluminum.jpg",
-      "price": "$24.95"
+      "image": "upgrades/g-pen-grinder-3-pc-aluminum.jpg"
     },
     {
       "handle": "g-pen-dash-plus-mouthpiece-assembly",
       "name": "Mouthpiece Assembly",
       "note": "Complete replacement mouthpiece with silicone insert, ceramic spiral air path and filter screen.",
       "image": "upgrades/g-pen-dash-plus-mouthpiece-assembly.jpg",
-      "price": "$14.95",
-      "ca": null
+      "ca": null,
+      "eu": null
     },
     {
       "handle": "g-pen-dash-mouthpiece-filter-screens-5-pack",
       "name": "Filter Screens, 5-Pack",
       "note": "Replacement filter screens for the Dash+ mouthpiece silicone insert.",
       "image": "upgrades/g-pen-dash-mouthpiece-filter-screens-5-pack.png",
-      "price": "$4.95"
+      "eu": null
     },
     {
       "handle": "g-pen-dash-mouthpiece-insert",
       "name": "Mouthpiece Insert",
       "note": "Replacement silicone insert with filter screen and ceramic spiral air path.",
       "image": "upgrades/g-pen-dash-mouthpiece-insert.jpg",
-      "price": "$9.95",
-      "ca": null
+      "ca": null,
+      "eu": null
     }
   ],
   "elite-ii": [
@@ -90,15 +82,20 @@
       "name": "Silicone Sleeve",
       "note": "Replacement silicone sleeve for your Elite II.",
       "image": "upgrades/g-pen-elite-ii-silicone-sleeve.png",
-      "price": "$10.47",
-      "ca": null
+      "ca": null,
+      "eu": null
+    },
+    {
+      "handle": "g-pen-elite-ii-mouthpiece-assembly",
+      "name": "Mouthpiece Assembly",
+      "note": "Replacement zirconia mouthpiece with silicone insert, spiral ceramic air path and filter screen.",
+      "image": "upgrades/g-pen-elite-ii-mouthpiece-assembly.png"
     },
     {
       "handle": "g-pen-grinder-3-pc-aluminum",
       "name": "3-Piece Slim Grinder",
       "note": "Micro-rounded teeth for a consistent grind that helps preserve terpenes and cannabinoids.",
-      "image": "upgrades/g-pen-grinder-3-pc-aluminum.jpg",
-      "price": "$24.95"
+      "image": "upgrades/g-pen-grinder-3-pc-aluminum.jpg"
     }
   ],
   "micro-plus": [
@@ -106,22 +103,20 @@
       "handle": "g-pen-micro-tank",
       "name": "Tank",
       "note": "Ceramic heating plate and quartz liner in a stainless-steel enclosure for consistent heat and flavor.",
-      "image": "upgrades/g-pen-micro-tank.jpg",
-      "price": "$19.95"
+      "image": "upgrades/g-pen-micro-tank.jpg"
     },
     {
       "handle": "g-pen-micro-battery",
       "name": "Battery",
       "note": "850 mAh rechargeable battery with haptic feedback and USB-C charging.",
-      "image": "upgrades/g-pen-micro-battery.png",
-      "price": "$24.95"
+      "image": "upgrades/g-pen-micro-battery.png"
     },
     {
       "handle": "g-pen-micro-mouthpiece-assembly",
       "name": "Mouthpiece Assembly",
       "note": "Food-grade silicone sleeve with a separate ceramic air path for easy cleaning.",
       "image": "upgrades/g-pen-micro-mouthpiece-assembly.jpg",
-      "price": "$9.95"
+      "eu": null
     }
   ],
   "hyer": [
@@ -130,28 +125,26 @@
       "name": "Dry Herb Tank Assembly",
       "note": "Adds dry herb vaporizing to your Hyer: a full ceramic 0.5g chamber with an anodized aluminum carb cap.",
       "image": "upgrades/g-pen-hyer-dry-herb-tank-assembly.jpg",
-      "price": "$24.98"
+      "eu": null
     },
     {
       "handle": "g-pen-hyer-quartz-tank-for-concentrates",
       "name": "Quartz Tank for Concentrates",
       "note": "Replacement quartz tank for concentrates. Best replaced after around 200 power cycles.",
       "image": "upgrades/g-pen-hyer-quartz-tank-for-concentrates.jpg",
-      "price": "$49.95"
+      "us": null
     },
     {
       "handle": "g-pen-hyer-10mm-male-glass-adapter",
       "name": "10mm Male Glass Adapter",
       "note": "Borosilicate glass adapter that fits any 10mm female joint.",
-      "image": "upgrades/g-pen-hyer-10mm-male-glass-adapter.jpg",
-      "price": "$6.97"
+      "image": "upgrades/g-pen-hyer-10mm-male-glass-adapter.jpg"
     },
     {
       "handle": "g-pen-hyer-18mm-male-glass-adapter",
       "name": "18mm Male Glass Adapter",
       "note": "Borosilicate glass adapter that fits any 18mm female joint.",
-      "image": "upgrades/g-pen-hyer-18mm-male-glass-adapter.jpg",
-      "price": "$9.95"
+      "image": "upgrades/g-pen-hyer-18mm-male-glass-adapter.jpg"
     }
   ],
   "connect": [
@@ -160,28 +153,26 @@
       "name": "Tank",
       "note": "Fully ceramic heating element with reverse airflow that reaches temperature within five seconds.",
       "image": "upgrades/g-pen-connect-tank.jpg",
-      "price": "$29.95"
+      "us": null
     },
     {
       "handle": "g-pen-connect-battery",
       "name": "Battery",
       "note": "Replacement 850 mAh battery with three voltage settings.",
-      "image": "upgrades/g-pen-connect-battery.jpg",
-      "price": "$29.95"
+      "image": "upgrades/g-pen-connect-battery.jpg"
     },
     {
       "handle": "g-pen-connect-glass-adapter-male-14mm",
       "name": "Male Glass Adapter, 14 mm",
       "note": "Pairs your Connect with any female 14 mm glass-on-glass fitting.",
-      "image": "upgrades/g-pen-connect-glass-adapter-male-14mm.jpg",
-      "price": "$14.95"
+      "image": "upgrades/g-pen-connect-glass-adapter-male-14mm.jpg"
     },
     {
       "handle": "g-pen-connect-metal-connector-for-glass-adapter",
       "name": "Metal Connector",
       "note": "Replacement connector that seals the glass adapter to the Connect housing.",
       "image": "upgrades/g-pen-connect-metal-connector-for-glass-adapter.jpg",
-      "price": "$4.95"
+      "us": null
     }
   ],
   "510-original": [
@@ -189,16 +180,13 @@
       "handle": "g-pen-510-original-lime-green-translucent",
       "name": "Neon Green Translucent",
       "note": "Retro see-through neon green shell on the smallest G Pen battery ever made.",
-      "image": "upgrades/g-pen-510-original-lime-green-translucent.png",
-      "price": "$12.95"
+      "image": "upgrades/g-pen-510-original-lime-green-translucent.png"
     },
     {
       "handle": "g-pen-510-original-purple-translucent",
       "name": "Purple Translucent",
       "note": "Retro see-through ultraviolet shell on the smallest G Pen battery ever made.",
-      "image": "upgrades/g-pen-510-original-purple-translucent.png",
-      "price": "$12.95",
-      "ca": null
+      "image": "upgrades/g-pen-510-original-purple-translucent.png"
     }
   ],
   "hydout": [
@@ -207,15 +195,14 @@
       "name": "Neon Green Translucent",
       "note": "Retro see-through neon green shell with breath activation and USB-C pass-through charging.",
       "image": "upgrades/g-pen-hydout-neon-green-translucent.png",
-      "price": "$24.95",
-      "ca": "g-pen-hydout-lime-green-translucent"
+      "ca": "g-pen-hydout-lime-green-translucent",
+      "eu": "g-pen-hydout-lime-green-translucent"
     },
     {
       "handle": "g-pen-hydout-purple-translucent",
       "name": "Purple Translucent",
       "note": "Retro see-through purple shell with breath activation and USB-C pass-through charging.",
-      "image": "upgrades/g-pen-hydout-purple-translucent.png",
-      "price": "$24.95"
+      "image": "upgrades/g-pen-hydout-purple-translucent.png"
     }
   ],
   "melt": [
@@ -223,15 +210,13 @@
       "handle": "g-pen-micro-ii-vaporizer",
       "name": "G Pen Micro II",
       "note": "Compact concentrate vaporizer with an all-ceramic chamber, three heat settings and 5-second heat-up.",
-      "image": "{{UPG_MICRO_II}}",
-      "price": "$49.95"
+      "image": "{{UPG_MICRO_II}}"
     },
     {
       "url": "https://gpen.com/collections/g-pen-micro",
       "name": "G Pen Micro+",
       "note": "Portable concentrate vaporizer with a ceramic and quartz tank. Cookies, Lemonnade and Dr. Greenthumb's editions.",
-      "image": "{{UPG_MICRO_PLUS}}",
-      "price": "$49.95"
+      "image": "{{UPG_MICRO_PLUS}}"
     }
   ],
   "grinder": [
@@ -239,16 +224,15 @@
       "handle": "g-pen-dash-ii-vaporizer",
       "name": "G Pen Dash II",
       "note": "Pocket-sized dry herb vaporizer with faster heat-up, improved airflow, and refined temperature control.",
-      "image": "upgrades/g-pen-dash-ii-vaporizer.png",
-      "price": "$49.95"
+      "image": "upgrades/g-pen-dash-ii-vaporizer.png"
     },
     {
       "handle": "g-pen-dash-plus-vaporizer",
       "name": "G Pen Dash+",
       "note": "Portable dry herb vaporizer with hybrid convection-conduction heating in a titanium chamber.",
       "image": "upgrades/g-pen-dash-plus-vaporizer.png",
-      "price": "$99.95",
-      "ca": "g-pen-dash-vaporizer"
+      "ca": "g-pen-dash-vaporizer",
+      "eu": "g-pen-dash-vaporizer"
     }
   ],
   "roam": [
@@ -257,30 +241,28 @@
       "name": "Quartz Tank",
       "note": "Replacement quartz tank for your Roam.",
       "image": "upgrades/g-pen-roam-quartz-tank.png",
-      "price": "$20.95",
-      "ca": null
+      "ca": null,
+      "eu": null
     },
     {
       "handle": "g-pen-roam-glass-tube",
       "name": "Glass Hydrotube",
       "note": "Replacement borosilicate glass water tube. Mouthpiece not included.",
-      "image": "upgrades/g-pen-roam-glass-tube.jpg",
-      "price": "$15.95"
+      "image": "upgrades/g-pen-roam-glass-tube.jpg"
     },
     {
       "handle": "g-pen-roam-mouthpiece",
       "name": "Mouthpiece",
       "note": "Replacement silicone mouthpiece. Glass tube not included.",
-      "image": "upgrades/g-pen-roam-mouthpiece.png",
-      "price": "$4.95"
+      "image": "upgrades/g-pen-roam-mouthpiece.png"
     },
     {
       "handle": "g-pen-roam-silicone-airflow-strip",
       "name": "Silicone Airflow Strip",
       "note": "Replacement silicone airflow strip for the back of the Roam battery.",
       "image": "upgrades/g-pen-roam-silicone-airflow-strip.png",
-      "price": "$4.95",
-      "ca": null
+      "ca": null,
+      "eu": null
     }
   ]
 }
