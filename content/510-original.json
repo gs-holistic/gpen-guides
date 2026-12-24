@@ -19,6 +19,10 @@
         {
           "id": "b2",
           "text": "Give it a full charge before first use."
+        },
+        {
+          "id": "b4",
+          "text": "The battery bars **blink while charging** and stay solid when it's full."
         }
       ],
       "press": [],
@@ -214,7 +218,7 @@
     {
       "id": "f2",
       "question": "My cart isn't producing vapor",
-      "answer": "Make sure the cartridge is threaded in snugly, not over-tightened. Try double-pressing for a 10-second preheat to loosen thick oil, then hold the button or draw to activate."
+      "answer": "Make sure the cartridge is threaded in snugly, not over-tightened. Try double-pressing for a 10-second preheat to loosen thick oil, then hold the button or draw to activate. Still nothing? Charge the battery, then try a different cartridge to rule out a bad one."
     },
     {
       "id": "f3",

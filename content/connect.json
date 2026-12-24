@@ -4,7 +4,7 @@
       "id": "charge",
       "title": "Charge",
       "image": "images/connect-step-01-charge.jpg",
-      "imageAlt": "G Pen Connect Micro USB charging",
+      "imageAlt": "The G Pen Connect battery on its own, seen from the end that attaches to the tank",
       "image2": null,
       "image2Alt": null,
       "bullets": [
@@ -18,7 +18,7 @@
         },
         {
           "id": "b3",
-          "text": "LED blinks **8 times** when the battery is low."
+          "text": "The LED blinks **red 8 times** when the battery is low."
         }
       ],
       "press": [],
@@ -29,21 +29,21 @@
       "id": "set-up",
       "title": "Set Up",
       "image": "images/connect-step-02-setup.jpg",
-      "imageAlt": "Assembling the G Pen Connect on a water piece",
+      "imageAlt": "The G Pen Connect put together, with the battery attached to the side",
       "image2": null,
       "image2Alt": null,
       "bullets": [
         {
           "id": "b1",
-          "text": "Twist the **tank** onto the top of the adapter."
+          "text": "Twist the **tank** into the top of the housing."
         },
         {
           "id": "b2",
-          "text": "Twist the **male glass adapter** onto the bottom of the adapter."
+          "text": "Twist the **male glass adapter** into the bottom of the housing."
         },
         {
           "id": "b3",
-          "text": "Insert the adapter into the **14mm female joint** of your water piece."
+          "text": "Insert the glass adapter into the **14 mm female joint** of your water piece."
         }
       ],
       "press": [],
@@ -57,7 +57,7 @@
       "id": "load",
       "title": "Load",
       "image": "images/connect-step-03-load.jpg",
-      "imageAlt": "Loading concentrate into the G Pen Connect tank",
+      "imageAlt": "The G Pen Connect tank cover next to the open tank",
       "image2": null,
       "image2Alt": null,
       "bullets": [
@@ -121,7 +121,7 @@
             "n": 2
           },
           "action": "Auto heat",
-          "sub": "5s heat-up flash, then 10s max solid heat"
+          "sub": "5s heat-up flash, then 10s max solid heat · 1 press cancels"
         },
         {
           "id": "p4",
@@ -138,8 +138,8 @@
             "kind": "pill",
             "label": "Side"
           },
-          "action": "Increased airflow",
-          "sub": "Hold the side button during a session"
+          "action": "Clear the vapor",
+          "sub": "Hold the side button after heating for more airflow"
         }
       ],
       "note": {
@@ -225,13 +225,13 @@
     },
     {
       "id": "f2",
-      "question": "LED blinks 3 times on startup",
-      "answer": "Three blinks usually means a short circuit or the tank isn't properly connected. Remove the battery, check the tank connection, reattach firmly, and try again."
+      "question": "The LED blinks 3 times",
+      "answer": "Three blinks as it turns on is normal: the Connect is on. Three **red** blinks at any other time mean a short circuit or a loose tank. Take off the battery, unscrew the tank, screw it back in tightly, reattach the battery and try again."
     },
     {
       "id": "f3",
       "question": "Vapor is thin or has poor flavor",
-      "answer": "Try a higher voltage setting (3× to cycle). Make sure the concentrate is on the ceramic plate, not the walls of the chamber. Clean the tank regularly. Residue buildup is the most common cause of reduced performance."
+      "answer": "Try a higher voltage setting (3× to cycle). Make sure the concentrate is on the ceramic plate, not the walls of the chamber. If it isn't heating well, loosen the tank, screw it back in tightly and fully charge the battery. Clean the tank regularly. Residue buildup is the most common cause of reduced performance."
     },
     {
       "id": "f4",

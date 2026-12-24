@@ -230,7 +230,7 @@
     {
       "id": "f2",
       "question": "My cart isn't producing vapor",
-      "answer": "Make sure the cartridge is threaded in snugly, not over-tightened. Try a double-press for a 10-second preheat to loosen thick oil, then draw again: hold the button or just inhale."
+      "answer": "Make sure the cartridge is threaded in snugly, not over-tightened. Try a double-press for a 10-second preheat to loosen thick oil, then draw again: hold the button or just inhale. Still nothing? Charge the battery, then try a different cartridge to rule out a bad one."
     },
     {
       "id": "f3",
@@ -251,6 +251,11 @@
       "id": "f6",
       "question": "What does the warranty cover?",
       "answer": "The Hydout comes with a **90-Day Limited Warranty**. Register your device and read the full terms on gpen.com, or contact support with your order details."
+    },
+    {
+      "id": "f7",
+      "question": "It works with the button but not when I inhale",
+      "answer": "Hold the button while you inhale and it works as normal. If it never turns on from inhaling alone, contact G Pen support."
     }
   ],
   "videos": [

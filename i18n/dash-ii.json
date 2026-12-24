@@ -52,7 +52,7 @@
       "step.activate.press.p2.action": "Adjust temperature",
       "step.activate.press.p2.sub": "Use + and − buttons",
       "step.activate.press.p3.action": "Start session",
-      "step.activate.press.p3.sub": "Double-tap within 2 seconds · vibrates 3 times when ready",
+      "step.activate.press.p3.sub": "Double-tap within 2 seconds · heats in about 30 seconds · vibrates 3 times when ready",
       "step.activate.press.p4.action": "Inhale from mouthpiece",
       "step.activate.press.p4.sub": "Long, sustained draws work best",
       "step.activate.press.p4.badge": "draw",
@@ -100,13 +100,16 @@
       "faq.f3.question": "My vapor tastes burnt. What's wrong?",
       "faq.f3.answer": "You may have the temperature too high, or the bowl may need cleaning. Try a lower temperature setting and clean the screen and bowl with the pick tool after each session.",
       "faq.f4.question": "How tight should I pack the chamber?",
-      "faq.f4.answer": "Pack firmly enough that material won't fall out but loose enough that you can draw air through easily. Overpacking restricts airflow and reduces vapor production.",
+      "faq.f4.answer": "Pack lightly: enough that material won't fall out, but loose enough that you can draw air through easily. Overpacking restricts airflow and reduces vapor production.",
       "faq.f5.question": "How do I deep clean the mouthpiece?",
       "faq.f5.answer": "Remove the mouthpiece insert and soak or wipe it with isopropyl alcohol (ISO). Let it dry completely before reassembling and using the device.",
       "faq.f6.question": "What does the warranty cover?",
       "faq.f6.answer": "The Dash II comes with a **6-Month Limited Warranty**, or a **1-Year Limited Warranty** when you register your device at gpen.com. Read the full terms on gpen.com, or contact support with your order details.",
       "video.v1.title": "Using the Dash II",
-      "video.v2.title": "Cleaning the Dash II"
+      "video.v2.title": "Cleaning the Dash II",
+      "step.charge.bullet.b3": "**Pass-through charging:** you can use it while it charges.",
+      "faq.f7.question": "Device won't turn on",
+      "faq.f7.answer": "Hold the main button for a full 3 seconds. If nothing happens, charge it with a USB-C cable and try again. If it still won't turn on after a full charge, contact G Pen support."
     }
   },
   "ES": {
@@ -162,7 +165,7 @@
       "step.activate.press.p2.action": "Ajustar la temperatura",
       "step.activate.press.p2.sub": "Usa los botones + y −",
       "step.activate.press.p3.action": "Empezar la sesión",
-      "step.activate.press.p3.sub": "Presiona dos veces en menos de 2 segundos · vibra 3 veces cuando está listo",
+      "step.activate.press.p3.sub": "Presiona dos veces en menos de 2 segundos · calienta en unos 30 segundos · vibra 3 veces cuando está listo",
       "step.activate.press.p4.action": "Inhalar por la boquilla",
       "step.activate.press.p4.sub": "Las inhalaciones largas y sostenidas funcionan mejor",
       "step.activate.press.p4.badge": "inhala",
@@ -210,13 +213,16 @@
       "faq.f3.question": "El vapor sabe a quemado, ¿qué pasa?",
       "faq.f3.answer": "Es posible que la temperatura esté demasiado alta o que la cámara necesite limpieza. Prueba con una temperatura más baja y limpia la malla y la cámara con la herramienta incluida después de cada sesión.",
       "faq.f4.question": "¿Qué tan compacta debe ir la cámara?",
-      "faq.f4.answer": "Compáctala lo suficiente para que el material no se salga, pero con la holgura necesaria para que el aire pase con facilidad. Si aprietas demasiado, se restringe el flujo de aire y disminuye la producción de vapor.",
+      "faq.f4.answer": "Compacta ligeramente: lo suficiente para que el material no se salga, pero con la holgura necesaria para que el aire pase con facilidad. Si aprietas demasiado, se restringe el flujo de aire y disminuye la producción de vapor.",
       "faq.f5.question": "¿Cómo hago una limpieza profunda de la boquilla?",
       "faq.f5.answer": "Retira el inserto de la boquilla y remójalo o límpialo con alcohol isopropílico (ISO). Déjalo secar por completo antes de volver a armar y usar el dispositivo.",
       "faq.f6.question": "¿Qué cubre la garantía?",
       "faq.f6.answer": "El Dash II incluye una **garantía limitada de 6 meses**, o una **garantía limitada de 1 año** si registras tu dispositivo en gpen.com. Consulta los términos completos en gpen.com o comunícate con soporte con los datos de tu pedido.",
       "video.v1.title": "Cómo usar el Dash II",
-      "video.v2.title": "Cómo limpiar el Dash II"
+      "video.v2.title": "Cómo limpiar el Dash II",
+      "step.charge.bullet.b3": "**Carga pasante:** puedes usarlo mientras se carga.",
+      "faq.f7.question": "El dispositivo no enciende",
+      "faq.f7.answer": "Mantén presionado el botón principal durante 3 segundos completos. Si no pasa nada, cárgalo con un cable USB-C e inténtalo de nuevo. Si sigue sin encender después de una carga completa, comunícate con el soporte de G Pen."
     }
   },
   "DE": {
@@ -272,7 +278,7 @@
       "step.activate.press.p2.action": "Temperatur einstellen",
       "step.activate.press.p2.sub": "Mit den Tasten + und −",
       "step.activate.press.p3.action": "Session starten",
-      "step.activate.press.p3.sub": "Innerhalb von 2 Sekunden zweimal drücken · vibriert 3-mal, wenn bereit",
+      "step.activate.press.p3.sub": "Innerhalb von 2 Sekunden zweimal drücken · heizt in etwa 30 Sekunden auf · vibriert 3-mal, wenn bereit",
       "step.activate.press.p4.action": "Am Mundstück inhalieren",
       "step.activate.press.p4.sub": "Lange, gleichmäßige Züge funktionieren am besten",
       "step.activate.press.p4.badge": "Ziehen",
@@ -320,13 +326,16 @@
       "faq.f3.question": "Der Dampf schmeckt verbrannt. Was ist los?",
       "faq.f3.answer": "Möglicherweise ist die Temperatur zu hoch eingestellt oder die Kammer muss gereinigt werden. Probiere eine niedrigere Temperatur und reinige Sieb und Kammer nach jeder Session mit dem Stopfer.",
       "faq.f4.question": "Wie fest sollte ich die Kammer stopfen?",
-      "faq.f4.answer": "Stopfe so fest, dass nichts herausfällt, aber locker genug, dass die Luft leicht hindurchströmen kann. Zu festes Stopfen behindert den Luftstrom und verringert die Dampfmenge.",
+      "faq.f4.answer": "Stopfe nur leicht: so fest, dass nichts herausfällt, aber locker genug, dass die Luft leicht hindurchströmen kann. Zu festes Stopfen behindert den Luftstrom und verringert die Dampfmenge.",
       "faq.f5.question": "Wie reinige ich das Mundstück gründlich?",
       "faq.f5.answer": "Entferne den Mundstückeinsatz und weiche ihn in Isopropylalkohol (ISO) ein oder wische ihn damit ab. Lass ihn vollständig trocknen, bevor du das Gerät wieder zusammensetzt und verwendest.",
       "faq.f6.question": "Was deckt die Garantie ab?",
       "faq.f6.answer": "Für den Dash II gilt eine **eingeschränkte Garantie von 6 Monaten** oder eine **eingeschränkte Garantie von 1 Jahr**, wenn du dein Gerät auf gpen.com registrierst. Lies die vollständigen Bedingungen auf gpen.com oder wende dich mit deinen Bestelldaten an den Support.",
       "video.v1.title": "Den Dash II verwenden",
-      "video.v2.title": "Den Dash II reinigen"
+      "video.v2.title": "Den Dash II reinigen",
+      "step.charge.bullet.b3": "**Pass-through-Laden:** Du kannst das Gerät benutzen, während es lädt.",
+      "faq.f7.question": "Das Gerät lässt sich nicht einschalten",
+      "faq.f7.answer": "Halte die Haupttaste volle 3 Sekunden lang gedrückt. Passiert nichts, lade das Gerät mit einem USB-C-Kabel auf und versuche es erneut. Lässt es sich auch vollständig geladen nicht einschalten, wende dich an den G Pen Support."
     }
   },
   "IT": {
@@ -382,7 +391,7 @@
       "step.activate.press.p2.action": "Regola la temperatura",
       "step.activate.press.p2.sub": "Usa i pulsanti + e −",
       "step.activate.press.p3.action": "Avvia la sessione",
-      "step.activate.press.p3.sub": "Premi due volte entro 2 secondi · vibra 3 volte quando è pronto",
+      "step.activate.press.p3.sub": "Premi due volte entro 2 secondi · si scalda in circa 30 secondi · vibra 3 volte quando è pronto",
       "step.activate.press.p4.action": "Inspira dal bocchino",
       "step.activate.press.p4.sub": "I tiri lunghi e costanti funzionano meglio",
       "step.activate.press.p4.badge": "Aspira",
@@ -430,13 +439,16 @@
       "faq.f3.question": "Il vapore sa di bruciato: cosa c'è che non va?",
       "faq.f3.answer": "Potresti aver impostato una temperatura troppo alta, oppure la camera potrebbe aver bisogno di essere pulita. Prova con una temperatura più bassa e, dopo ogni sessione, pulisci il retino e la camera con lo strumento in dotazione.",
       "faq.f4.question": "Quanto devo pressare l'erba nella camera?",
-      "faq.f4.answer": "Pressa abbastanza da evitare che il materiale fuoriesca, ma con la giusta leggerezza per far passare l'aria con facilità. Se pressi troppo, il flusso d'aria si riduce e diminuisce la produzione di vapore.",
+      "faq.f4.answer": "Pressa leggermente: quanto basta perché il materiale non fuoriesca, ma lasciandolo abbastanza morbido da far passare l'aria con facilità. Se pressi troppo, il flusso d'aria si riduce e diminuisce la produzione di vapore.",
       "faq.f5.question": "Come si pulisce a fondo il bocchino?",
       "faq.f5.answer": "Rimuovi l'inserto del bocchino e immergilo o puliscilo con alcol isopropilico (ISO). Lascialo asciugare completamente prima di rimontare e utilizzare il dispositivo.",
       "faq.f6.question": "Cosa copre la garanzia?",
       "faq.f6.answer": "Il Dash II è coperto da una **garanzia limitata di 6 mesi**, oppure da una **garanzia limitata di 1 anno** se registri il dispositivo su gpen.com. Leggi i termini completi su gpen.com oppure contatta l'assistenza con i dati del tuo ordine.",
       "video.v1.title": "Come usare il Dash II",
-      "video.v2.title": "Come pulire il Dash II"
+      "video.v2.title": "Come pulire il Dash II",
+      "step.charge.bullet.b3": "**Ricarica pass-through:** puoi usarlo mentre è in carica.",
+      "faq.f7.question": "Il dispositivo non si accende",
+      "faq.f7.answer": "Tieni premuto il pulsante principale per 3 secondi interi. Se non succede nulla, ricarica il dispositivo con un cavo USB-C e riprova. Se continua a non accendersi dopo una ricarica completa, contatta l'assistenza G Pen."
     }
   },
   "FR": {
@@ -492,7 +504,7 @@
       "step.activate.press.p2.action": "Régler la température",
       "step.activate.press.p2.sub": "Utilisez les boutons + et −",
       "step.activate.press.p3.action": "Démarrer une session",
-      "step.activate.press.p3.sub": "Appuyez deux fois en moins de 2 secondes · vibre 3 fois quand il est prêt",
+      "step.activate.press.p3.sub": "Appuyez deux fois en moins de 2 secondes · chauffe en 30 secondes environ · vibre 3 fois quand il est prêt",
       "step.activate.press.p4.action": "Inhaler par l'embout",
       "step.activate.press.p4.sub": "Les inspirations longues et régulières donnent les meilleurs résultats",
       "step.activate.press.p4.badge": "Inhaler",
@@ -540,13 +552,16 @@
       "faq.f3.question": "Ma vapeur a un goût de brûlé : que se passe-t-il ?",
       "faq.f3.answer": "La température est peut-être trop élevée, ou la chambre a peut-être besoin d'être nettoyée. Essayez un réglage de température plus bas et nettoyez la grille et la chambre avec l'outil fourni après chaque session.",
       "faq.f4.question": "À quel point dois-je tasser l'herbe dans la chambre ?",
-      "faq.f4.answer": "Tassez suffisamment pour que la matière ne tombe pas, mais assez légèrement pour que l'air circule facilement. Un tassage trop serré restreint le flux d'air et réduit la production de vapeur.",
+      "faq.f4.answer": "Tassez légèrement : assez pour que la matière ne tombe pas, mais sans trop serrer, pour que l'air circule facilement. Un tassage trop serré restreint le flux d'air et réduit la production de vapeur.",
       "faq.f5.question": "Comment nettoyer l'embout en profondeur ?",
       "faq.f5.answer": "Retirez l'insert de l'embout et faites-le tremper ou essuyez-le avec de l'alcool isopropylique (ISO). Laissez-le sécher complètement avant de remonter et d'utiliser l'appareil.",
       "faq.f6.question": "Que couvre la garantie ?",
       "faq.f6.answer": "Le Dash II bénéficie d'une **garantie limitée de 6 mois**, ou d'une **garantie limitée de 1 an** si vous enregistrez votre appareil sur gpen.com. Consultez les conditions complètes sur gpen.com ou contactez l'assistance avec les détails de votre commande.",
       "video.v1.title": "Utiliser le Dash II",
-      "video.v2.title": "Nettoyer le Dash II"
+      "video.v2.title": "Nettoyer le Dash II",
+      "step.charge.bullet.b3": "**Recharge pass-through :** vous pouvez l'utiliser pendant qu'il se recharge.",
+      "faq.f7.question": "L'appareil ne s'allume pas",
+      "faq.f7.answer": "Maintenez le bouton principal enfoncé pendant 3 secondes complètes. Si rien ne se passe, rechargez l'appareil avec un câble USB-C et réessayez. S'il ne s'allume toujours pas après une charge complète, contactez l'assistance G Pen."
     }
   },
   "PT": {
@@ -602,7 +617,7 @@
       "step.activate.press.p2.action": "Ajustar a temperatura",
       "step.activate.press.p2.sub": "Use os botões + e −",
       "step.activate.press.p3.action": "Começar a sessão",
-      "step.activate.press.p3.sub": "Pressione duas vezes em até 2 segundos · vibra 3 vezes quando estiver pronto",
+      "step.activate.press.p3.sub": "Pressione duas vezes em até 2 segundos · aquece em cerca de 30 segundos · vibra 3 vezes quando estiver pronto",
       "step.activate.press.p4.action": "Inalar pelo bocal",
       "step.activate.press.p4.sub": "Tragadas longas e contínuas funcionam melhor",
       "step.activate.press.p4.badge": "Trague",
@@ -650,13 +665,16 @@
       "faq.f3.question": "O vapor está com gosto de queimado. O que houve?",
       "faq.f3.answer": "A temperatura pode estar alta demais ou a câmara pode precisar de limpeza. Tente uma temperatura mais baixa e limpe a tela e a câmara com a ferramenta incluída após cada sessão.",
       "faq.f4.question": "Quanto devo compactar a câmara?",
-      "faq.f4.answer": "Compacte o suficiente para que o material não caia, mas de forma leve o bastante para que o ar passe com facilidade. Compactar demais restringe o fluxo de ar e reduz a produção de vapor.",
+      "faq.f4.answer": "Compacte levemente: o suficiente para que o material não caia, mas de forma leve o bastante para que o ar passe com facilidade. Compactar demais restringe o fluxo de ar e reduz a produção de vapor.",
       "faq.f5.question": "Como faço a limpeza profunda do bocal?",
       "faq.f5.answer": "Remova o inserto do bocal e deixe de molho ou limpe-o com álcool isopropílico (ISO). Deixe secar completamente antes de remontar e usar o dispositivo.",
       "faq.f6.question": "O que a garantia cobre?",
       "faq.f6.answer": "O Dash II tem **garantia limitada de 6 meses**, ou **garantia limitada de 1 ano** se você registrar o dispositivo em gpen.com. Leia os termos completos em gpen.com ou entre em contato com o suporte com os dados do seu pedido.",
       "video.v1.title": "Como usar o Dash II",
-      "video.v2.title": "Como limpar o Dash II"
+      "video.v2.title": "Como limpar o Dash II",
+      "step.charge.bullet.b3": "**Carregamento pass-through:** você pode usar o dispositivo enquanto ele carrega.",
+      "faq.f7.question": "O dispositivo não liga",
+      "faq.f7.answer": "Segure o botão principal por 3 segundos completos. Se nada acontecer, carregue o dispositivo com um cabo USB-C e tente novamente. Se ainda não ligar depois de uma carga completa, entre em contato com o suporte da G Pen."
     }
   },
   "DA": {
@@ -712,7 +730,7 @@
       "step.activate.press.p2.action": "Justér temperatur",
       "step.activate.press.p2.sub": "Brug knapperne + og −",
       "step.activate.press.p3.action": "Start session",
-      "step.activate.press.p3.sub": "Dobbelttryk inden for 2 sekunder · vibrerer 3 gange, når den er klar",
+      "step.activate.press.p3.sub": "Dobbelttryk inden for 2 sekunder · varmer op på ca. 30 sekunder · vibrerer 3 gange, når den er klar",
       "step.activate.press.p4.action": "Inhalér gennem mundstykket",
       "step.activate.press.p4.sub": "Lange, jævne træk virker bedst",
       "step.activate.press.p4.badge": "træk",
@@ -760,13 +778,16 @@
       "faq.f3.question": "Dampen smager brændt. Hvad er der galt?",
       "faq.f3.answer": "Temperaturen er måske for høj, eller kammeret skal rengøres. Prøv en lavere temperaturindstilling, og rens sien og kammeret med stoppeværktøjet efter hver session.",
       "faq.f4.question": "Hvor fast skal jeg pakke kammeret?",
-      "faq.f4.answer": "Pak så fast, at materialet ikke falder ud, men løst nok til, at du let kan trække luft igennem. For hård pakning begrænser luftstrømmen og giver mindre damp.",
+      "faq.f4.answer": "Pak let: fast nok til, at materialet ikke falder ud, men løst nok til, at du let kan trække luft igennem. For hård pakning begrænser luftstrømmen og giver mindre damp.",
       "faq.f5.question": "Hvordan rengør jeg mundstykket grundigt?",
       "faq.f5.answer": "Tag mundstykkeindsatsen ud, og læg den i blød i eller tør den af med isopropylalkohol (ISO). Lad den tørre helt, før du samler og bruger enheden igen.",
       "faq.f6.question": "Hvad dækker garantien?",
       "faq.f6.answer": "Dash II leveres med **6 måneders begrænset garanti** eller **1 års begrænset garanti**, når du registrerer din enhed på gpen.com. Læs de fulde vilkår på gpen.com, eller kontakt support med dine ordreoplysninger.",
       "video.v1.title": "Sådan bruger du Dash II",
-      "video.v2.title": "Sådan rengør du Dash II"
+      "video.v2.title": "Sådan rengør du Dash II",
+      "step.charge.bullet.b3": "**Pass-through-opladning:** Du kan bruge den, mens den oplader.",
+      "faq.f7.question": "Enheden vil ikke tænde",
+      "faq.f7.answer": "Hold hovedknappen inde i hele 3 sekunder. Hvis der ikke sker noget, så oplad enheden med et USB-C-kabel, og prøv igen. Hvis den stadig ikke vil tænde efter en fuld opladning, så kontakt G Pen-support."
     }
   },
   "SV": {
@@ -822,7 +843,7 @@
       "step.activate.press.p2.action": "Justera temperatur",
       "step.activate.press.p2.sub": "Använd knapparna + och −",
       "step.activate.press.p3.action": "Starta session",
-      "step.activate.press.p3.sub": "Dubbeltryck inom 2 sekunder · vibrerar 3 gånger när den är redo",
+      "step.activate.press.p3.sub": "Dubbeltryck inom 2 sekunder · värms upp på cirka 30 sekunder · vibrerar 3 gånger när den är redo",
       "step.activate.press.p4.action": "Andas in genom munstycket",
       "step.activate.press.p4.sub": "Långa, jämna drag fungerar bäst",
       "step.activate.press.p4.badge": "dra",
@@ -870,13 +891,16 @@
       "faq.f3.question": "Ångan smakar bränt. Vad är fel?",
       "faq.f3.answer": "Temperaturen kan vara för hög, eller så behöver kammaren rengöras. Prova en lägre temperatur och rengör silen och kammaren med petverktyget efter varje session.",
       "faq.f4.question": "Hur hårt ska jag packa kammaren?",
-      "faq.f4.answer": "Packa så fast att materialet inte ramlar ur, men så löst att luften lätt kan dras igenom. För hård packning begränsar luftflödet och minskar ångmängden.",
+      "faq.f4.answer": "Packa lätt: tillräckligt för att materialet inte ska ramla ur, men så löst att luften lätt kan dras igenom. För hård packning begränsar luftflödet och minskar ångmängden.",
       "faq.f5.question": "Hur djuprengör jag munstycket?",
       "faq.f5.answer": "Ta ur munstycksinsatsen och blötlägg den eller torka av den med isopropylalkohol (ISO). Låt den torka helt innan du sätter ihop och använder enheten.",
       "faq.f6.question": "Vad täcker garantin?",
       "faq.f6.answer": "Dash II har **6 månaders begränsad garanti**, eller **1 års begränsad garanti** när du registrerar din enhet på gpen.com. Läs de fullständiga villkoren på gpen.com, eller kontakta supporten med dina orderuppgifter.",
       "video.v1.title": "Så använder du Dash II",
-      "video.v2.title": "Så rengör du Dash II"
+      "video.v2.title": "Så rengör du Dash II",
+      "step.charge.bullet.b3": "**Pass-through-laddning:** du kan använda den medan den laddas.",
+      "faq.f7.question": "Enheten går inte att slå på",
+      "faq.f7.answer": "Håll in huvudknappen i hela 3 sekunder. Om inget händer laddar du enheten med en USB-C-kabel och försöker igen. Om den fortfarande inte går att slå på när den är fulladdad kontaktar du G Pen-supporten."
     }
   },
   "PL": {
@@ -932,7 +956,7 @@
       "step.activate.press.p2.action": "Ustaw temperaturę",
       "step.activate.press.p2.sub": "Użyj przycisków + i −",
       "step.activate.press.p3.action": "Rozpocznij sesję",
-      "step.activate.press.p3.sub": "Naciśnij dwukrotnie w ciągu 2 sekund · wibruje 3 razy, gdy jest gotowy",
+      "step.activate.press.p3.sub": "Naciśnij dwukrotnie w ciągu 2 sekund · nagrzewa się w około 30 sekund · wibruje 3 razy, gdy jest gotowy",
       "step.activate.press.p4.action": "Zaciągnij się przez ustnik",
       "step.activate.press.p4.sub": "Najlepiej sprawdzają się długie, równomierne zaciągnięcia",
       "step.activate.press.p4.badge": "wdech",
@@ -980,13 +1004,16 @@
       "faq.f3.question": "Para smakuje spalenizną. Co jest nie tak?",
       "faq.f3.answer": "Temperatura może być za wysoka albo komora wymaga czyszczenia. Wybierz niższą temperaturę i po każdej sesji czyść sitko i komorę szpikulcem.",
       "faq.f4.question": "Jak mocno ubić susz w komorze?",
-      "faq.f4.answer": "Ubij na tyle mocno, by susz nie wypadał, ale na tyle luźno, by powietrze swobodnie przez niego przechodziło. Zbyt mocne ubicie ogranicza przepływ powietrza i zmniejsza ilość pary.",
+      "faq.f4.answer": "Ubij lekko: na tyle, by susz nie wypadał, ale też na tyle luźno, by powietrze swobodnie przez niego przechodziło. Zbyt mocne ubicie ogranicza przepływ powietrza i zmniejsza ilość pary.",
       "faq.f5.question": "Jak gruntownie wyczyścić ustnik?",
       "faq.f5.answer": "Wyjmij wkład ustnika i namocz go w alkoholu izopropylowym (ISO) lub przetrzyj nim. Przed ponownym złożeniem i użyciem urządzenia odczekaj, aż całkowicie wyschnie.",
       "faq.f6.question": "Co obejmuje gwarancja?",
       "faq.f6.answer": "Dash II jest objęty **ograniczoną gwarancją na 6 miesięcy** lub **ograniczoną gwarancją na 1 rok**, jeśli zarejestrujesz urządzenie na gpen.com. Zapoznaj się z pełnymi warunkami na gpen.com lub skontaktuj się z pomocą techniczną, podając dane zamówienia.",
       "video.v1.title": "Jak używać Dash II",
-      "video.v2.title": "Jak czyścić Dash II"
+      "video.v2.title": "Jak czyścić Dash II",
+      "step.charge.bullet.b3": "**Ładowanie pass-through:** możesz używać urządzenia podczas ładowania.",
+      "faq.f7.question": "Urządzenie nie chce się włączyć",
+      "faq.f7.answer": "Przytrzymaj główny przycisk przez pełne 3 sekundy. Jeśli nic się nie dzieje, naładuj urządzenie kablem USB-C i spróbuj ponownie. Jeśli po pełnym naładowaniu nadal się nie włącza, skontaktuj się z pomocą techniczną G Pen."
     }
   }
 }

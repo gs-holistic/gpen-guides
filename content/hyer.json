@@ -14,11 +14,15 @@
         },
         {
           "id": "b2",
-          "text": "Give it a full charge before first use."
+          "text": "Give it a full charge before first use. It takes about **2.5 to 3 hours**. All 5 LEDs stay solid white when it's full."
         },
         {
           "id": "b3",
           "text": "Press the power button once while off to check battery: **5 LEDs = full, 1 LED = low**."
+        },
+        {
+          "id": "b4",
+          "text": "The first LED **blinks red 5 times** when it needs a charge."
         }
       ],
       "press": [],
@@ -29,7 +33,7 @@
       "id": "set-up",
       "title": "Set Up",
       "image": "images/hyer-step-02-setup.jpg",
-      "imageAlt": "Setting up the G Pen Hyer on a glass rig",
+      "imageAlt": "Dab tool placing concentrate in the G Pen Hyer tank",
       "image2": null,
       "image2Alt": null,
       "bullets": [
@@ -86,7 +90,7 @@
             "kind": "arrows"
           },
           "action": "Heat level",
-          "sub": "Blue 482°F · Turquoise · Green · Yellow · Red 842°F"
+          "sub": "Blue 482°F / 250°C · Turquoise · Green · Yellow · Red 842°F / 450°C"
         },
         {
           "id": "p3",
@@ -129,6 +133,10 @@
         {
           "id": "b3",
           "text": "**Single click** or wait for the timer to end the session."
+        },
+        {
+          "id": "b4",
+          "text": "It turns off by itself after **5 minutes** without use."
         }
       ],
       "press": [
@@ -198,7 +206,7 @@
     {
       "id": "heat-levels",
       "label": "Heat levels",
-      "value": "5 (Blue 482°F → Red 842°F)"
+      "value": "5 (Blue 482°F / 250°C → Red 842°F / 450°C)"
     },
     {
       "id": "session-timer",
@@ -265,12 +273,17 @@
     {
       "id": "f4",
       "question": "How do I change the session timer?",
-      "answer": "While the device is on, hold the Left and Right buttons simultaneously for 2 seconds. Each press cycles through 15, 30, 45, 60, or 75 seconds. The concentrate timer applies to the Concentrates Tank. The dry herb timer cycles separately if you have the dry herb tank attachment."
+      "answer": "While the device is on, hold the Left and Right buttons together for 2 seconds until all the lights flash. Then press Left or Right to choose 15, 30, 45, 60, or 75 seconds. Press the power button once, or wait 3 seconds, to go back to the heat levels. These times are for the Concentrates Tank."
     },
     {
       "id": "f5",
       "question": "The light flashes five times",
-      "answer": "**Blue** flashing five times means a bad connection with the tank: check that it's screwed in properly and clean the connection points, and if that doesn't help, change the tank. **Yellow** flashing five times means a short circuit or a faulty tank: contact G Pen support."
+      "answer": "**Blue** flashing five times means a bad connection with the tank: check that it's screwed in properly and clean the connection points, and if that doesn't help, change the tank. If a new tank doesn't help either, contact G Pen support. **Yellow** flashing five times means a short circuit or a faulty tank: contact G Pen support."
+    },
+    {
+      "id": "f6",
+      "question": "What are the settings with the Dry Herb Tank?",
+      "answer": "The five colors run cooler with the Dry Herb Tank (sold separately): Blue 356°F (180°C), Turquoise 374°F (190°C), Green 392°F (200°C), Yellow 410°F (210°C), Red 428°F (220°C). The session timer choices are 3, 3.5, 4, 4.5, or 5 minutes."
     }
   ],
   "videos": [

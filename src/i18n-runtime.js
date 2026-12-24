@@ -121,7 +121,7 @@
     try { localStorage.setItem('gpen-lang', lang); } catch(e){}
     if (/[?&]lang=/i.test(location.search)){
       try {
-        var q = location.search.replace(/([?&]lang=)[a-z]{2}\b/i, '$1' + lang.toLowerCase());
+        var q = location.search.replace(/([?&]lang=)[a-z-]+/i, '$1' + lang.toLowerCase());
         history.replaceState(history.state, '', location.pathname + q + location.hash);
       } catch(e){}
     }

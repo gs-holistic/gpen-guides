@@ -92,7 +92,7 @@
       "faq.f1.question": "Nothing happens when I press the button",
       "faq.f1.answer": "The device auto-sleeps after 10 minutes. Press five times to wake it. If the display still doesn't light up, charge it and try again.",
       "faq.f2.question": "My cart isn't producing vapor",
-      "faq.f2.answer": "Make sure the cartridge is threaded in snugly, not over-tightened. Try a double-press for a 10-second preheat to loosen thick oil, then draw again: hold the button or just inhale.",
+      "faq.f2.answer": "Make sure the cartridge is threaded in snugly, not over-tightened. Try a double-press for a 10-second preheat to loosen thick oil, then draw again: hold the button or just inhale. Still nothing? Charge the battery, then try a different cartridge to rule out a bad one.",
       "faq.f3.question": "Which heat setting should I use?",
       "faq.f3.answer": "Start low. Lower voltages give more flavor and make a cart last longer; higher voltages give bigger, warmer clouds. Press three times to cycle through the five settings.",
       "faq.f4.question": "Will my cartridge fit?",
@@ -102,7 +102,9 @@
       "faq.f6.question": "What does the warranty cover?",
       "faq.f6.answer": "The Hydout comes with a **90-Day Limited Warranty**. Register your device and read the full terms on gpen.com, or contact support with your order details.",
       "video.v1.title": "Using the Hydout",
-      "video.v2.title": "Cleaning the Hydout"
+      "video.v2.title": "Cleaning the Hydout",
+      "faq.f7.question": "It works with the button but not when I inhale",
+      "faq.f7.answer": "Hold the button while you inhale and it works as normal. If it never turns on from inhaling alone, contact G Pen support."
     }
   },
   "ES": {
@@ -198,7 +200,7 @@
       "faq.f1.question": "No pasa nada cuando presiono el botón",
       "faq.f1.answer": "El dispositivo entra en reposo automáticamente después de 10 minutos. Presiona cinco veces para reactivarlo. Si la pantalla sigue sin encender, cárgalo e inténtalo de nuevo.",
       "faq.f2.question": "Mi cartucho no produce vapor",
-      "faq.f2.answer": "Asegúrate de que el cartucho esté enroscado firmemente, sin apretarlo de más. Prueba con una doble pulsación para un precalentamiento de 10 segundos que afloje el aceite espeso y luego vuelve a intentarlo: mantén presionado el botón o simplemente inhala.",
+      "faq.f2.answer": "Asegúrate de que el cartucho esté enroscado firmemente, sin apretarlo de más. Prueba con una doble pulsación para un precalentamiento de 10 segundos que afloje el aceite espeso y luego vuelve a intentarlo: mantén presionado el botón o simplemente inhala. ¿Sigue sin funcionar? Carga la batería y luego prueba con otro cartucho para descartar que el tuyo esté defectuoso.",
       "faq.f3.question": "¿Qué nivel de calor debo usar?",
       "faq.f3.answer": "Empieza con uno bajo. Los voltajes más bajos dan más sabor y hacen que el cartucho dure más; los voltajes más altos producen nubes más grandes y más calientes. Presiona tres veces para recorrer los cinco niveles.",
       "faq.f4.question": "¿Mi cartucho es compatible?",
@@ -208,7 +210,9 @@
       "faq.f6.question": "¿Qué cubre la garantía?",
       "faq.f6.answer": "El Hydout incluye una **garantía limitada de 90 días**. Registra tu dispositivo y consulta los términos completos en gpen.com, o comunícate con soporte con los datos de tu pedido.",
       "video.v1.title": "Cómo usar el Hydout",
-      "video.v2.title": "Cómo limpiar el Hydout"
+      "video.v2.title": "Cómo limpiar el Hydout",
+      "faq.f7.question": "Funciona con el botón, pero no cuando inhalo",
+      "faq.f7.answer": "Mantén presionado el botón mientras inhalas y funcionará con normalidad. Si nunca se activa solo con inhalar, comunícate con el soporte de G Pen."
     }
   },
   "DE": {
@@ -304,7 +308,7 @@
       "faq.f1.question": "Nichts passiert, wenn ich die Taste drücke",
       "faq.f1.answer": "Das Gerät schaltet nach 10 Minuten automatisch in den Ruhemodus. Drücke fünfmal, um es aufzuwecken. Wenn das Display immer noch nicht leuchtet, lade das Gerät auf und versuche es erneut.",
       "faq.f2.question": "Meine Cartridge erzeugt keinen Dampf",
-      "faq.f2.answer": "Achte darauf, dass die Cartridge fest, aber nicht zu fest eingeschraubt ist. Drücke zweimal, um 10 Sekunden lang vorzuheizen und dickflüssiges Öl zu lösen, und ziehe dann erneut: Halte dabei die Taste gedrückt oder inhaliere einfach.",
+      "faq.f2.answer": "Achte darauf, dass die Cartridge fest, aber nicht zu fest eingeschraubt ist. Drücke zweimal, um 10 Sekunden lang vorzuheizen und dickflüssiges Öl zu lösen, und ziehe dann erneut: Halte dabei die Taste gedrückt oder inhaliere einfach. Immer noch nichts? Lade den Akku auf und probiere dann eine andere Cartridge, um einen Defekt der Cartridge auszuschließen.",
       "faq.f3.question": "Welche Heizstufe sollte ich verwenden?",
       "faq.f3.answer": "Beginne niedrig. Niedrigere Spannungen sorgen für mehr Geschmack und lassen eine Cartridge länger halten; höhere Spannungen erzeugen größere, wärmere Wolken. Drücke dreimal, um durch die fünf Stufen zu wechseln.",
       "faq.f4.question": "Passt meine Cartridge?",
@@ -314,7 +318,9 @@
       "faq.f6.question": "Was deckt die Garantie ab?",
       "faq.f6.answer": "Für den Hydout gilt eine **eingeschränkte Garantie von 90 Tagen**. Registriere dein Gerät und lies die vollständigen Bedingungen auf gpen.com oder wende dich mit deinen Bestelldaten an den Support.",
       "video.v1.title": "Den Hydout verwenden",
-      "video.v2.title": "Den Hydout reinigen"
+      "video.v2.title": "Den Hydout reinigen",
+      "faq.f7.question": "Es funktioniert mit der Taste, aber nicht beim Inhalieren",
+      "faq.f7.answer": "Halte beim Inhalieren die Taste gedrückt, dann funktioniert das Gerät ganz normal. Schaltet es sich durch Inhalieren allein nie ein, wende dich an den G Pen Support."
     }
   },
   "IT": {
@@ -410,7 +416,7 @@
       "faq.f1.question": "Non succede nulla quando premo il pulsante",
       "faq.f1.answer": "Il dispositivo va in standby automaticamente dopo 10 minuti. Premi cinque volte per riattivarlo. Se il display continua a non accendersi, ricaricalo e riprova.",
       "faq.f2.question": "La mia cartuccia non produce vapore",
-      "faq.f2.answer": "Assicurati che la cartuccia sia avvitata bene, ma senza stringere troppo. Prova a premere due volte per un preriscaldamento di 10 secondi che renda più fluido l'olio denso, poi riprova ad aspirare: tieni premuto il pulsante o semplicemente inspira.",
+      "faq.f2.answer": "Assicurati che la cartuccia sia avvitata bene, ma senza stringere troppo. Prova a premere due volte per un preriscaldamento di 10 secondi che renda più fluido l'olio denso, poi riprova ad aspirare: tieni premuto il pulsante o semplicemente inspira. Ancora niente? Ricarica la batteria, poi prova un'altra cartuccia per escludere che la tua sia difettosa.",
       "faq.f3.question": "Quale livello di calore dovrei usare?",
       "faq.f3.answer": "Parti da uno basso. I voltaggi più bassi offrono più sapore e fanno durare di più la cartuccia; i voltaggi più alti producono nuvole più grandi e più calde. Premi tre volte per scorrere i cinque livelli.",
       "faq.f4.question": "La mia cartuccia è compatibile?",
@@ -420,7 +426,9 @@
       "faq.f6.question": "Cosa copre la garanzia?",
       "faq.f6.answer": "L'Hydout è coperto da una **garanzia limitata di 90 giorni**. Registra il tuo dispositivo e leggi i termini completi su gpen.com, oppure contatta l'assistenza con i dati del tuo ordine.",
       "video.v1.title": "Come usare l'Hydout",
-      "video.v2.title": "Come pulire l'Hydout"
+      "video.v2.title": "Come pulire l'Hydout",
+      "faq.f7.question": "Funziona con il pulsante ma non quando inspiro",
+      "faq.f7.answer": "Tieni premuto il pulsante mentre aspiri e funzionerà normalmente. Se non si attiva mai semplicemente inspirando, contatta l'assistenza G Pen."
     }
   },
   "FR": {
@@ -516,7 +524,7 @@
       "faq.f1.question": "Il ne se passe rien quand j'appuie sur le bouton",
       "faq.f1.answer": "L'appareil se met automatiquement en veille après 10 minutes. Appuyez cinq fois pour le réveiller. Si l'écran ne s'allume toujours pas, rechargez-le et réessayez.",
       "faq.f2.question": "Ma cartouche ne produit pas de vapeur",
-      "faq.f2.answer": "Vérifiez que la cartouche est bien vissée, sans être trop serrée. Essayez une double pression pour un préchauffage de 10 secondes qui fluidifie l'huile épaisse, puis inhalez à nouveau : maintenez le bouton enfoncé ou inspirez simplement.",
+      "faq.f2.answer": "Vérifiez que la cartouche est bien vissée, sans être trop serrée. Essayez une double pression pour un préchauffage de 10 secondes qui fluidifie l'huile épaisse, puis inhalez à nouveau : maintenez le bouton enfoncé ou inspirez simplement. Toujours rien ? Rechargez la batterie, puis essayez une autre cartouche pour vérifier que la vôtre n'est pas défectueuse.",
       "faq.f3.question": "Quel réglage de chauffe dois-je utiliser ?",
       "faq.f3.answer": "Commencez bas. Les tensions plus faibles donnent plus de saveur et font durer la cartouche plus longtemps ; les tensions plus élevées produisent des nuages plus volumineux et plus chauds. Appuyez trois fois pour parcourir les cinq réglages.",
       "faq.f4.question": "Ma cartouche sera-t-elle compatible ?",
@@ -526,7 +534,9 @@
       "faq.f6.question": "Que couvre la garantie ?",
       "faq.f6.answer": "Le Hydout bénéficie d'une **garantie limitée de 90 jours**. Enregistrez votre appareil et consultez les conditions complètes sur gpen.com, ou contactez l'assistance avec les détails de votre commande.",
       "video.v1.title": "Utiliser le Hydout",
-      "video.v2.title": "Nettoyer le Hydout"
+      "video.v2.title": "Nettoyer le Hydout",
+      "faq.f7.question": "Il fonctionne avec le bouton, mais pas quand j'inspire",
+      "faq.f7.answer": "Maintenez le bouton enfoncé pendant que vous inhalez et il fonctionnera normalement. S'il ne s'active jamais par simple inspiration, contactez l'assistance G Pen."
     }
   },
   "PT": {
@@ -622,7 +632,7 @@
       "faq.f1.question": "Nada acontece quando pressiono o botão",
       "faq.f1.answer": "O dispositivo entra em modo de espera automaticamente após 10 minutos. Pressione cinco vezes para despertá-lo. Se o visor ainda não acender, carregue o dispositivo e tente novamente.",
       "faq.f2.question": "Meu cartucho não está produzindo vapor",
-      "faq.f2.answer": "Verifique se o cartucho está rosqueado com firmeza, sem apertar demais. Pressione duas vezes para um pré-aquecimento de 10 segundos que ajuda a soltar o óleo grosso e trague de novo: segure o botão ou apenas inale.",
+      "faq.f2.answer": "Verifique se o cartucho está rosqueado com firmeza, sem apertar demais. Pressione duas vezes para um pré-aquecimento de 10 segundos que ajuda a soltar o óleo grosso e trague de novo: segure o botão ou apenas inale. Ainda não funciona? Carregue a bateria e depois teste outro cartucho para ver se o problema está no cartucho.",
       "faq.f3.question": "Qual nível de aquecimento devo usar?",
       "faq.f3.answer": "Comece com um nível baixo. Voltagens mais baixas dão mais sabor e fazem o cartucho durar mais; voltagens mais altas produzem nuvens maiores e mais quentes. Pressione três vezes para percorrer os cinco níveis.",
       "faq.f4.question": "Meu cartucho vai caber?",
@@ -632,7 +642,9 @@
       "faq.f6.question": "O que a garantia cobre?",
       "faq.f6.answer": "O Hydout tem **garantia limitada de 90 dias**. Registre seu dispositivo e leia os termos completos em gpen.com, ou entre em contato com o suporte com os dados do seu pedido.",
       "video.v1.title": "Como usar o Hydout",
-      "video.v2.title": "Como limpar o Hydout"
+      "video.v2.title": "Como limpar o Hydout",
+      "faq.f7.question": "Funciona com o botão, mas não quando eu inalo",
+      "faq.f7.answer": "Segure o botão enquanto inala e ele funcionará normalmente. Se ele nunca ligar só com a inalação, entre em contato com o suporte da G Pen."
     }
   },
   "DA": {
@@ -728,7 +740,7 @@
       "faq.f1.question": "Der sker intet, når jeg trykker på knappen",
       "faq.f1.answer": "Enheden går automatisk i dvale efter 10 minutter. Tryk fem gange for at vække den. Hvis displayet stadig ikke lyser, så oplad den og prøv igen.",
       "faq.f2.question": "Min patron giver ingen damp",
-      "faq.f2.answer": "Sørg for, at patronen er skruet godt i, men ikke for stramt. Prøv et dobbelttryk for 10 sekunders forvarmning, så tyk olie løsnes, og tag derefter et nyt træk: hold knappen inde, eller inhalér bare.",
+      "faq.f2.answer": "Sørg for, at patronen er skruet godt i, men ikke for stramt. Prøv et dobbelttryk for 10 sekunders forvarmning, så tyk olie løsnes, og tag derefter et nyt træk: hold knappen inde, eller inhalér bare. Sker der stadig ikke noget? Oplad batteriet, og prøv derefter en anden patron for at udelukke, at patronen er defekt.",
       "faq.f3.question": "Hvilken varmeindstilling skal jeg bruge?",
       "faq.f3.answer": "Start lavt. Lavere spænding giver mere smag og får patronen til at holde længere; højere spænding giver større, varmere skyer. Tryk tre gange for at skifte mellem de fem indstillinger.",
       "faq.f4.question": "Passer min patron?",
@@ -738,7 +750,9 @@
       "faq.f6.question": "Hvad dækker garantien?",
       "faq.f6.answer": "Hydout leveres med **90 dages begrænset garanti**. Registrér din enhed, og læs de fulde vilkår på gpen.com, eller kontakt support med dine ordreoplysninger.",
       "video.v1.title": "Sådan bruger du Hydout",
-      "video.v2.title": "Sådan rengør du Hydout"
+      "video.v2.title": "Sådan rengør du Hydout",
+      "faq.f7.question": "Den virker med knappen, men ikke når jeg inhalerer",
+      "faq.f7.answer": "Hold knappen inde, mens du inhalerer, så virker den som normalt. Hvis den aldrig aktiveres, når du kun inhalerer, så kontakt G Pen-support."
     }
   },
   "SV": {
@@ -834,7 +848,7 @@
       "faq.f1.question": "Inget händer när jag trycker på knappen",
       "faq.f1.answer": "Enheten går automatiskt i viloläge efter 10 minuter. Tryck fem gånger för att väcka den. Om displayen fortfarande inte tänds laddar du enheten och försöker igen.",
       "faq.f2.question": "Min patron ger ingen ånga",
-      "faq.f2.answer": "Se till att patronen är ordentligt iskruvad, men inte för hårt. Dubbeltryck för 10 sekunders förvärmning som mjukar upp tjock olja och dra sedan igen: håll in knappen eller andas bara in.",
+      "faq.f2.answer": "Se till att patronen är ordentligt iskruvad, men inte för hårt. Dubbeltryck för 10 sekunders förvärmning som mjukar upp tjock olja och dra sedan igen: håll in knappen eller andas bara in. Händer fortfarande inget? Ladda batteriet och prova sedan en annan patron för att utesluta att det är fel på patronen.",
       "faq.f3.question": "Vilket värmeläge ska jag använda?",
       "faq.f3.answer": "Börja lågt. Lägre spänning ger mer smak och gör att patronen räcker längre; högre spänning ger större, varmare moln. Tryck tre gånger för att växla mellan de fem lägena.",
       "faq.f4.question": "Passar min patron?",
@@ -844,7 +858,9 @@
       "faq.f6.question": "Vad täcker garantin?",
       "faq.f6.answer": "Hydout har **90 dagars begränsad garanti**. Registrera din enhet och läs de fullständiga villkoren på gpen.com, eller kontakta supporten med dina orderuppgifter.",
       "video.v1.title": "Så använder du Hydout",
-      "video.v2.title": "Så rengör du Hydout"
+      "video.v2.title": "Så rengör du Hydout",
+      "faq.f7.question": "Den fungerar med knappen men inte när jag andas in",
+      "faq.f7.answer": "Håll in knappen medan du andas in så fungerar den som vanligt. Om den aldrig går i gång när du bara andas in kontaktar du G Pen-supporten."
     }
   },
   "PL": {
@@ -940,7 +956,7 @@
       "faq.f1.question": "Nic się nie dzieje po naciśnięciu przycisku",
       "faq.f1.answer": "Urządzenie automatycznie przechodzi w tryb uśpienia po 10 minutach. Naciśnij przycisk pięć razy, aby je wybudzić. Jeśli wyświetlacz nadal się nie zapala, naładuj urządzenie i spróbuj ponownie.",
       "faq.f2.question": "Kartridż nie wytwarza pary",
-      "faq.f2.answer": "Upewnij się, że kartridż jest dobrze wkręcony, ale nie za mocno. Naciśnij dwukrotnie, aby uruchomić 10-sekundowe podgrzewanie wstępne, które rozrzedzi gęsty olej, a następnie zaciągnij się ponownie, przytrzymując przycisk lub po prostu robiąc wdech.",
+      "faq.f2.answer": "Upewnij się, że kartridż jest dobrze wkręcony, ale nie za mocno. Naciśnij dwukrotnie, aby uruchomić 10-sekundowe podgrzewanie wstępne, które rozrzedzi gęsty olej, a następnie zaciągnij się ponownie, przytrzymując przycisk lub po prostu robiąc wdech. Nadal nic? Naładuj baterię, a potem wypróbuj inny kartridż, aby sprawdzić, czy ten nie jest wadliwy.",
       "faq.f3.question": "Którego poziomu grzania użyć?",
       "faq.f3.answer": "Zacznij od niskiego. Niższe napięcie daje więcej smaku i sprawia, że kartridż starcza na dłużej; wyższe daje większe, cieplejsze chmury. Naciśnij trzy razy, aby przełączać między pięcioma ustawieniami.",
       "faq.f4.question": "Czy mój kartridż będzie pasować?",
@@ -950,7 +966,9 @@
       "faq.f6.question": "Co obejmuje gwarancja?",
       "faq.f6.answer": "Hydout jest objęty **ograniczoną gwarancją na 90 dni**. Zarejestruj urządzenie i zapoznaj się z pełnymi warunkami na gpen.com lub skontaktuj się z pomocą techniczną, podając dane zamówienia.",
       "video.v1.title": "Jak używać Hydout",
-      "video.v2.title": "Jak czyścić Hydout"
+      "video.v2.title": "Jak czyścić Hydout",
+      "faq.f7.question": "Działa po naciśnięciu przycisku, ale nie przy samym wdechu",
+      "faq.f7.answer": "Przytrzymaj przycisk podczas wdechu, a urządzenie będzie działać normalnie. Jeśli nigdy nie włącza się od samego wdechu, skontaktuj się z pomocą techniczną G Pen."
     }
   }
 }

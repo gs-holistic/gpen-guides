@@ -211,12 +211,12 @@
     {
       "id": "battery",
       "label": "Battery",
-      "value": "1,800 mAh"
+      "value": "1,800 mAh (about 40 minutes of heating per full charge)"
     },
     {
       "id": "charging",
       "label": "Charging",
-      "value": "USB-C (about 40 minutes of heating per full charge)"
+      "value": "USB-C"
     },
     {
       "id": "auto-shut-off",

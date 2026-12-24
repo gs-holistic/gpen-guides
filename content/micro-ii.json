@@ -14,7 +14,11 @@
         },
         {
           "id": "b2",
-          "text": "Give it a full charge before first use."
+          "text": "Give it a full charge before first use. It takes **under 60 minutes**."
+        },
+        {
+          "id": "b3",
+          "text": "**Pass-through charging:** you can use it while it charges."
         }
       ],
       "press": [],
@@ -38,7 +42,7 @@
         },
         {
           "id": "b2",
-          "text": "**Load** the chamber with your concentrate. Do not overfill."
+          "text": "Place a **small amount** of concentrate in the **center of the ceramic plate**, then put the mouthpiece back on."
         }
       ],
       "press": [],
@@ -73,7 +77,7 @@
             "n": 3
           },
           "action": "Adjust temperature",
-          "sub": "1 cloud = ~295°F (low) · 2 = ~340°F (medium) · 3 = ~395°F (high)"
+          "sub": "1 cloud = ~295°F / 146°C (low) · 2 = ~340°F / 171°C (medium) · 3 = ~395°F / 202°C (high)"
         },
         {
           "id": "p3",
@@ -82,7 +86,7 @@
             "n": 2
           },
           "action": "Start session mode",
-          "sub": "Double-tap to begin a 20-second cycle"
+          "sub": "Double-tap for a 20-second cycle · vibrates when ready"
         },
         {
           "id": "p4",
@@ -146,7 +150,7 @@
       "press": [],
       "note": {
         "type": "warning",
-        "text": "**Never soak the battery** in alcohol or any liquid."
+        "text": "**Never soak the battery or the tank** in alcohol or any liquid."
       },
       "helpWidget": false
     },
@@ -177,11 +181,11 @@
       "bullets": [
         {
           "id": "b1",
-          "text": "Remove the mouthpiece and attach via the **included silicone adapter**."
+          "text": "Remove the mouthpiece and attach the **included silicone adapter**. Fill the Sidecar with water to the **fill line**, then connect it with its mouthpiece facing the same way as the display."
         },
         {
           "id": "b2",
-          "text": "Control airflow with the **built-in carb hole**."
+          "text": "Cover the **carb hole** while you draw, then let go to clear the glass."
         },
         {
           "id": "b3",
@@ -291,7 +295,7 @@
     {
       "id": "f2",
       "question": "Which temperature should I use?",
-      "answer": "Start at ~295°F for the most flavorful, terpene-rich experience. Step up to ~340°F for a balance of flavor and vapor. Use ~395°F for maximum vapor production."
+      "answer": "Start at ~295°F / 146°C for the most flavorful, terpene-rich experience. Step up to ~340°F / 171°C for a balance of flavor and vapor. Use ~395°F / 202°C for maximum vapor production."
     },
     {
       "id": "f3",
@@ -312,6 +316,16 @@
       "id": "f6",
       "question": "What does the warranty cover?",
       "answer": "The Micro II comes with a **6-Month Limited Warranty**, or a **1-Year Limited Warranty** when you register your device at gpen.com. Read the full terms on gpen.com, or contact support with your order details."
+    },
+    {
+      "id": "f7",
+      "question": "Vapor is thin or weak",
+      "answer": "A new tank may need a few heat cycles before it makes full vapor, especially on low. The heat comes from the ceramic plate at the bottom, so put your concentrate in the center of the plate and move any residue off the walls. Make sure the tank is screwed in all the way, or try a higher heat setting."
+    },
+    {
+      "id": "f8",
+      "question": "Airflow feels blocked",
+      "answer": "Check the airflow slider on the side opposite the display: slide it left for more airflow, right for less. If it still feels blocked, let the device cool, then clean the tank and mouthpiece with a cotton swab lightly dampened with isopropyl alcohol (ISO)."
     }
   ],
   "videos": [

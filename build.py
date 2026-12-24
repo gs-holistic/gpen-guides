@@ -49,7 +49,7 @@ BASE_URL = "https://help.gpen.com/"
 INDEXNOW_KEY = "c2e3ce9201b3ccdca3b873e6e1bcbdd2"
 
 sys.path.insert(0, str(ROOT))
-from sections.render import render_product_body, compose_translations, IMG_REF_RE, keep_together, no_widow  # noqa: E402
+from sections.render import extract_content_leaves, render_product_body, compose_translations, IMG_REF_RE, keep_together, no_widow  # noqa: E402
 from sections.normalize import load_normalized  # noqa: E402
 from sections.schema import validate_content  # noqa: E402
 
@@ -361,7 +361,7 @@ def load_i18n(slug: str):
 
 def inject_i18n(html: str, translations: dict) -> str:
     """Inject window._T data block + i18n runtime JS before </body>."""
-    runtime = (SRC / "i18n-runtime.js").read_text()
+    runtime = minify_js((SRC / "i18n-runtime.js").read_text())
     # plain strings (not zone HTML, already processed by render_inline) get the same
     # non-breaking spaces as rendered copy, so a language switch keeps units together
     translations = {lang: {k: (keep_together(v) if isinstance(v, str) and "<" not in v else v)
@@ -438,7 +438,7 @@ def core_head(prefix: str, offline: bool, canonical: str, title: str, desc: str,
         f'<link rel="icon" href="{asset}favicon.svg" type="image/svg+xml">',
         f'<link rel="icon" href="{asset}apple-touch-icon.png" type="image/png" sizes="180x180">',
         f'<link rel="apple-touch-icon" href="{asset}apple-touch-icon.png">',
-        f'<link rel="canonical" href="{canonical}">',
+        *([] if noindex else [f'<link rel="canonical" href="{canonical}">']),
     ]
     out += [f'<link rel="alternate" hreflang="{h}" href="{u}">' for h, u in (alts or [])]
     if noindex:
@@ -483,8 +483,15 @@ def inject_core(html: str, head: str) -> str:
     html = html.replace("</head>", head + "</head>", 1)
     html = re.sub(r"(<style[^>]*>)(.*?)(</style>)", lambda m: m.group(1) + minify_css(m.group(2)) + m.group(3),
                   html, flags=re.S)
-    js = (CORE_SRC / "guide.js").read_text()
+    js = minify_js((CORE_SRC / "guide.js").read_text())
     return html.replace("</body>", f"<script>\n{js}</script>\n</body>", 1)
+
+
+def minify_js(js: str) -> str:
+    """Comments and indentation out of the two inline scripts (about 2 KB gzip per page). They
+    use only /* */ comments and no template literals; line breaks stay."""
+    js = re.sub(r"/\*.*?\*/", "", js, flags=re.S)
+    return re.sub(r"\s*\n\s*", "\n", js).strip() + "\n"
 
 
 def minify_css(css: str) -> str:
@@ -661,6 +668,8 @@ def localize_content(content: dict, leaf: dict) -> dict:
             x["action"] = tr(f"{p}.press.{x['id']}.action", x["action"])
             if x.get("sub"):
                 x["sub"] = tr(f"{p}.press.{x['id']}.sub", x["sub"])
+            if x["badge"]["kind"] == "pill":
+                x["badge"]["label"] = tr(f"{p}.press.{x['id']}.badge", x["badge"]["label"])
         if s.get("note"):
             s["note"]["text"] = tr(f"{p}.note", s["note"]["text"])
     for x in c.get("specs", []):
@@ -685,6 +694,17 @@ def missing_strings(pre: str, translations: dict) -> list[str]:
         if gone:
             out.append(f"{key}: {', '.join(gone)}")
     return out
+
+
+def stale_strings(slug: str, content: dict, cache: dict) -> list[str]:
+    """Copy that changed in content/<slug>.json or src/accessories.json after it was translated:
+    the i18n file's EN block keeps the English each translation was made from."""
+    en = cache.get("EN", {})
+    was, now = en.get("content", {}), extract_content_leaves(content)
+    for i, c in enumerate(json.loads((SRC / "accessories.json").read_text()).get(slug, []), start=1):
+        for field in ("name", "note"):
+            now[f"acc{i}_{field}"], was[f"acc{i}_{field}"] = c[field], en.get("shell", {}).get(f"acc{i}_{field}")
+    return [k for k, v in now.items() if was.get(k) != v]
 
 
 def write_lang_pages(pre: str, path: str, translations: dict, meta_key: str, title_for, head_for,
@@ -761,10 +781,17 @@ def plain(s: str) -> str:
     return " ".join(s.replace("**", "").split())
 
 
+def badge_text(badge: dict) -> str:
+    """How a button press is done, in words: "5x", "hold", "+/−"."""
+    kind = badge["kind"]
+    return {"count": lambda: f"{badge['n']}x", "pill": lambda: badge["label"],
+            "text": lambda: badge["value"], "arrows": lambda: "< >"}.get(kind, lambda: "")()
+
+
 def step_text(step: dict) -> str:
     parts = [plain(b["text"]) for b in step.get("bullets", [])]
     for p in step.get("press", []):
-        parts.append(plain(p["action"]) + (f": {plain(p['sub'])}" if p.get("sub") else ""))
+        parts.append(f"{plain(p['action'])} ({badge_text(p['badge'])})" + (f": {plain(p['sub'])}" if p.get("sub") else ""))
     if step.get("note"):
         parts.append(plain(step["note"]["text"]))
     return " ".join(x if x.endswith((".", "!", "?")) else x + "." for x in parts)
@@ -783,7 +810,7 @@ def guide_jsonld(slug: str, spec: dict, content: dict, title: str, desc: str,
         "name": f"How to use the {spec['name']}" if lang == "en" else title,
         "description": desc, "inLanguage": lang,
         "step": [{"@type": "HowToStep", "position": i, "name": plain(s["title"]),
-                  "text": step_text(s), "image": img(s["image"]), "url": f"{url}#use"}
+                  "text": step_text(s), "image": img(s["image"]), "url": f"{url}#step-{i}"}
                  for i, s in enumerate(content.get("steps", []), start=1)],
     }
     if card and not card.startswith("http"):
@@ -846,10 +873,7 @@ def build_llms_files() -> None:
             for bl in s.get("bullets", []):
                 full.append(f"    - {plain(bl['text'])}")
             for p in s.get("press", []):
-                badge = p["badge"]
-                how = {"count": lambda b: f"{b['n']}x", "pill": lambda b: b["label"],
-                       "text": lambda b: b["value"], "arrows": lambda b: "left/right"}.get(
-                           badge["kind"], lambda b: "")(badge)
+                how = "left/right" if p["badge"]["kind"] == "arrows" else badge_text(p["badge"])
                 full.append(f"    - {plain(p['action'])} ({how})" + (f": {plain(p['sub'])}" if p.get("sub") else ""))
             if s.get("note"):
                 full.append(f"    - Note: {plain(s['note']['text'])}")
@@ -1034,6 +1058,9 @@ def build_switcher(current_slug: str, offline: bool = False) -> str:
             '        <div class="legacy-grid">\n' + "\n".join(legacy) + "\n        </div>\n"
             "      </details>"
         )
+    # people who scanned the wrong box, or none, land on a guide that isn't theirs
+    html += (f'\n      <a class="sheet-id" href="{root}identify/"><span data-i18n="id_cta">Not sure which G Pen you have?</span>'
+             '<span aria-hidden="true">→</span></a>')
     return html
 
 
@@ -1083,8 +1110,8 @@ def _build_product(slug, spec, template, content, body, out_dir, img_dir) -> Non
         src = SRC / filename
         if key.startswith("UPG_"):
             # an Upgrades card picture (drawn ~104px wide): a small WebP, not the source PNG
-            name, _, _ = webp_variant(src, 320, img_dir)
-            hosted = hosted.replace("{{%s}}" % key, f"img/{name}")
+            name, w, h = webp_variant(src, 320, img_dir)
+            hosted = hosted.replace('src="{{%s}}"' % key, f'src="img/{name}" width="{w}" height="{h}"')
             offline = offline.replace("{{%s}}" % key, data_uri(img_dir / name))
             continue
         shutil.copy(src, img_dir / filename)
@@ -1093,8 +1120,8 @@ def _build_product(slug, spec, template, content, body, out_dir, img_dir) -> Non
 
     # Upgrades card pictures (src/upgrades/), drawn ~104px wide: one small WebP each
     for ref in sorted(set(re.findall(r"\{\{ACCIMG:([^}]+)\}\}", hosted))):
-        name, _, _ = webp_variant(SRC / ref, 320, img_dir)
-        hosted = hosted.replace("{{ACCIMG:%s}}" % ref, f"img/{name}")
+        name, w, h = webp_variant(SRC / ref, 320, img_dir)
+        hosted = hosted.replace('src="{{ACCIMG:%s}}"' % ref, f'src="img/{name}" width="{w}" height="{h}"')
         offline = offline.replace("{{ACCIMG:%s}}" % ref, data_uri(img_dir / name))
 
     # Images referenced from content/<slug>.json by filename (relative to src/, e.g. a
@@ -1146,6 +1173,11 @@ def _build_product(slug, spec, template, content, body, out_dir, img_dir) -> Non
 
     # Inject translations (the page's own, over the shared G Pen Core strings).
     cache = load_i18n(slug)
+    if content and cache:
+        stale = stale_strings(slug, content, cache)
+        if stale:
+            raise ContentError(f"{slug}: English changed after it was translated ({', '.join(stale)}). Update the "
+                               f"8 translations in i18n/{slug}.json, and its EN block to match the new English")
     page_t = (compose_translations(slug, content, cache) if content else cache) if cache else None
     translations = merge_translations(page_t)
     pre_i18n = hosted
@@ -1172,7 +1204,7 @@ def _build_product(slug, spec, template, content, body, out_dir, img_dir) -> Non
     # after translating, written out so search engines can index it.
     core_t = merge_translations(None)
     def title_for(key, strings):
-        return strings.get("doc_title") or f"{title.rsplit(': ', 1)[0]}: {strings.get('nav_use', 'How to use')}"
+        return strings.get("doc_title") or title.rsplit(": ", 1)[0] + ("\u00a0: " if key == "FR" else ": ") + strings.get("nav_use", "How to use")
     def head_for(key, folder, t, d):
         leaf = (cache or {}).get(key, {}).get("content", {})
         jl = (guide_jsonld(slug, spec, localize_content(content, leaf), t, d, LANG_NAMES[key], folder,
@@ -1236,7 +1268,7 @@ def build_index() -> None:
     if legacy_html:
         legacy_section = (
             '\n    <details class="legacy">\n'
-            f'      <summary data-i18n="legacy_title">{LEGACY_LABEL}</summary>\n'
+            f'      <summary><h2 data-i18n="legacy_title">{LEGACY_LABEL}</h2></summary>\n'
             '      <div class="grid">\n' + "\n".join(legacy_html) + "\n      </div>\n"
             "    </details>"
         )
@@ -1425,10 +1457,10 @@ def build_identify() -> None:
 # Addresses people type or misread off a box, sent to the right guide by the 404 page
 # (GitHub Pages is case-sensitive and has no server-side redirects).
 ALIASES = {
-    "dashplus": "dash-plus", "dash+": "dash-plus", "dash%2b": "dash-plus", "dash-+": "dash-plus",
+    "dashplus": "dash-plus", "dash+": "dash-plus", "dash-+": "dash-plus",
     "dash": "dash-ii", "dash2": "dash-ii", "dash-2": "dash-ii", "dashii": "dash-ii",
     "micro": "micro-ii", "micro2": "micro-ii", "micro-2": "micro-ii", "microii": "micro-ii",
-    "microplus": "micro-plus", "micro+": "micro-plus", "micro%2b": "micro-plus",
+    "microplus": "micro-plus", "micro+": "micro-plus", "micro-ll": "micro-ii", "microll": "micro-ii", "dash-ll": "dash-ii",
     "elite": "elite-ii", "elite2": "elite-ii", "elite-2": "elite-ii", "eliteii": "elite-ii",
     "510": "510-original", "510original": "510-original", "original": "510-original",
     "hydout-510": "hydout", "hideout": "hydout", "grinders": "grinder", "3-piece-grinder": "grinder",
@@ -1437,14 +1469,22 @@ ALIASES = {
 
 
 def alias_script() -> str:
-    """For the 404 page: /HYDOUT/, /dashplus, /es/Micro2/ ... go to the guide they meant."""
+    """For the 404 page: /HYDOUT/, /dashplus, /es/Micro2/, /hydout.html, /en/melt/ ... go to the
+    guide they meant, and /register to the store's registration page."""
     known = sorted(s for s, sp in visible_products().items() if sp.get("template")) + ["identify"]
     aliases = {k: v for k, v in ALIASES.items() if v in known}
-    folders = "|".join(f for _, f, _ in LANG_PAGES)
-    return ("<script>(function(){try{var K=%s,A=%s,m=location.pathname.toLowerCase().match("
-            "/^(\\/(?:%s))?\\/([^\\/]+)\\/?$/);if(!m)return;var t=A[m[2]]||(K.indexOf(m[2])>=0?m[2]:null),"
-            "u=(m[1]||'')+'/'+t+'/';if(t&&u!==location.pathname)location.replace(u+location.search+location.hash)}catch(e){}})();</script>"
-            % (json.dumps(known, separators=(",", ":")), json.dumps(aliases, separators=(",", ":")), folders))
+    folders = {**{f: f for _, f, _ in LANG_PAGES}, "pt-br": "pt", "en": ""}
+    return """<script>(function(){try{
+var K=%s,A=%s,F=%s,has=function(o,k){return Object.prototype.hasOwnProperty.call(o,k)},p=location.pathname.toLowerCase();
+try{p=decodeURIComponent(p)}catch(e){}
+p=p.split('/').map(function(s){return s.trim().replace(/[\\s_]+/g,'-').replace(/(\\.html?)?[^a-z0-9+]*$/,'')}).filter(Boolean);
+var f='';if(p.length&&has(F,p[0]))f=F[p.shift()];
+if(p.length>1)return;
+var s=(p[0]||'').replace(/^g-?pen-(?=.)/,''),t='';
+if(s==='register'){location.replace('https://gpen.com/pages/register');return}
+if(s){t=has(A,s)?A[s]:K.indexOf(s)>=0?s:'';if(!t)return}
+var u=(f?'/'+f:'')+'/'+(t?t+'/':'');if(u!==location.pathname)location.replace(u+location.search+location.hash)
+}catch(e){}})();</script>""" % tuple(json.dumps(x, separators=(",", ":")) for x in (known, aliases, folders))
 
 
 def build_seo_files() -> None:

@@ -94,6 +94,10 @@
         if (i < 0 || !target) return;
         e.preventDefault();
         pinned = i; setActive(i);
+        /* take the reading position along, as a plain #link would */
+        var head = target.querySelector('h2') || target;
+        head.setAttribute('tabindex', '-1');
+        try { head.focus({ preventScroll: true }); } catch (x) {}
         var still = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
         target.scrollIntoView({ behavior: still ? 'auto' : 'smooth', block: 'start' });
         try { history.replaceState(history.state, '', href); } catch (x) {}
@@ -159,7 +163,7 @@
     var openSheet = function(){
       if (sheetOpen) return;
       sheetOpen = true; clearTimeout(hideTimer); openedAt = Date.now();
-      sheetReturn = d.activeElement;
+      sheetReturn = guidesBtn;   /* not activeElement: Safari doesn't focus a clicked button */
       sheet.hidden = false; sheetBackdrop.hidden = false;
       sheet.getBoundingClientRect();            /* commit the closed position so it animates */
       sheet.classList.add('open'); sheetBackdrop.classList.add('open');
@@ -224,7 +228,11 @@
     closeVideo = function(){
       if (!vmOpen) return;
       vmOpen = false;
-      vmFrame.src = 'about:blank';   /* stops playback */
+      /* A fresh, empty frame stops playback. Pointing this one at about:blank instead added a
+         step to the browser history, so Back seemed to do nothing after a video. */
+      var fresh = vmFrame.cloneNode(false);
+      fresh.setAttribute('src', 'about:blank');
+      vmFrame.parentNode.replaceChild(fresh, vmFrame); vmFrame = fresh;
       vmBackdrop.hidden = true; vm.hidden = true;
       setInert(false, []); unlock();
       refocus(vmReturn);
@@ -244,19 +252,21 @@
      store instead, decided in this order: ?store= in the link, the store site they just came
      from, the store saved from last time, then the US. Nothing is guessed from a time zone or IP.
      To add a store: one entry here, a line in core.css, and build.py's accessories_html. base
-     replaces https://gpen.com on every store link; register replaces /pages/register;
+     replaces https://gpen.com on every store link; register is the name of its Register page;
      langPrefix puts a language folder in front of the path; slash ends paths the way that
      store's own links do (saves a redirect). Where a store sells something under another
      address, the link carries data-<store>-href (the US-style address of that store's
      product), or data-<store>-href="" where that store doesn't sell it: core.css hides it. */
   var STORES = {
-    us: { base: 'https://gpen.com', register: '/pages/register' },
-    ca: { base: 'https://ca.gpen.com', register: '/register/', langPrefix: { fr: '/fr' }, slash: true },
-    eu: { base: 'https://eu.gpen.com', register: '/register/', slash: true,
+    us: { base: 'https://gpen.com' },
+    ca: { base: 'https://ca.gpen.com', register: 'register', langPrefix: { fr: '/fr' }, slash: true },
+    eu: { base: 'https://eu.gpen.com', register: 'register', slash: true,
           langPrefix: { de: '/de', es: '/es', fr: '/fr', it: '/it', pl: '/pl', pt: '/pt' } }
   };
   var STORE_LINK = /^https?:\/\/(?:www\.)?gpen\.com(?=[\/?#]|$)/i;
-  var REGISTER = /^\/pages\/register\/?(?=[?#]|$)/;
+  /* no "/register/" written out in here: Google reads paths out of scripts, and listed
+     help.gpen.com/register/ as a missing page */
+  var REGISTER = /^.pages.register\/?(?=[?#]|$)/;
   var store;
   var from = d.referrer.match(/^https:\/\/(?:(ca|eu|www)\.)?gpen\.com(?:\/|$)/i);
   var chosen = ((location.search.match(/[?&]store=([a-z]{2})\b/i) || [])[1] || '').toLowerCase();
@@ -278,7 +288,7 @@
       if (!STORE_LINK.test(us)) return;
       a.setAttribute('data-src-href', us);
       var path = (a.getAttribute('data-' + store + '-href') || us).replace(STORE_LINK, '') || '/';
-      if (REGISTER.test(path)) path = path.replace(REGISTER, cfg.register);
+      if (REGISTER.test(path)) path = path.replace(REGISTER, '/' + cfg.register + '/');
       if (cfg.slash) path = path.replace(/^([^?#]*[^\/?#])(?=[?#]|$)/, '$1/');
       a.setAttribute('href', cfg.base + prefix + path);
     });
@@ -293,7 +303,8 @@
      Support sends links like these; a target inside a closed <details> would land on a
      collapsed accordion, so every <details> around it opens first, then it scrolls into view. */
   function openTarget(){
-    var id = decodeURIComponent(location.hash.slice(1));
+    var id = location.hash.slice(1);
+    try { id = decodeURIComponent(id); } catch (x) {}   /* "#50%" */
     var el = id && d.getElementById(id);
     if (!el) return;
     var opened = false;

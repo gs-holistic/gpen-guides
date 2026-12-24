@@ -51,7 +51,7 @@ const tests = {
     await p.click('.lang-opt[data-lang="PL"]'); await p.idle(400);
     ok("picking Polish goes to /pl/", (await p.path()) === "/pl/hydout/", await p.path());
     await p.goto(base + "/dash-ii/", 300); ok("Polish is remembered", (await p.path()) === "/pl/dash-ii/", await p.path());
-    await p.click("#lang-btn"); await p.click('.lang-opt[data-lang="EN"]'); await p.idle(400); ok("back to English", (await p.path()) === "/dash-ii/", await p.path());
+    await p.click("#lang-btn"); await p.click('.lang-opt[data-lang="EN"]'); await p.idle(400); ok("back to English", /^\/dash-ii\/(\?lang=en)?$/.test(await p.path()), await p.path());
     await p.click("#guides-btn"); await sleep(400); ok("All guides opens", await p.eval(`document.getElementById("product-sheet").classList.contains("open")`));
     ok("page behind is inert", await p.eval(`!!document.querySelector("main").closest("[inert]")`));
     await p.key("Escape"); await sleep(400); ok("Escape closes it and focus returns", await p.eval(`document.getElementById("product-sheet").hidden&&document.activeElement.id==="guides-btn"`), await p.eval("document.activeElement.id"));

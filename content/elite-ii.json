@@ -4,7 +4,7 @@
       "id": "charge",
       "title": "Charge",
       "image": "images/elite-ii-step-01-charge.jpg",
-      "imageAlt": "G Pen Elite II charging port",
+      "imageAlt": "Base of the G Pen Elite II with the G logo and a green light",
       "image2": null,
       "image2Alt": null,
       "bullets": [
@@ -29,7 +29,7 @@
       "id": "load",
       "title": "Load",
       "image": "images/elite-ii-step-02-load.jpg",
-      "imageAlt": "Loading the G Pen Elite II herb chamber",
+      "imageAlt": "The G Pen Elite II mouthpiece, taken off the device",
       "image2": null,
       "image2Alt": null,
       "bullets": [
@@ -223,6 +223,11 @@
       "id": "f4",
       "question": "What does the warranty cover?",
       "answer": "The Elite II comes with a **2-Year Limited Warranty** covering electronics and manufacturing defects. Physical damage is not covered."
+    },
+    {
+      "id": "f5",
+      "question": "How do I clean the mouthpiece?",
+      "answer": "Turn it off and let it cool. Dip a cotton swab in isopropyl alcohol (ISO), squeeze out the excess, and wipe around the silicone insert and over the filter screen. Then take out the insert and swab the inside of the mouthpiece and its air hole. For a deep clean, take the filter screen and the spiral air path out of the insert, soak all the mouthpiece parts in ISO, rinse them well with water and let them air dry before you put them back."
     }
   ],
   "videos": [

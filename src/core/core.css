@@ -69,6 +69,8 @@
 .lang-drop{max-width:calc(100vw - 24px)}
 /* nine languages: on a short screen (a phone turned sideways) the list scrolls inside itself */
 .lang-drop{max-height:calc(100vh - 88px); max-height:calc(100dvh - 88px); overflow-y:auto; overscroll-behavior:contain}
+/* on a short phone the bottom nav would cover the last language */
+@media (max-width:639px) and (min-height:421px){ .lang-drop{max-height:calc(100vh - 124px); max-height:calc(100dvh - 124px)} }
 @media (max-width:560px){
   .bar-top{position:relative}
   .lang-wrap{position:static}
@@ -102,6 +104,14 @@ button{touch-action:manipulation}
    The accent gold alone is ~1.6:1 against a white page (WCAG 1.4.11 wants 3:1), so the
    ring is ink with a gold halo: one of the two always contrasts. */
 :focus-visible{outline:2px solid var(--ink); outline-offset:2px; box-shadow:0 0 0 4px var(--accent)}
+/* the box clips anything outside it, so these draw their ring inside */
+.collapsible > summary:focus-visible{outline-offset:-4px; border-radius:13px; box-shadow:inset 0 0 0 2px var(--accent)}
+/* always-dark parts of the page: an ink ring would vanish there */
+.cs :focus-visible, .vm :focus-visible{outline-color:#fff}
+/* a section's heading takes focus after a tap in the nav, without a ring of its own */
+h2[tabindex="-1"]:focus{outline:none; box-shadow:none}
+/* the current device stands out by more than the pale gold */
+.guide-card[aria-current="true"], .dev:target{border-color:var(--ink)}
 nav.jump{padding:4px 4px 10px; margin:-4px -4px 0}
 
 /* ---------- video cards: no block elements inside the <button> any more ---------- */
@@ -205,6 +215,12 @@ html{scroll-padding-top:56px}
 @media (max-width:639px){ html{scroll-padding-bottom:72px} }
 section{scroll-margin-top:8px}
 @media (max-width:639px){ section{scroll-margin-top:-32px} }
+/* from 640px a guide's header also holds the section pills (96px): a link straight to an answer
+   or a step lands below it; the sections themselves land where they did */
+@media (min-width:640px){
+  html:has(nav.jump){scroll-padding-top:100px}
+  html:has(nav.jump) section{scroll-margin-top:-36px}
+}
 
 /* color-mix() needs iOS 16.2 / Chrome 111. Older phones dropped the whole background and
    showed a see-through header and bottom nav. */
@@ -288,7 +304,7 @@ section{scroll-margin-top:8px}
 /* one card per row on a phone: picture left, words right, instead of a 480px-tall card */
 @media (max-width:400px){
   .acc-card{display:grid; grid-template-columns:104px minmax(0,1fr); align-items:center; column-gap:2px; padding-left:12px}
-  .acc-img{border-radius:10px; overflow:hidden}
+  .acc-img{border-radius:10px; overflow:hidden; margin:12px 0}
   .acc-card-body{padding:14px 14px 14px 12px}
 }
 
@@ -296,6 +312,7 @@ section{scroll-margin-top:8px}
 @media (max-width:639px){
   section{padding-top:40px; padding-bottom:40px}
   section#use{padding-top:20px; scroll-margin-top:-12px}
+  section.group{padding-top:0; padding-bottom:0}   /* the groups on /identify/ have their own spacing */
 }
 
 /* Bottom nav: the gold "current" pill kept off the screen edges. */
@@ -389,5 +406,18 @@ html[data-store="eu"] [data-eu-href=""]{display:none}
 /* nicer line breaks where the browser supports it */
 .cs-title, h1, .id-h1{text-wrap:balance}
 header.intro p, .notfound, .cs-text, .group-sub, .tip p{text-wrap:pretty}
+/* "Not sure which G Pen you have?" at the end of the All guides sheet */
+.sheet-id{grid-column:1 / -1; display:flex; align-items:center; justify-content:space-between; gap:12px; min-height:48px; padding:12px 16px;
+  border:1px solid var(--line); border-radius:var(--radius); background:var(--surface); color:var(--ink); font-weight:700; font-size:15px; text-decoration:none}
+.sheet-id:hover{border-color:var(--accent)}
+/* paper: the steps, specs and answers, all open, without the controls */
+@media print{
+  .bar-actions, .lang-wrap, .guides-btn, nav.jump, .bottom-nav, .sheet, .sheet-backdrop, .vm, .vm-backdrop, #videos, #upgrade, hr.rule{display:none!important}
+  header.bar{position:static}
+  details::details-content{content-visibility:visible!important; block-size:auto!important; opacity:1!important}
+  .step, .faq details, .specs tr, .attach-item{break-inside:avoid}
+  .cs{color:#000; background:none; border-color:#000; box-shadow:none; padding:16px 0} .cs *{color:#000!important; background:none!important}
+  .cs + footer{background:none; box-shadow:none; padding-bottom:0}
+}
 /* 404: the not-found note leads, with room before the heading under it */
 .intro .notfound{margin:0 0 26px}

@@ -4,7 +4,7 @@
       "id": "charge",
       "title": "Charge",
       "image": "images/microplus-step-01-charge.jpg",
-      "imageAlt": "G Pen Micro+ USB-C charging port",
+      "imageAlt": "G Pen Micro+ battery with its button near the top and the G logo near the base",
       "image2": null,
       "image2Alt": null,
       "bullets": [
@@ -19,6 +19,10 @@
         {
           "id": "b3",
           "text": "LED flashes **5 times** when the battery is low."
+        },
+        {
+          "id": "b4",
+          "text": "**Pass-through charging:** you can use it while it charges."
         }
       ],
       "press": [],
@@ -29,7 +33,7 @@
       "id": "load",
       "title": "Load",
       "image": "images/microplus-step-02-load.jpg",
-      "imageAlt": "Loading concentrate into the G Pen Micro+",
+      "imageAlt": "The G Pen Micro+ tank on its own, open at the top",
       "image2": null,
       "image2Alt": null,
       "bullets": [
@@ -97,13 +101,13 @@
       "id": "heat-draw",
       "title": "Heat & Draw",
       "image": "images/microplus-step-04-draw.jpg",
-      "imageAlt": "Heating and drawing from the G Pen Micro+",
+      "imageAlt": "The G Pen Micro+ tank with the threaded connector at its base",
       "image2": null,
       "image2Alt": null,
       "bullets": [
         {
           "id": "b1",
-          "text": "The LED **flashes then goes solid** when the chamber is ready."
+          "text": "The LED **flashes, then goes solid**, and the device **vibrates** when the chamber is ready."
         },
         {
           "id": "b2",

@@ -87,7 +87,7 @@
       "faq.f1.question": "Nothing happens when I press the button",
       "faq.f1.answer": "Press the button five times quickly to power the device on. The LED will light up to confirm it is on. If the LED still doesn't respond, charge the device and try again.",
       "faq.f2.question": "My cart isn't producing vapor",
-      "faq.f2.answer": "Make sure the cartridge is threaded in snugly, not over-tightened. Try double-pressing for a 10-second preheat to loosen thick oil, then hold the button or draw to activate.",
+      "faq.f2.answer": "Make sure the cartridge is threaded in snugly, not over-tightened. Try double-pressing for a 10-second preheat to loosen thick oil, then hold the button or draw to activate. Still nothing? Charge the battery, then try a different cartridge to rule out a bad one.",
       "faq.f3.question": "Which voltage should I use?",
       "faq.f3.answer": "Start at 3.2V for the most flavor-forward experience. Step up to 3.6V or 3.8V for bigger, warmer clouds. Press three times to cycle through the three settings.",
       "faq.f4.question": "Will my cartridge fit?",
@@ -95,7 +95,8 @@
       "faq.f5.question": "What does the warranty cover?",
       "faq.f5.answer": "The 510 Original comes with a **90-Day Limited Warranty**. Register your device and read the full terms on gpen.com, or contact support with your order details.",
       "video.v1.title": "Using the 510 Original",
-      "video.v2.title": "Cleaning the 510 Original"
+      "video.v2.title": "Cleaning the 510 Original",
+      "step.charge.bullet.b4": "The battery bars **blink while charging** and stay solid when it's full."
     }
   },
   "ES": {
@@ -186,7 +187,7 @@
       "faq.f1.question": "No pasa nada cuando presiono el botón",
       "faq.f1.answer": "Presiona el botón cinco veces rápidamente para encender el dispositivo. El LED se iluminará para confirmar que está encendido. Si el LED sigue sin responder, carga el dispositivo e inténtalo de nuevo.",
       "faq.f2.question": "Mi cartucho no produce vapor",
-      "faq.f2.answer": "Asegúrate de que el cartucho esté enroscado firmemente, sin apretarlo de más. Prueba con una doble pulsación para un precalentamiento de 10 segundos que afloje el aceite espeso; luego mantén presionado el botón o inhala para activarlo.",
+      "faq.f2.answer": "Asegúrate de que el cartucho esté enroscado firmemente, sin apretarlo de más. Prueba con una doble pulsación para un precalentamiento de 10 segundos que afloje el aceite espeso; luego mantén presionado el botón o inhala para activarlo. ¿Sigue sin funcionar? Carga la batería y luego prueba con otro cartucho para descartar que el tuyo esté defectuoso.",
       "faq.f3.question": "¿Qué voltaje debo usar?",
       "faq.f3.answer": "Empieza en 3.2V para una experiencia con el máximo sabor. Sube a 3.6V o 3.8V para nubes más grandes y cálidas. Presiona tres veces para alternar entre los tres niveles.",
       "faq.f4.question": "¿Mi cartucho es compatible?",
@@ -194,7 +195,8 @@
       "faq.f5.question": "¿Qué cubre la garantía?",
       "faq.f5.answer": "El 510 Original incluye una **garantía limitada de 90 días**. Registra tu dispositivo y consulta los términos completos en gpen.com, o comunícate con soporte con los datos de tu pedido.",
       "video.v1.title": "Cómo usar el 510 Original",
-      "video.v2.title": "Cómo limpiar el 510 Original"
+      "video.v2.title": "Cómo limpiar el 510 Original",
+      "step.charge.bullet.b4": "Las barras de batería **parpadean durante la carga** y se quedan fijas cuando la carga está completa."
     }
   },
   "DE": {
@@ -285,7 +287,7 @@
       "faq.f1.question": "Nichts passiert, wenn ich die Taste drücke",
       "faq.f1.answer": "Drücke die Taste fünfmal schnell hintereinander, um das Gerät einzuschalten. Die LED leuchtet auf und bestätigt, dass das Gerät eingeschaltet ist. Reagiert die LED weiterhin nicht, lade das Gerät auf und versuche es erneut.",
       "faq.f2.question": "Meine Cartridge erzeugt keinen Dampf",
-      "faq.f2.answer": "Stelle sicher, dass die Cartridge fest eingeschraubt, aber nicht überdreht ist. Drücke zweimal für 10 Sekunden Vorheizen, um dickflüssiges Öl zu lösen, und halte dann die Taste gedrückt oder ziehe, um zu aktivieren.",
+      "faq.f2.answer": "Stelle sicher, dass die Cartridge fest eingeschraubt, aber nicht überdreht ist. Drücke zweimal für 10 Sekunden Vorheizen, um dickflüssiges Öl zu lösen, und halte dann die Taste gedrückt oder ziehe, um zu aktivieren. Immer noch nichts? Lade den Akku auf und probiere dann eine andere Cartridge, um einen Defekt der Cartridge auszuschließen.",
       "faq.f3.question": "Welche Spannung sollte ich verwenden?",
       "faq.f3.answer": "Beginne mit 3,2 V für das geschmacksintensivste Erlebnis. Wechsle zu 3,6 V oder 3,8 V für größere, wärmere Wolken. Drücke dreimal, um durch die drei Stufen zu wechseln.",
       "faq.f4.question": "Passt meine Cartridge?",
@@ -293,7 +295,8 @@
       "faq.f5.question": "Was deckt die Garantie ab?",
       "faq.f5.answer": "Für den 510 Original gilt eine **eingeschränkte Garantie von 90 Tagen**. Registriere dein Gerät und lies die vollständigen Bedingungen auf gpen.com oder wende dich mit deinen Bestelldaten an den Support.",
       "video.v1.title": "Den 510 Original verwenden",
-      "video.v2.title": "Den 510 Original reinigen"
+      "video.v2.title": "Den 510 Original reinigen",
+      "step.charge.bullet.b4": "Die Akkubalken **blinken beim Laden** und leuchten dauerhaft, wenn der Akku voll ist."
     }
   },
   "IT": {
@@ -384,7 +387,7 @@
       "faq.f1.question": "Non succede nulla quando premo il pulsante",
       "faq.f1.answer": "Premi rapidamente il pulsante cinque volte per accendere il dispositivo. Il LED si illuminerà per confermare che è acceso. Se il LED continua a non rispondere, ricarica il dispositivo e riprova.",
       "faq.f2.question": "La mia cartuccia non produce vapore",
-      "faq.f2.answer": "Assicurati che la cartuccia sia avvitata saldamente, ma senza stringere troppo. Prova a premere due volte per un preriscaldamento di 10 secondi che renda più fluido l'olio denso, poi tieni premuto il pulsante o aspira per attivare.",
+      "faq.f2.answer": "Assicurati che la cartuccia sia avvitata saldamente, ma senza stringere troppo. Prova a premere due volte per un preriscaldamento di 10 secondi che renda più fluido l'olio denso, poi tieni premuto il pulsante o aspira per attivare. Ancora niente? Ricarica la batteria, poi prova un'altra cartuccia per escludere che la tua sia difettosa.",
       "faq.f3.question": "Quale voltaggio devo usare?",
       "faq.f3.answer": "Inizia con 3,2 V per un'esperienza che valorizza al massimo il sapore. Passa a 3,6 V o 3,8 V per nuvole più grandi e più calde. Premi tre volte per scorrere le tre impostazioni.",
       "faq.f4.question": "La mia cartuccia è compatibile?",
@@ -392,7 +395,8 @@
       "faq.f5.question": "Cosa copre la garanzia?",
       "faq.f5.answer": "Il 510 Original è coperto da una **garanzia limitata di 90 giorni**. Registra il tuo dispositivo e leggi i termini completi su gpen.com, oppure contatta l'assistenza con i dati del tuo ordine.",
       "video.v1.title": "Come usare il 510 Original",
-      "video.v2.title": "Come pulire il 510 Original"
+      "video.v2.title": "Come pulire il 510 Original",
+      "step.charge.bullet.b4": "Le barre della batteria **lampeggiano durante la ricarica** e restano fisse a carica completa."
     }
   },
   "FR": {
@@ -483,7 +487,7 @@
       "faq.f1.question": "Il ne se passe rien quand j'appuie sur le bouton",
       "faq.f1.answer": "Appuyez rapidement cinq fois sur le bouton pour allumer l'appareil. La LED s'allume pour confirmer qu'il est en marche. Si la LED ne réagit toujours pas, chargez l'appareil et réessayez.",
       "faq.f2.question": "Ma cartouche ne produit pas de vapeur",
-      "faq.f2.answer": "Assurez-vous que la cartouche est bien vissée, sans être trop serrée. Essayez d'appuyer deux fois pour lancer un préchauffage de 10 secondes qui fluidifie l'huile épaisse, puis maintenez le bouton enfoncé ou inspirez pour activer.",
+      "faq.f2.answer": "Assurez-vous que la cartouche est bien vissée, sans être trop serrée. Essayez d'appuyer deux fois pour lancer un préchauffage de 10 secondes qui fluidifie l'huile épaisse, puis maintenez le bouton enfoncé ou inspirez pour activer. Toujours rien ? Rechargez la batterie, puis essayez une autre cartouche pour vérifier que la vôtre n'est pas défectueuse.",
       "faq.f3.question": "Quelle tension dois-je utiliser ?",
       "faq.f3.answer": "Commencez à 3,2 V pour une expérience qui met le plus en valeur la saveur. Passez à 3,6 V ou 3,8 V pour des nuages plus généreux et plus chauds. Appuyez trois fois pour parcourir les trois réglages.",
       "faq.f4.question": "Ma cartouche sera-t-elle compatible ?",
@@ -491,7 +495,8 @@
       "faq.f5.question": "Que couvre la garantie ?",
       "faq.f5.answer": "Le 510 Original bénéficie d'une **garantie limitée de 90 jours**. Enregistrez votre appareil et consultez les conditions complètes sur gpen.com, ou contactez l'assistance avec les détails de votre commande.",
       "video.v1.title": "Utiliser le 510 Original",
-      "video.v2.title": "Nettoyer le 510 Original"
+      "video.v2.title": "Nettoyer le 510 Original",
+      "step.charge.bullet.b4": "Les barres de batterie **clignotent pendant la charge** et restent fixes une fois la charge terminée."
     }
   },
   "PT": {
@@ -582,7 +587,7 @@
       "faq.f1.question": "Nada acontece quando pressiono o botão",
       "faq.f1.answer": "Pressione o botão cinco vezes rapidamente para ligar o dispositivo. O LED vai acender para confirmar que ele está ligado. Se o LED continuar sem responder, carregue o dispositivo e tente novamente.",
       "faq.f2.question": "Meu cartucho não está produzindo vapor",
-      "faq.f2.answer": "Verifique se o cartucho está rosqueado com firmeza, sem apertar demais. Pressione duas vezes para um pré-aquecimento de 10 segundos que ajuda a soltar o óleo grosso e, em seguida, segure o botão ou trague para ativar.",
+      "faq.f2.answer": "Verifique se o cartucho está rosqueado com firmeza, sem apertar demais. Pressione duas vezes para um pré-aquecimento de 10 segundos que ajuda a soltar o óleo grosso e, em seguida, segure o botão ou trague para ativar. Ainda não funciona? Carregue a bateria e depois teste outro cartucho para ver se o problema está no cartucho.",
       "faq.f3.question": "Qual voltagem devo usar?",
       "faq.f3.answer": "Comece em 3,2 V para uma experiência com o máximo de sabor. Suba para 3,6 V ou 3,8 V para nuvens maiores e mais quentes. Pressione três vezes para percorrer os três níveis.",
       "faq.f4.question": "Meu cartucho vai servir?",
@@ -590,7 +595,8 @@
       "faq.f5.question": "O que a garantia cobre?",
       "faq.f5.answer": "O 510 Original tem **garantia limitada de 90 dias**. Registre seu dispositivo e leia os termos completos em gpen.com, ou entre em contato com o suporte com os dados do seu pedido.",
       "video.v1.title": "Como usar o 510 Original",
-      "video.v2.title": "Como limpar o 510 Original"
+      "video.v2.title": "Como limpar o 510 Original",
+      "step.charge.bullet.b4": "As barras da bateria **piscam durante o carregamento** e ficam acesas, sem piscar, quando a carga está completa."
     }
   },
   "DA": {
@@ -681,7 +687,7 @@
       "faq.f1.question": "Der sker intet, når jeg trykker på knappen",
       "faq.f1.answer": "Tryk hurtigt fem gange på knappen for at tænde enheden. LED'en lyser for at bekræfte, at den er tændt. Hvis LED'en stadig ikke reagerer, så oplad enheden og prøv igen.",
       "faq.f2.question": "Min patron giver ingen damp",
-      "faq.f2.answer": "Sørg for, at patronen er skruet godt i, men ikke for stramt. Prøv et dobbelttryk for 10 sekunders forvarmning, så tyk olie løsnes, og hold derefter knappen inde eller tag et træk for at aktivere.",
+      "faq.f2.answer": "Sørg for, at patronen er skruet godt i, men ikke for stramt. Prøv et dobbelttryk for 10 sekunders forvarmning, så tyk olie løsnes, og hold derefter knappen inde eller tag et træk for at aktivere. Sker der stadig ikke noget? Oplad batteriet, og prøv derefter en anden patron for at udelukke, at patronen er defekt.",
       "faq.f3.question": "Hvilken spænding skal jeg bruge?",
       "faq.f3.answer": "Start ved 3,2 V for den mest smagfulde oplevelse. Gå op til 3,6 V eller 3,8 V for større, varmere skyer. Tryk tre gange for at skifte mellem de tre indstillinger.",
       "faq.f4.question": "Passer min patron?",
@@ -689,7 +695,8 @@
       "faq.f5.question": "Hvad dækker garantien?",
       "faq.f5.answer": "510 Original leveres med **90 dages begrænset garanti**. Registrér din enhed, og læs de fulde vilkår på gpen.com, eller kontakt support med dine ordreoplysninger.",
       "video.v1.title": "Sådan bruger du 510 Original",
-      "video.v2.title": "Sådan rengør du 510 Original"
+      "video.v2.title": "Sådan rengør du 510 Original",
+      "step.charge.bullet.b4": "Batteristregerne **blinker under opladning** og lyser konstant, når batteriet er fuldt opladet."
     }
   },
   "SV": {
@@ -780,7 +787,7 @@
       "faq.f1.question": "Inget händer när jag trycker på knappen",
       "faq.f1.answer": "Tryck snabbt fem gånger på knappen för att slå på enheten. LED-lampan tänds för att bekräfta att den är på. Om LED-lampan fortfarande inte reagerar laddar du enheten och försöker igen.",
       "faq.f2.question": "Min patron ger ingen ånga",
-      "faq.f2.answer": "Se till att patronen är ordentligt iskruvad, men inte för hårt. Dubbeltryck för 10 sekunders förvärmning som mjukar upp tjock olja, och håll sedan in knappen eller dra för att aktivera.",
+      "faq.f2.answer": "Se till att patronen är ordentligt iskruvad, men inte för hårt. Dubbeltryck för 10 sekunders förvärmning som mjukar upp tjock olja, och håll sedan in knappen eller dra för att aktivera. Händer fortfarande inget? Ladda batteriet och prova sedan en annan patron för att utesluta att det är fel på patronen.",
       "faq.f3.question": "Vilken spänning ska jag använda?",
       "faq.f3.answer": "Börja på 3,2 V för den mest smakrika upplevelsen. Gå upp till 3,6 V eller 3,8 V för större, varmare moln. Tryck tre gånger för att växla mellan de tre lägena.",
       "faq.f4.question": "Passar min patron?",
@@ -788,7 +795,8 @@
       "faq.f5.question": "Vad täcker garantin?",
       "faq.f5.answer": "510 Original har **90 dagars begränsad garanti**. Registrera din enhet och läs de fullständiga villkoren på gpen.com, eller kontakta supporten med dina orderuppgifter.",
       "video.v1.title": "Så använder du 510 Original",
-      "video.v2.title": "Så rengör du 510 Original"
+      "video.v2.title": "Så rengör du 510 Original",
+      "step.charge.bullet.b4": "Batteristaplarna **blinkar under laddning** och lyser med fast sken när batteriet är fullt."
     }
   },
   "PL": {
@@ -879,7 +887,7 @@
       "faq.f1.question": "Nic się nie dzieje po naciśnięciu przycisku",
       "faq.f1.answer": "Naciśnij szybko przycisk pięć razy, aby włączyć urządzenie. Dioda LED zaświeci się, potwierdzając włączenie. Jeśli dioda nadal nie reaguje, naładuj urządzenie i spróbuj ponownie.",
       "faq.f2.question": "Kartridż nie wytwarza pary",
-      "faq.f2.answer": "Upewnij się, że kartridż jest dobrze wkręcony, ale nie za mocno. Naciśnij dwukrotnie, aby uruchomić 10-sekundowe podgrzewanie wstępne, które rozrzedzi gęsty olej, a następnie przytrzymaj przycisk lub zaciągnij się, aby aktywować urządzenie.",
+      "faq.f2.answer": "Upewnij się, że kartridż jest dobrze wkręcony, ale nie za mocno. Naciśnij dwukrotnie, aby uruchomić 10-sekundowe podgrzewanie wstępne, które rozrzedzi gęsty olej, a następnie przytrzymaj przycisk lub zaciągnij się, aby aktywować urządzenie. Nadal nic? Naładuj baterię, a potem wypróbuj inny kartridż, aby sprawdzić, czy ten nie jest wadliwy.",
       "faq.f3.question": "Jakiego napięcia użyć?",
       "faq.f3.answer": "Zacznij od 3,2 V, aby uzyskać jak najwięcej smaku. Przejdź na 3,6 V lub 3,8 V, aby uzyskać większe, cieplejsze chmury. Naciśnij trzy razy, aby przełączać między trzema ustawieniami.",
       "faq.f4.question": "Czy mój kartridż będzie pasować?",
@@ -887,7 +895,8 @@
       "faq.f5.question": "Co obejmuje gwarancja?",
       "faq.f5.answer": "510 Original jest objęty **ograniczoną gwarancją na 90 dni**. Zarejestruj urządzenie i zapoznaj się z pełnymi warunkami na gpen.com lub skontaktuj się z pomocą techniczną, podając dane zamówienia.",
       "video.v1.title": "Jak używać 510 Original",
-      "video.v2.title": "Jak czyścić 510 Original"
+      "video.v2.title": "Jak czyścić 510 Original",
+      "step.charge.bullet.b4": "Kreski wskaźnika baterii **migają podczas ładowania** i świecą stale po pełnym naładowaniu."
     }
   }
 }

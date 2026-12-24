@@ -12,7 +12,7 @@
       "upgrade_sub": "Accessories & replacement parts for your Elite II.",
       "acc1_name": "Silicone Sleeve",
       "acc1_note": "Replacement silicone sleeve for your Elite II.",
-      "acc_shop": "Shop →",
+      "acc_shop": "Shop",
       "acc2_name": "Mouthpiece Assembly",
       "acc2_note": "Replacement zirconia mouthpiece with silicone insert, spiral ceramic air path and filter screen.",
       "acc3_name": "3-Piece Slim Grinder",
@@ -32,12 +32,12 @@
     },
     "content": {
       "step.charge.title": "Charge",
-      "step.charge.imageAlt": "G Pen Elite II charging port",
+      "step.charge.imageAlt": "Base of the G Pen Elite II with the G logo and a green light",
       "step.charge.bullet.b1": "Plug **any USB-C cable** into the charging port on the bottom.",
       "step.charge.bullet.b2": "Give it a full charge before first use.",
       "step.charge.bullet.b3": "The battery indicator on the display shows when the battery is low.",
       "step.load.title": "Load",
-      "step.load.imageAlt": "Loading the G Pen Elite II herb chamber",
+      "step.load.imageAlt": "The G Pen Elite II mouthpiece, taken off the device",
       "step.load.bullet.b1": "Remove the **mouthpiece** by pulling it straight up.",
       "step.load.bullet.b2": "Fill the **ceramic oven** with ground dry herb. Don't pack tight.",
       "step.load.bullet.b3": "Replace the mouthpiece before powering on.",
@@ -94,7 +94,9 @@
       "faq.f4.question": "What does the warranty cover?",
       "faq.f4.answer": "The Elite II comes with a **2-Year Limited Warranty** covering electronics and manufacturing defects. Physical damage is not covered.",
       "video.v1.title": "Using the Elite II",
-      "video.v2.title": "Cleaning the Elite II"
+      "video.v2.title": "Cleaning the Elite II",
+      "faq.f5.question": "How do I clean the mouthpiece?",
+      "faq.f5.answer": "Turn it off and let it cool. Dip a cotton swab in isopropyl alcohol (ISO), squeeze out the excess, and wipe around the silicone insert and over the filter screen. Then take out the insert and swab the inside of the mouthpiece and its air hole. For a deep clean, take the filter screen and the spiral air path out of the insert, soak all the mouthpiece parts in ISO, rinse them well with water and let them air dry before you put them back."
     }
   },
   "ES": {
@@ -110,7 +112,7 @@
       "upgrade_sub": "Accesorios y piezas de repuesto para tu Elite II.",
       "acc1_name": "Funda de silicona",
       "acc1_note": "Funda de silicona de repuesto para tu Elite II.",
-      "acc_shop": "Comprar →",
+      "acc_shop": "Comprar",
       "acc2_name": "Ensamble de boquilla",
       "acc2_note": "Boquilla de zirconia de repuesto con inserto de silicona, conducto de aire de cerámica en espiral y malla filtrante.",
       "acc3_name": "Molinillo delgado de 3 piezas",
@@ -130,12 +132,12 @@
     },
     "content": {
       "step.charge.title": "Carga",
-      "step.charge.imageAlt": "Puerto de carga del G Pen Elite II",
+      "step.charge.imageAlt": "Base del G Pen Elite II con el logo G y una luz verde",
       "step.charge.bullet.b1": "Conecta **cualquier cable USB-C** al puerto de carga en la parte inferior.",
       "step.charge.bullet.b2": "Cárgalo por completo antes del primer uso.",
       "step.charge.bullet.b3": "El indicador de batería en la pantalla muestra cuándo la batería está baja.",
       "step.load.title": "Llena",
-      "step.load.imageAlt": "Llenado de la cámara para hierba seca del G Pen Elite II",
+      "step.load.imageAlt": "La boquilla del G Pen Elite II, separada del dispositivo",
       "step.load.bullet.b1": "Retira la **boquilla** jalándola hacia arriba en línea recta.",
       "step.load.bullet.b2": "Llena la **cámara de cerámica** con hierba seca molida. No la compactes de más.",
       "step.load.bullet.b3": "Vuelve a colocar la boquilla antes de encender el dispositivo.",
@@ -192,7 +194,9 @@
       "faq.f4.question": "¿Qué cubre la garantía?",
       "faq.f4.answer": "El Elite II incluye una **garantía limitada de 2 años** que cubre los componentes electrónicos y defectos de fabricación. Los daños físicos no están cubiertos.",
       "video.v1.title": "Cómo usar el Elite II",
-      "video.v2.title": "Cómo limpiar el Elite II"
+      "video.v2.title": "Cómo limpiar el Elite II",
+      "faq.f5.question": "¿Cómo limpio la boquilla?",
+      "faq.f5.answer": "Apágalo y deja que se enfríe. Moja un hisopo en alcohol isopropílico (ISO), exprime el exceso y pásalo alrededor del inserto de silicona y sobre la malla. Luego saca el inserto y pasa el hisopo por el interior de la boquilla y su orificio de aire. Para una limpieza profunda, saca la malla y el conducto de aire espiral del inserto, remoja todas las piezas de la boquilla en ISO, enjuágalas bien con agua y deja que se sequen al aire antes de volver a colocarlas."
     }
   },
   "DE": {
@@ -208,7 +212,7 @@
       "upgrade_sub": "Zubehör und Ersatzteile für deinen Elite II.",
       "acc1_name": "Silikonhülle",
       "acc1_note": "Ersatz-Silikonhülle für deinen Elite II.",
-      "acc_shop": "Kaufen →",
+      "acc_shop": "Kaufen",
       "acc2_name": "Mundstück komplett",
       "acc2_note": "Ersatz-Mundstück aus Zirkonoxid mit Silikoneinsatz, spiralförmigem Keramik-Luftweg und Filtersieb.",
       "acc3_name": "3-teiliger Slim Grinder",
@@ -228,12 +232,12 @@
     },
     "content": {
       "step.charge.title": "Aufladen",
-      "step.charge.imageAlt": "Ladeanschluss des G Pen Elite II",
+      "step.charge.imageAlt": "Unterer Teil des G Pen Elite II mit G-Logo und grünem Licht",
       "step.charge.bullet.b1": "Stecke **ein beliebiges USB-C-Kabel** in den Ladeanschluss an der Unterseite.",
       "step.charge.bullet.b2": "Lade das Gerät vor der ersten Verwendung vollständig auf.",
       "step.charge.bullet.b3": "Die Akkuanzeige auf dem Display zeigt an, wenn der Akku schwach ist.",
       "step.load.title": "Befüllen",
-      "step.load.imageAlt": "Befüllen der Kräuterkammer des G Pen Elite II",
+      "step.load.imageAlt": "Das abgenommene Mundstück des G Pen Elite II",
       "step.load.bullet.b1": "Ziehe das **Mundstück** gerade nach oben ab.",
       "step.load.bullet.b2": "Befülle die **Keramikkammer** mit gemahlenen Kräutern. Stopfe das Material nicht zu fest.",
       "step.load.bullet.b3": "Setze das Mundstück wieder auf, bevor du das Gerät einschaltest.",
@@ -290,7 +294,9 @@
       "faq.f4.question": "Was deckt die Garantie ab?",
       "faq.f4.answer": "Für den Elite II gilt eine **eingeschränkte Garantie von 2 Jahren** auf Elektronik und Herstellungsfehler. Physische Schäden sind nicht abgedeckt.",
       "video.v1.title": "Den Elite II verwenden",
-      "video.v2.title": "Den Elite II reinigen"
+      "video.v2.title": "Den Elite II reinigen",
+      "faq.f5.question": "Wie reinige ich das Mundstück?",
+      "faq.f5.answer": "Schalte das Gerät aus und lass es abkühlen. Tauche ein Wattestäbchen in Isopropylalkohol (ISO), drücke es aus und wische damit rund um den Silikoneinsatz und über das Sieb. Nimm dann den Einsatz heraus und reinige das Innere des Mundstücks und sein Luftloch mit dem Wattestäbchen. Für eine Tiefenreinigung nimmst du das Sieb und den spiralförmigen Luftkanal aus dem Einsatz, legst alle Teile des Mundstücks in ISO ein, spülst sie gründlich mit Wasser ab und lässt sie an der Luft trocknen, bevor du sie wieder einsetzt."
     }
   },
   "IT": {
@@ -306,7 +312,7 @@
       "upgrade_sub": "Accessori e ricambi per il tuo Elite II.",
       "acc1_name": "Custodia in silicone",
       "acc1_note": "Custodia in silicone di ricambio per il tuo Elite II.",
-      "acc_shop": "Acquista →",
+      "acc_shop": "Acquista",
       "acc2_name": "Gruppo bocchino",
       "acc2_note": "Bocchino di ricambio in zirconia con inserto in silicone, percorso dell'aria a spirale in ceramica e retino.",
       "acc3_name": "Grinder slim a 3 pezzi",
@@ -326,12 +332,12 @@
     },
     "content": {
       "step.charge.title": "Ricarica",
-      "step.charge.imageAlt": "Porta di ricarica del G Pen Elite II",
+      "step.charge.imageAlt": "Base del G Pen Elite II con il logo G e una luce verde",
       "step.charge.bullet.b1": "Collega **un qualsiasi cavo USB-C** alla porta di ricarica sul fondo.",
       "step.charge.bullet.b2": "Effettua una ricarica completa prima del primo utilizzo.",
       "step.charge.bullet.b3": "L'indicatore della batteria sul display segnala quando la batteria è scarica.",
       "step.load.title": "Carica la camera",
-      "step.load.imageAlt": "Caricamento della camera per erba secca del G Pen Elite II",
+      "step.load.imageAlt": "Il bocchino del G Pen Elite II, staccato dal dispositivo",
       "step.load.bullet.b1": "Rimuovi il **bocchino** tirandolo dritto verso l'alto.",
       "step.load.bullet.b2": "Riempi la **camera in ceramica** con erba secca macinata. Non pressarla troppo.",
       "step.load.bullet.b3": "Rimetti il bocchino prima di accendere il dispositivo.",
@@ -388,7 +394,9 @@
       "faq.f4.question": "Cosa copre la garanzia?",
       "faq.f4.answer": "L'Elite II è coperto da una **garanzia limitata di 2 anni** che copre l'elettronica e i difetti di fabbricazione. I danni fisici non sono coperti.",
       "video.v1.title": "Come usare l'Elite II",
-      "video.v2.title": "Come pulire l'Elite II"
+      "video.v2.title": "Come pulire l'Elite II",
+      "faq.f5.question": "Come pulisco il bocchino?",
+      "faq.f5.answer": "Spegni il dispositivo e lascialo raffreddare. Imbevi un cotton fioc di alcol isopropilico (ISO), strizza l'eccesso e passalo intorno all'inserto in silicone e sul retino. Poi togli l'inserto e pulisci con il cotton fioc l'interno del bocchino e il suo foro dell'aria. Per una pulizia profonda, estrai dall'inserto il retino e il percorso dell'aria a spirale, metti in ammollo nell'ISO tutti i pezzi del bocchino, sciacquali bene con acqua e lasciali asciugare all'aria prima di rimontarli."
     }
   },
   "FR": {
@@ -404,7 +412,7 @@
       "upgrade_sub": "Accessoires et pièces de rechange pour votre Elite II.",
       "acc1_name": "Housse en silicone",
       "acc1_note": "Housse en silicone de rechange pour votre Elite II.",
-      "acc_shop": "Acheter →",
+      "acc_shop": "Acheter",
       "acc2_name": "Ensemble embout",
       "acc2_note": "Embout de rechange en zircone avec insert en silicone, circuit d'air en céramique en spirale et grille filtrante.",
       "acc3_name": "Grinder fin 3 pièces",
@@ -424,12 +432,12 @@
     },
     "content": {
       "step.charge.title": "Recharge",
-      "step.charge.imageAlt": "Port de charge du G Pen Elite II",
+      "step.charge.imageAlt": "Base du G Pen Elite II avec le logo G et un voyant vert",
       "step.charge.bullet.b1": "Branchez **n'importe quel câble USB-C** sur le port de charge situé sous l'appareil.",
       "step.charge.bullet.b2": "Chargez-le complètement avant la première utilisation.",
       "step.charge.bullet.b3": "L'indicateur de batterie à l'écran vous signale quand la batterie est faible.",
       "step.load.title": "Remplissage",
-      "step.load.imageAlt": "Remplissage de la chambre à herbe sèche du G Pen Elite II",
+      "step.load.imageAlt": "Embout du G Pen Elite II, retiré de l'appareil",
       "step.load.bullet.b1": "Retirez l'**embout** en le tirant droit vers le haut.",
       "step.load.bullet.b2": "Remplissez la **chambre en céramique** d'herbe sèche moulue. Ne tassez pas trop.",
       "step.load.bullet.b3": "Remettez l'embout en place avant d'allumer l'appareil.",
@@ -486,7 +494,9 @@
       "faq.f4.question": "Que couvre la garantie ?",
       "faq.f4.answer": "L'Elite II bénéficie d'une **garantie limitée de 2 ans** couvrant l'électronique et les défauts de fabrication. Les dommages physiques ne sont pas couverts.",
       "video.v1.title": "Utiliser l'Elite II",
-      "video.v2.title": "Nettoyer l'Elite II"
+      "video.v2.title": "Nettoyer l'Elite II",
+      "faq.f5.question": "Comment nettoyer l'embout ?",
+      "faq.f5.answer": "Éteignez l'appareil et laissez-le refroidir. Imbibez un coton-tige d'alcool isopropylique (ISO), essorez l'excédent, puis passez-le autour de l'insert en silicone et sur la grille. Retirez ensuite l'insert et nettoyez au coton-tige l'intérieur de l'embout et son orifice d'air. Pour un nettoyage en profondeur, retirez la grille et le circuit d'air en spirale de l'insert, faites tremper toutes les pièces de l'embout dans l'ISO, rincez-les bien à l'eau et laissez-les sécher à l'air avant de les remettre en place."
     }
   },
   "PT": {
@@ -502,7 +512,7 @@
       "upgrade_sub": "Acessórios e peças de reposição para o seu Elite II.",
       "acc1_name": "Capa de silicone",
       "acc1_note": "Capa de silicone de reposição para o seu Elite II.",
-      "acc_shop": "Comprar →",
+      "acc_shop": "Comprar",
       "acc2_name": "Conjunto do bocal",
       "acc2_note": "Bocal de reposição em zircônia com inserto de silicone, duto de ar em cerâmica espiral e tela de filtro.",
       "acc3_name": "Dichavador slim de 3 peças",
@@ -522,12 +532,12 @@
     },
     "content": {
       "step.charge.title": "Carregar",
-      "step.charge.imageAlt": "Porta de carregamento do G Pen Elite II",
+      "step.charge.imageAlt": "Base do G Pen Elite II com o logo G e uma luz verde",
       "step.charge.bullet.b1": "Conecte **qualquer cabo USB-C** à porta de carregamento na parte inferior.",
       "step.charge.bullet.b2": "Carregue-o completamente antes do primeiro uso.",
       "step.charge.bullet.b3": "O indicador de bateria no visor mostra quando a bateria está fraca.",
       "step.load.title": "Abastecer",
-      "step.load.imageAlt": "Abastecendo a câmara de ervas do G Pen Elite II",
+      "step.load.imageAlt": "O bocal do G Pen Elite II, fora do aparelho",
       "step.load.bullet.b1": "Remova o **bocal** puxando-o reto para cima.",
       "step.load.bullet.b2": "Encha a **câmara de cerâmica** com erva seca moída. Não compacte demais.",
       "step.load.bullet.b3": "Recoloque o bocal antes de ligar o aparelho.",
@@ -584,7 +594,9 @@
       "faq.f4.question": "O que a garantia cobre?",
       "faq.f4.answer": "O Elite II tem **garantia limitada de 2 anos** que cobre a parte eletrônica e defeitos de fabricação. Danos físicos não são cobertos.",
       "video.v1.title": "Como usar o Elite II",
-      "video.v2.title": "Como limpar o Elite II"
+      "video.v2.title": "Como limpar o Elite II",
+      "faq.f5.question": "Como limpo o bocal?",
+      "faq.f5.answer": "Desligue o aparelho e deixe esfriar. Umedeça um cotonete com álcool isopropílico (ISO), retire o excesso e passe-o ao redor do inserto de silicone e sobre a tela. Depois, remova o inserto e passe o cotonete no interior do bocal e no orifício de ar dele. Para uma limpeza profunda, retire do inserto a tela e o duto de ar em espiral, deixe todas as peças do bocal de molho em ISO, enxágue bem com água e deixe secar ao ar antes de recolocá-las."
     }
   },
   "DA": {
@@ -600,7 +612,7 @@
       "upgrade_sub": "Tilbehør og reservedele til din Elite II.",
       "acc1_name": "Silikoneovertræk",
       "acc1_note": "Reserveovertræk i silikone til din Elite II.",
-      "acc_shop": "Køb →",
+      "acc_shop": "Køb",
       "acc2_name": "Komplet mundstykke",
       "acc2_note": "Reservemundstykke i zirkonia med silikoneindsats, spiralformet keramisk luftvej og filtersi.",
       "acc3_name": "3-Piece Slim Grinder",
@@ -620,12 +632,12 @@
     },
     "content": {
       "step.charge.title": "Oplad",
-      "step.charge.imageAlt": "Ladeporten på G Pen Elite II",
+      "step.charge.imageAlt": "Bunden af G Pen Elite II med G-logoet og et grønt lys",
       "step.charge.bullet.b1": "Sæt **et vilkårligt USB-C-kabel** i ladeporten i bunden.",
       "step.charge.bullet.b2": "Oplad den helt før første brug.",
       "step.charge.bullet.b3": "Batteriindikatoren på displayet viser, når batteriniveauet er lavt.",
       "step.load.title": "Fyld",
-      "step.load.imageAlt": "Fyldning af urtekammeret i G Pen Elite II",
+      "step.load.imageAlt": "Mundstykket til G Pen Elite II, taget af enheden",
       "step.load.bullet.b1": "Tag **mundstykket** af ved at trække det lige op.",
       "step.load.bullet.b2": "Fyld **det keramiske kammer** med kværnede tørre urter. Undgå at pakke for hårdt.",
       "step.load.bullet.b3": "Sæt mundstykket på igen, før du tænder.",
@@ -682,7 +694,9 @@
       "faq.f4.question": "Hvad dækker garantien?",
       "faq.f4.answer": "Elite II leveres med **2 års begrænset garanti**, der dækker elektronik og fabrikationsfejl. Fysisk skade er ikke dækket.",
       "video.v1.title": "Sådan bruger du Elite II",
-      "video.v2.title": "Sådan rengør du Elite II"
+      "video.v2.title": "Sådan rengør du Elite II",
+      "faq.f5.question": "Hvordan rengør jeg mundstykket?",
+      "faq.f5.answer": "Sluk enheden, og lad den køle af. Dyp en vatpind i isopropylalkohol (ISO), pres det overskydende ud, og rens rundt om silikoneindsatsen og hen over sien. Tag derefter indsatsen ud, og rens indersiden af mundstykket og dets lufthul med vatpinden. Til en grundig rengøring skal du tage sien og den spiralformede luftvej ud af indsatsen, lægge alle mundstykkets dele i blød i ISO, skylle dem grundigt med vand og lade dem lufttørre, før du sætter dem i igen."
     }
   },
   "SV": {
@@ -698,7 +712,7 @@
       "upgrade_sub": "Tillbehör och reservdelar till din Elite II.",
       "acc1_name": "Silikonfodral",
       "acc1_note": "Ersättningsfodral i silikon till din Elite II.",
-      "acc_shop": "Köp →",
+      "acc_shop": "Köp",
       "acc2_name": "Komplett munstycke",
       "acc2_note": "Ersättningsmunstycke i zirkonia med silikoninsats, spiralformad luftväg i keramik och filtersil.",
       "acc3_name": "3-Piece Slim Grinder",
@@ -718,12 +732,12 @@
     },
     "content": {
       "step.charge.title": "Ladda",
-      "step.charge.imageAlt": "Laddporten på G Pen Elite II",
+      "step.charge.imageAlt": "Nederdelen av G Pen Elite II med G-logotypen och en grön lampa",
       "step.charge.bullet.b1": "Anslut **valfri USB-C-kabel** till laddporten i botten.",
       "step.charge.bullet.b2": "Ladda fullt före första användning.",
       "step.charge.bullet.b3": "Batteriindikatorn på displayen visar när batteriet är svagt.",
       "step.load.title": "Fyll på",
-      "step.load.imageAlt": "Påfyllning av örtkammaren i G Pen Elite II",
+      "step.load.imageAlt": "Munstycket till G Pen Elite II, avtaget från enheten",
       "step.load.bullet.b1": "Ta av **munstycket** genom att dra det rakt uppåt.",
       "step.load.bullet.b2": "Fyll den **keramiska kammaren** med malda torra örter. Packa inte för hårt.",
       "step.load.bullet.b3": "Sätt tillbaka munstycket innan du slår på enheten.",
@@ -780,7 +794,9 @@
       "faq.f4.question": "Vad täcker garantin?",
       "faq.f4.answer": "Elite II har **2 års begränsad garanti** som täcker elektronik och tillverkningsfel. Fysiska skador täcks inte.",
       "video.v1.title": "Så använder du Elite II",
-      "video.v2.title": "Så rengör du Elite II"
+      "video.v2.title": "Så rengör du Elite II",
+      "faq.f5.question": "Hur rengör jag munstycket?",
+      "faq.f5.answer": "Stäng av enheten och låt den svalna. Doppa en bomullspinne i isopropylalkohol (ISO), pressa ur överskottet och torka runt silikoninsatsen och över silen. Ta sedan ur insatsen och rengör munstyckets insida och lufthål med bomullspinnen. För en djuprengöring tar du ut silen och den spiralformade luftvägen ur insatsen, blötlägger alla munstycksdelar i ISO, sköljer dem noga med vatten och låter dem lufttorka innan du sätter tillbaka dem."
     }
   },
   "PL": {
@@ -796,7 +812,7 @@
       "upgrade_sub": "Akcesoria i części zamienne do Elite II.",
       "acc1_name": "Silikonowa osłona",
       "acc1_note": "Zamienna silikonowa osłona do Elite II.",
-      "acc_shop": "Kup →",
+      "acc_shop": "Kup",
       "acc2_name": "Ustnik (komplet)",
       "acc2_note": "Zamienny cyrkoniowy ustnik z silikonowym wkładem, spiralnym ceramicznym kanałem powietrznym i sitkiem filtrującym.",
       "acc3_name": "3-Piece Slim Grinder",
@@ -816,12 +832,12 @@
     },
     "content": {
       "step.charge.title": "Ładowanie",
-      "step.charge.imageAlt": "Port ładowania w G Pen Elite II",
+      "step.charge.imageAlt": "Podstawa G Pen Elite II z logo G i zielonym światłem",
       "step.charge.bullet.b1": "Podłącz **dowolny kabel USB-C** do portu ładowania na spodzie.",
       "step.charge.bullet.b2": "Przed pierwszym użyciem naładuj urządzenie do pełna.",
       "step.charge.bullet.b3": "Wskaźnik baterii na wyświetlaczu pokazuje, kiedy bateria jest słaba.",
       "step.load.title": "Napełnianie",
-      "step.load.imageAlt": "Napełnianie komory na susz w G Pen Elite II",
+      "step.load.imageAlt": "Ustnik G Pen Elite II zdjęty z urządzenia",
       "step.load.bullet.b1": "Zdejmij **ustnik**, pociągając go prosto do góry.",
       "step.load.bullet.b2": "Napełnij **ceramiczną komorę grzewczą** zmielonym suszem. Nie ubijaj za mocno.",
       "step.load.bullet.b3": "Załóż ustnik z powrotem przed włączeniem urządzenia.",
@@ -878,7 +894,9 @@
       "faq.f4.question": "Co obejmuje gwarancja?",
       "faq.f4.answer": "Elite II jest objęty **ograniczoną gwarancją na 2 lata**, obejmującą elektronikę i wady produkcyjne. Gwarancja nie obejmuje uszkodzeń mechanicznych.",
       "video.v1.title": "Jak używać Elite II",
-      "video.v2.title": "Jak czyścić Elite II"
+      "video.v2.title": "Jak czyścić Elite II",
+      "faq.f5.question": "Jak wyczyścić ustnik?",
+      "faq.f5.answer": "Wyłącz urządzenie i odczekaj, aż ostygnie. Zanurz patyczek higieniczny w alkoholu izopropylowym (ISO), wyciśnij nadmiar i przetrzyj okolice silikonowego wkładu oraz sitko. Następnie wyjmij wkład i przetrzyj patyczkiem wnętrze ustnika i jego otwór powietrzny. Aby gruntownie wyczyścić ustnik, wyjmij z wkładu sitko i spiralny kanał powietrzny, namocz wszystkie części ustnika w ISO, dokładnie opłucz je wodą i pozostaw do wyschnięcia na powietrzu, zanim włożysz je z powrotem."
     }
   }
 }

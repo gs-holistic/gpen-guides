@@ -6,18 +6,18 @@ Each guide is also published in Spanish, German, Italian, French, Brazilian Port
 
 ## Guides
 
-- [G Pen Hydout](https://help.gpen.com/hydout/): 510 Cartridge Battery. How to charge, load, use, and clean the G Pen Hydout 510 cartridge battery.
-- [G Pen Dash II](https://help.gpen.com/dash-ii/): Dry Herb Vaporizer. How to charge, load, use, and clean the G Pen Dash II dry herb vaporizer.
-- [G Pen 510 Original](https://help.gpen.com/510-original/): 510 Cartridge Battery. How to charge, load, use, and clean the G Pen 510 Original cartridge battery.
-- [G Pen Micro II](https://help.gpen.com/micro-ii/): Concentrate Vaporizer. How to charge, load, use, and clean the G Pen Micro II concentrate vaporizer.
-- [G Pen Melt](https://help.gpen.com/melt/): Hot Knife / Dab Tool. How to charge, activate, and clean the G Pen Melt hot knife dab tool.
-- [G Pen Dash+](https://help.gpen.com/dash-plus/): Dry Herb Vaporizer. How to charge, load, use, and clean the G Pen Dash+ dry herb vaporizer.
-- [G Pen 3-Piece Slim Grinder](https://help.gpen.com/grinder/): Dry Herb Grinder. How to open, load, grind, collect, and clean the G Pen 3-Piece Slim Grinder.
-- [G Pen Elite II](https://help.gpen.com/elite-ii/): Dry Herb Vaporizer. How to charge, load, and use the G Pen Elite II dry herb vaporizer.
-- [G Pen Micro+](https://help.gpen.com/micro-plus/): Concentrate Vaporizer. How to charge, load, and use the G Pen Micro+ concentrate vaporizer.
-- [G Pen Hyer](https://help.gpen.com/hyer/): Concentrate Vaporizer. How to set up and use the G Pen Hyer concentrate vaporizer with a glass rig.
-- [G Pen Connect](https://help.gpen.com/connect/): Concentrate Vaporizer. How to set up and use the G Pen Connect concentrate vaporizer with a glass water piece.
-- [G Pen Roam](https://help.gpen.com/roam/): Portable E-Rig. How to charge, fill, load, heat, and clean the G Pen Roam portable e-rig.
+- [G Pen Hydout](https://help.gpen.com/hydout/): 510 Cartridge Battery. Step-by-step G Pen Hydout guide: turn it on, change the voltage, preheat, load a 510 cart and clean it. Plus fixes for no vapor or a device that won't turn on.
+- [G Pen Dash II](https://help.gpen.com/dash-ii/): Dry Herb Vaporizer. Step-by-step G Pen Dash II guide: turn it on, set the temperature, start a session, pack the chamber and clean it. Plus fixes for burnt-tasting vapor.
+- [G Pen 510 Original](https://help.gpen.com/510-original/): 510 Cartridge Battery. Step-by-step G Pen 510 Original guide: turn it on, change the voltage, preheat, load a cart and clean it. Plus fixes for no vapor or a dead battery.
+- [G Pen Micro II](https://help.gpen.com/micro-ii/): Concentrate Vaporizer. Step-by-step G Pen Micro II guide: turn it on, load concentrate, set the temperature and clean it. Plus what a flashing G logo means and how to fix it.
+- [G Pen Melt](https://help.gpen.com/melt/): Hot Knife / Dab Tool. Step-by-step G Pen Melt guide: charge it, turn it on, scoop and drop concentrate, and clean the ceramic tip. Plus what to do when it won't turn on.
+- [G Pen Dash+](https://help.gpen.com/dash-plus/): Dry Herb Vaporizer. Step-by-step G Pen Dash+ guide: turn it on, start a session, load and clean it. Plus what error codes E02 and E08 mean and fixes for thin vapor.
+- [G Pen 3-Piece Slim Grinder](https://help.gpen.com/grinder/): Dry Herb Grinder. How to open, load, twist, empty and clean the G Pen 3-Piece Slim Grinder. Plus what to do when the lid is hard to turn and the best grind for a Dash II.
+- [G Pen Elite II](https://help.gpen.com/elite-ii/): Dry Herb Vaporizer. Step-by-step G Pen Elite II guide: charge it, load dry herb, set the temperature and clean the mouthpiece. Plus fixes for thin vapor or a device that won't turn on.
+- [G Pen Micro+](https://help.gpen.com/micro-plus/): Concentrate Vaporizer. Step-by-step G Pen Micro+ guide: charge it, load concentrate, set the heat and clean the tank. Plus fixes for red and green flashing or blocked airflow.
+- [G Pen Hyer](https://help.gpen.com/hyer/): Concentrate Vaporizer. Step-by-step G Pen Hyer guide: set it up on a glass rig, set the heat, draw and clean the quartz tank. Plus what five blue or yellow flashes mean.
+- [G Pen Connect](https://help.gpen.com/connect/): Concentrate Vaporizer. Step-by-step G Pen Connect guide: attach it to a water piece, load concentrate, set the voltage and draw. Plus what 3 blinks mean and fixes for thin vapor.
+- [G Pen Roam](https://help.gpen.com/roam/): Portable E-Rig. Step-by-step G Pen Roam guide: charge it, fill it with water, load concentrate, set the temperature and clean it. Plus what the X and hand symbols mean.
 
 - [Which G Pen do I have?](https://help.gpen.com/identify/): photos and look-for cues to identify a G Pen device
 

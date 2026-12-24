@@ -15,6 +15,10 @@
         {
           "id": "b2",
           "text": "Give it a full charge before first use."
+        },
+        {
+          "id": "b3",
+          "text": "**Pass-through charging:** you can use it while it charges."
         }
       ],
       "press": [],
@@ -99,7 +103,7 @@
             "n": 2
           },
           "action": "Start session",
-          "sub": "Double-tap within 2 seconds · vibrates 3 times when ready"
+          "sub": "Double-tap within 2 seconds · heats in about 30 seconds · vibrates 3 times when ready"
         },
         {
           "id": "p4",
@@ -251,7 +255,7 @@
     {
       "id": "f4",
       "question": "How tight should I pack the chamber?",
-      "answer": "Pack firmly enough that material won't fall out but loose enough that you can draw air through easily. Overpacking restricts airflow and reduces vapor production."
+      "answer": "Pack lightly: enough that material won't fall out, but loose enough that you can draw air through easily. Overpacking restricts airflow and reduces vapor production."
     },
     {
       "id": "f5",
@@ -262,6 +266,11 @@
       "id": "f6",
       "question": "What does the warranty cover?",
       "answer": "The Dash II comes with a **6-Month Limited Warranty**, or a **1-Year Limited Warranty** when you register your device at gpen.com. Read the full terms on gpen.com, or contact support with your order details."
+    },
+    {
+      "id": "f7",
+      "question": "Device won't turn on",
+      "answer": "Hold the main button for a full 3 seconds. If nothing happens, charge it with a USB-C cable and try again. If it still won't turn on after a full charge, contact G Pen support."
     }
   ],
   "videos": [

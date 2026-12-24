@@ -12,7 +12,7 @@
       "upgrade_sub": "Accessories & replacement parts for your Micro+.",
       "acc1_name": "Tank",
       "acc1_note": "Ceramic heating plate and quartz liner in a stainless-steel enclosure for consistent heat and flavor.",
-      "acc_shop": "Shop →",
+      "acc_shop": "Shop",
       "acc2_name": "Battery",
       "acc2_note": "850 mAh rechargeable battery with haptic feedback and USB-C charging.",
       "acc3_name": "Mouthpiece Assembly",
@@ -32,12 +32,12 @@
     },
     "content": {
       "step.charge.title": "Charge",
-      "step.charge.imageAlt": "G Pen Micro+ USB-C charging port",
+      "step.charge.imageAlt": "G Pen Micro+ battery with its button near the top and the G logo near the base",
       "step.charge.bullet.b1": "Plug a **USB-C cable** into the port on the bottom of the battery.",
       "step.charge.bullet.b2": "**Red LED** = charging · **Green LED** = fully charged.",
       "step.charge.bullet.b3": "LED flashes **5 times** when the battery is low.",
       "step.load.title": "Load",
-      "step.load.imageAlt": "Loading concentrate into the G Pen Micro+",
+      "step.load.imageAlt": "The G Pen Micro+ tank on its own, open at the top",
       "step.load.bullet.b1": "Twist off the **mouthpiece assembly**, then twist off the **tank**.",
       "step.load.bullet.b2": "Add your concentrate to the **ceramic chamber** inside the tank.",
       "step.load.bullet.b3": "Reassemble the tank and mouthpiece before use.",
@@ -51,8 +51,8 @@
       "step.set-heat.press.p2.action": "Cycle heat level",
       "step.set-heat.press.p2.sub": "Blue = Low · Green = Medium · Red = High",
       "step.heat-draw.title": "Heat & Draw",
-      "step.heat-draw.imageAlt": "Heating and drawing from the G Pen Micro+",
-      "step.heat-draw.bullet.b1": "The LED **flashes then goes solid** when the chamber is ready.",
+      "step.heat-draw.imageAlt": "The G Pen Micro+ tank with the threaded connector at its base",
+      "step.heat-draw.bullet.b1": "The LED **flashes, then goes solid**, and the device **vibrates** when the chamber is ready.",
       "step.heat-draw.bullet.b2": "Draw steadily through the mouthpiece while the LED is solid.",
       "step.heat-draw.bullet.b3": "Device auto powers off after **5 minutes** of inactivity.",
       "step.heat-draw.press.p1.action": "Manual heat",
@@ -102,7 +102,8 @@
       "faq.f4.question": "The LED flashes red and green",
       "faq.f4.answer": "Red and green flashing five times means a tank connection problem. Twist off the mouthpiece assembly and the tank, clean the connection threads, then screw the tank back on firmly.",
       "video.v1.title": "Using the Micro+",
-      "video.v2.title": "Cleaning the Micro+"
+      "video.v2.title": "Cleaning the Micro+",
+      "step.charge.bullet.b4": "**Pass-through charging:** you can use it while it charges."
     }
   },
   "ES": {
@@ -118,7 +119,7 @@
       "upgrade_sub": "Accesorios y repuestos para tu Micro+.",
       "acc1_name": "Tanque",
       "acc1_note": "Placa calefactora de cerámica y revestimiento de cuarzo en una carcasa de acero inoxidable para un calor y un sabor uniformes.",
-      "acc_shop": "Comprar →",
+      "acc_shop": "Comprar",
       "acc2_name": "Batería",
       "acc2_note": "Batería recargable de 850 mAh con respuesta háptica y carga por USB-C.",
       "acc3_name": "Ensamble de la boquilla",
@@ -138,12 +139,12 @@
     },
     "content": {
       "step.charge.title": "Carga",
-      "step.charge.imageAlt": "Puerto de carga USB-C del G Pen Micro+",
+      "step.charge.imageAlt": "Batería del G Pen Micro+ con el botón cerca de la parte superior y el logo G cerca de la base",
       "step.charge.bullet.b1": "Conecta un **cable USB-C** al puerto en la parte inferior de la batería.",
       "step.charge.bullet.b2": "**LED rojo** = cargando · **LED verde** = carga completa.",
       "step.charge.bullet.b3": "El LED parpadea **5 veces** cuando la batería está baja.",
       "step.load.title": "Coloca el concentrado",
-      "step.load.imageAlt": "Llenado del G Pen Micro+ con concentrado",
+      "step.load.imageAlt": "El tanque del G Pen Micro+ por separado, abierto por arriba",
       "step.load.bullet.b1": "Desenrosca el **ensamble de la boquilla** y luego desenrosca el **tanque**.",
       "step.load.bullet.b2": "Agrega tu concentrado en la **cámara de cerámica** dentro del tanque.",
       "step.load.bullet.b3": "Vuelve a armar el tanque y la boquilla antes de usar.",
@@ -157,8 +158,8 @@
       "step.set-heat.press.p2.action": "Cambiar nivel de calor",
       "step.set-heat.press.p2.sub": "Azul = Bajo · Verde = Medio · Rojo = Alto",
       "step.heat-draw.title": "Calienta e inhala",
-      "step.heat-draw.imageAlt": "Calentamiento e inhalación con el G Pen Micro+",
-      "step.heat-draw.bullet.b1": "El LED **parpadea y luego se queda fijo** cuando la cámara está lista.",
+      "step.heat-draw.imageAlt": "El tanque del G Pen Micro+ con el conector de rosca en la base",
+      "step.heat-draw.bullet.b1": "El LED **parpadea y luego se queda fijo**, y el dispositivo **vibra** cuando la cámara está lista.",
       "step.heat-draw.bullet.b2": "Inhala de forma constante por la boquilla mientras el LED esté fijo.",
       "step.heat-draw.bullet.b3": "El dispositivo se apaga automáticamente tras **5 minutos** de inactividad.",
       "step.heat-draw.press.p1.action": "Calentamiento manual",
@@ -208,7 +209,8 @@
       "faq.f4.question": "El LED parpadea en rojo y verde",
       "faq.f4.answer": "Si el LED parpadea en rojo y verde cinco veces, hay un problema de conexión del tanque. Desenrosca el ensamble de la boquilla y el tanque, limpia la rosca de conexión y vuelve a enroscar bien el tanque.",
       "video.v1.title": "Cómo usar el Micro+",
-      "video.v2.title": "Cómo limpiar el Micro+"
+      "video.v2.title": "Cómo limpiar el Micro+",
+      "step.charge.bullet.b4": "**Carga pasante:** puedes usarlo mientras se carga."
     }
   },
   "DE": {
@@ -224,7 +226,7 @@
       "upgrade_sub": "Zubehör und Ersatzteile für deinen Micro+.",
       "acc1_name": "Tank",
       "acc1_note": "Keramik-Heizplatte und Quarzeinsatz in einem Edelstahlgehäuse für gleichmäßige Hitze und konstanten Geschmack.",
-      "acc_shop": "Kaufen →",
+      "acc_shop": "Kaufen",
       "acc2_name": "Akku",
       "acc2_note": "Wiederaufladbarer 850-mAh-Akku mit haptischem Feedback und USB-C-Ladung.",
       "acc3_name": "Mundstück-Einheit",
@@ -244,12 +246,12 @@
     },
     "content": {
       "step.charge.title": "Aufladen",
-      "step.charge.imageAlt": "USB-C-Ladeanschluss des G Pen Micro+",
+      "step.charge.imageAlt": "Akku des G Pen Micro+ mit der Taste im oberen und dem G-Logo im unteren Bereich",
       "step.charge.bullet.b1": "Stecke ein **USB-C-Kabel** in den Anschluss an der Unterseite des Akkus.",
       "step.charge.bullet.b2": "**Rote LED** = wird geladen · **Grüne LED** = vollständig geladen.",
       "step.charge.bullet.b3": "Die LED blinkt **5-mal**, wenn der Akku schwach ist.",
       "step.load.title": "Befüllen",
-      "step.load.imageAlt": "Befüllen des G Pen Micro+ mit Konzentrat",
+      "step.load.imageAlt": "Der einzelne Tank des G Pen Micro+, oben offen",
       "step.load.bullet.b1": "Schraube die **Mundstück-Einheit** ab und danach den **Tank**.",
       "step.load.bullet.b2": "Gib dein Konzentrat in die **Keramikkammer** im Inneren des Tanks.",
       "step.load.bullet.b3": "Setze Tank und Mundstück vor der Verwendung wieder zusammen.",
@@ -263,8 +265,8 @@
       "step.set-heat.press.p2.action": "Heizstufe wechseln",
       "step.set-heat.press.p2.sub": "Blau = Niedrig · Grün = Mittel · Rot = Hoch",
       "step.heat-draw.title": "Erhitzen & Ziehen",
-      "step.heat-draw.imageAlt": "Erhitzen und Ziehen am G Pen Micro+",
-      "step.heat-draw.bullet.b1": "Die LED **blinkt und leuchtet dann dauerhaft**, sobald die Kammer bereit ist.",
+      "step.heat-draw.imageAlt": "Der Tank des G Pen Micro+ mit dem Gewindeanschluss an der Unterseite",
+      "step.heat-draw.bullet.b1": "Sobald die Kammer bereit ist, **blinkt die LED und leuchtet dann dauerhaft**, und das Gerät **vibriert**.",
       "step.heat-draw.bullet.b2": "Ziehe gleichmäßig am Mundstück, solange die LED dauerhaft leuchtet.",
       "step.heat-draw.bullet.b3": "Das Gerät schaltet sich nach **5 Minuten** Inaktivität automatisch aus.",
       "step.heat-draw.press.p1.action": "Manuelles Heizen",
@@ -314,7 +316,8 @@
       "faq.f4.question": "Die LED blinkt rot und grün",
       "faq.f4.answer": "Blinkt die LED fünfmal rot und grün, liegt ein Verbindungsproblem mit dem Tank vor. Schraube die Mundstück-Einheit und den Tank ab, reinige das Anschlussgewinde und schraube den Tank dann wieder fest auf.",
       "video.v1.title": "Den Micro+ verwenden",
-      "video.v2.title": "Den Micro+ reinigen"
+      "video.v2.title": "Den Micro+ reinigen",
+      "step.charge.bullet.b4": "**Pass-through-Laden:** Du kannst das Gerät benutzen, während es lädt."
     }
   },
   "IT": {
@@ -330,7 +333,7 @@
       "upgrade_sub": "Accessori e ricambi per il tuo Micro+.",
       "acc1_name": "Serbatoio",
       "acc1_note": "Piastra riscaldante in ceramica e rivestimento in quarzo in un involucro di acciaio inossidabile per calore e sapore costanti.",
-      "acc_shop": "Acquista →",
+      "acc_shop": "Acquista",
       "acc2_name": "Batteria",
       "acc2_note": "Batteria ricaricabile da 850 mAh con feedback aptico e ricarica USB-C.",
       "acc3_name": "Gruppo bocchino",
@@ -350,12 +353,12 @@
     },
     "content": {
       "step.charge.title": "Ricarica",
-      "step.charge.imageAlt": "Porta di ricarica USB-C del G Pen Micro+",
+      "step.charge.imageAlt": "Batteria del G Pen Micro+ con il pulsante nella parte alta e il logo G vicino alla base",
       "step.charge.bullet.b1": "Collega un **cavo USB-C** alla porta nella parte inferiore della batteria.",
       "step.charge.bullet.b2": "**LED rosso** = in carica · **LED verde** = carica completa.",
       "step.charge.bullet.b3": "Il LED lampeggia **5 volte** quando la batteria è scarica.",
       "step.load.title": "Riempimento",
-      "step.load.imageAlt": "Inserimento del concentrato nel G Pen Micro+",
+      "step.load.imageAlt": "Il serbatoio del G Pen Micro+ da solo, aperto in alto",
       "step.load.bullet.b1": "Svita il **gruppo bocchino**, quindi svita il **serbatoio**.",
       "step.load.bullet.b2": "Inserisci il tuo concentrato nella **camera in ceramica** all'interno del serbatoio.",
       "step.load.bullet.b3": "Rimonta il serbatoio e il bocchino prima dell'uso.",
@@ -369,8 +372,8 @@
       "step.set-heat.press.p2.action": "Cambia livello di calore",
       "step.set-heat.press.p2.sub": "Blu = Basso · Verde = Medio · Rosso = Alto",
       "step.heat-draw.title": "Riscalda e aspira",
-      "step.heat-draw.imageAlt": "Riscaldamento e aspirazione dal G Pen Micro+",
-      "step.heat-draw.bullet.b1": "Il LED **lampeggia e poi resta fisso** quando la camera è pronta.",
+      "step.heat-draw.imageAlt": "Il serbatoio del G Pen Micro+ con il connettore filettato alla base",
+      "step.heat-draw.bullet.b1": "Il LED **lampeggia e poi resta fisso**, e il dispositivo **vibra** quando la camera è pronta.",
       "step.heat-draw.bullet.b2": "Aspira in modo costante dal bocchino finché il LED è fisso.",
       "step.heat-draw.bullet.b3": "Il dispositivo si spegne automaticamente dopo **5 minuti** di inattività.",
       "step.heat-draw.press.p1.action": "Riscaldamento manuale",
@@ -420,7 +423,8 @@
       "faq.f4.question": "Il LED lampeggia in rosso e verde",
       "faq.f4.answer": "Se il LED lampeggia cinque volte in rosso e verde, c'è un problema di collegamento del serbatoio. Svita il gruppo bocchino e il serbatoio, pulisci la filettatura di collegamento, poi riavvita bene il serbatoio.",
       "video.v1.title": "Come usare il Micro+",
-      "video.v2.title": "Come pulire il Micro+"
+      "video.v2.title": "Come pulire il Micro+",
+      "step.charge.bullet.b4": "**Ricarica pass-through:** puoi usarlo mentre è in carica."
     }
   },
   "FR": {
@@ -436,7 +440,7 @@
       "upgrade_sub": "Accessoires et pièces de rechange pour votre Micro+.",
       "acc1_name": "Réservoir",
       "acc1_note": "Plaque chauffante en céramique et chemise en quartz dans un boîtier en acier inoxydable pour une chaleur et une saveur constantes.",
-      "acc_shop": "Acheter →",
+      "acc_shop": "Acheter",
       "acc2_name": "Batterie",
       "acc2_note": "Batterie rechargeable de 850 mAh avec retour haptique et recharge USB-C.",
       "acc3_name": "Ensemble embout",
@@ -456,12 +460,12 @@
     },
     "content": {
       "step.charge.title": "Recharge",
-      "step.charge.imageAlt": "Port de charge USB-C du G Pen Micro+",
+      "step.charge.imageAlt": "Batterie du G Pen Micro+ avec le bouton dans la partie haute et le logo G près de la base",
       "step.charge.bullet.b1": "Branchez un **câble USB-C** sur le port situé sous la batterie.",
       "step.charge.bullet.b2": "**LED rouge** = en charge · **LED verte** = charge complète.",
       "step.charge.bullet.b3": "La LED clignote **5 fois** lorsque la batterie est faible.",
       "step.load.title": "Remplissage",
-      "step.load.imageAlt": "Remplissage du G Pen Micro+ avec du concentré",
+      "step.load.imageAlt": "Réservoir du G Pen Micro+ seul, ouvert sur le dessus",
       "step.load.bullet.b1": "Dévissez l'**ensemble embout**, puis dévissez le **réservoir**.",
       "step.load.bullet.b2": "Déposez votre concentré dans la **chambre en céramique** à l'intérieur du réservoir.",
       "step.load.bullet.b3": "Remontez le réservoir et l'embout avant l'utilisation.",
@@ -475,8 +479,8 @@
       "step.set-heat.press.p2.action": "Changer le niveau de chaleur",
       "step.set-heat.press.p2.sub": "Bleu = Faible · Vert = Moyen · Rouge = Élevé",
       "step.heat-draw.title": "Chauffe et inhalation",
-      "step.heat-draw.imageAlt": "Chauffe et inhalation avec le G Pen Micro+",
-      "step.heat-draw.bullet.b1": "La LED **clignote puis reste fixe** lorsque la chambre est prête.",
+      "step.heat-draw.imageAlt": "Réservoir du G Pen Micro+ avec le connecteur fileté à sa base",
+      "step.heat-draw.bullet.b1": "La LED **clignote puis reste fixe**, et l'appareil **vibre** lorsque la chambre est prête.",
       "step.heat-draw.bullet.b2": "Aspirez de manière régulière à travers l'embout tant que la LED est fixe.",
       "step.heat-draw.bullet.b3": "L'appareil s'éteint automatiquement après **5 minutes** d'inactivité.",
       "step.heat-draw.press.p1.action": "Chauffe manuelle",
@@ -526,7 +530,8 @@
       "faq.f4.question": "La LED clignote en rouge et vert",
       "faq.f4.answer": "Si la LED clignote cinq fois en rouge et vert, il y a un problème de connexion du réservoir. Dévissez l'ensemble embout et le réservoir, nettoyez le filetage de connexion, puis revissez bien le réservoir.",
       "video.v1.title": "Utiliser le Micro+",
-      "video.v2.title": "Nettoyer le Micro+"
+      "video.v2.title": "Nettoyer le Micro+",
+      "step.charge.bullet.b4": "**Recharge pass-through :** vous pouvez l'utiliser pendant qu'il se recharge."
     }
   },
   "PT": {
@@ -542,7 +547,7 @@
       "upgrade_sub": "Acessórios e peças de reposição para o seu Micro+.",
       "acc1_name": "Tanque",
       "acc1_note": "Placa de aquecimento de cerâmica e revestimento de quartzo em um invólucro de aço inoxidável para calor e sabor consistentes.",
-      "acc_shop": "Comprar →",
+      "acc_shop": "Comprar",
       "acc2_name": "Bateria",
       "acc2_note": "Bateria recarregável de 850 mAh com resposta tátil e carregamento por USB-C.",
       "acc3_name": "Conjunto do bocal",
@@ -562,12 +567,12 @@
     },
     "content": {
       "step.charge.title": "Carregar",
-      "step.charge.imageAlt": "Porta de carregamento USB-C do G Pen Micro+",
+      "step.charge.imageAlt": "Bateria do G Pen Micro+ com o botão perto do topo e o logo G perto da base",
       "step.charge.bullet.b1": "Conecte um **cabo USB-C** à porta na parte inferior da bateria.",
       "step.charge.bullet.b2": "**LED vermelho** = carregando · **LED verde** = totalmente carregada.",
       "step.charge.bullet.b3": "O LED pisca **5 vezes** quando a bateria está fraca.",
       "step.load.title": "Abastecer",
-      "step.load.imageAlt": "Colocando concentrado no G Pen Micro+",
+      "step.load.imageAlt": "O tanque do G Pen Micro+ separado, aberto em cima",
       "step.load.bullet.b1": "Desrosqueie o **conjunto do bocal** e, em seguida, o **tanque**.",
       "step.load.bullet.b2": "Coloque o seu concentrado na **câmara de cerâmica** dentro do tanque.",
       "step.load.bullet.b3": "Monte novamente o tanque e o bocal antes de usar.",
@@ -581,8 +586,8 @@
       "step.set-heat.press.p2.action": "Alternar nível de calor",
       "step.set-heat.press.p2.sub": "Azul = Baixo · Verde = Médio · Vermelho = Alto",
       "step.heat-draw.title": "Aquecer e tragar",
-      "step.heat-draw.imageAlt": "Aquecendo e tragando pelo G Pen Micro+",
-      "step.heat-draw.bullet.b1": "O LED **pisca e depois fica aceso de forma contínua** quando a câmara está pronta.",
+      "step.heat-draw.imageAlt": "O tanque do G Pen Micro+ com o conector de rosca na base",
+      "step.heat-draw.bullet.b1": "O LED **pisca e depois fica aceso de forma contínua**, e o dispositivo **vibra** quando a câmara está pronta.",
       "step.heat-draw.bullet.b2": "Trague de forma constante pelo bocal enquanto o LED estiver aceso de forma contínua.",
       "step.heat-draw.bullet.b3": "O dispositivo desliga automaticamente após **5 minutos** de inatividade.",
       "step.heat-draw.press.p1.action": "Aquecimento manual",
@@ -632,7 +637,8 @@
       "faq.f4.question": "O LED pisca em vermelho e verde",
       "faq.f4.answer": "Se o LED piscar em vermelho e verde cinco vezes, há um problema de conexão do tanque. Desrosqueie o conjunto do bocal e o tanque, limpe as roscas de conexão e depois rosqueie o tanque de volta com firmeza.",
       "video.v1.title": "Como usar o Micro+",
-      "video.v2.title": "Como limpar o Micro+"
+      "video.v2.title": "Como limpar o Micro+",
+      "step.charge.bullet.b4": "**Carregamento pass-through:** você pode usar o dispositivo enquanto ele carrega."
     }
   },
   "DA": {
@@ -648,7 +654,7 @@
       "upgrade_sub": "Tilbehør og reservedele til din Micro+.",
       "acc1_name": "Tank",
       "acc1_note": "Keramisk varmeplade og kvartsindsats i et hus af rustfrit stål for ensartet varme og smag.",
-      "acc_shop": "Køb →",
+      "acc_shop": "Køb",
       "acc2_name": "Batteri",
       "acc2_note": "Genopladeligt 850 mAh-batteri med haptisk feedback og USB-C-opladning.",
       "acc3_name": "Komplet mundstykke",
@@ -668,12 +674,12 @@
     },
     "content": {
       "step.charge.title": "Oplad",
-      "step.charge.imageAlt": "USB-C-ladeporten på G Pen Micro+",
+      "step.charge.imageAlt": "Batteriet til G Pen Micro+ med knappen nær toppen og G-logoet nær bunden",
       "step.charge.bullet.b1": "Sæt et **USB-C-kabel** i porten i bunden af batteriet.",
       "step.charge.bullet.b2": "**Rød LED** = oplader · **Grøn LED** = fuldt opladet.",
       "step.charge.bullet.b3": "LED'en blinker **5 gange**, når batteriniveauet er lavt.",
       "step.load.title": "Fyld",
-      "step.load.imageAlt": "Påfyldning af koncentrat i G Pen Micro+",
+      "step.load.imageAlt": "Tanken til G Pen Micro+ alene, åben foroven",
       "step.load.bullet.b1": "Skru det **komplette mundstykke** af, og skru derefter **tanken** af.",
       "step.load.bullet.b2": "Kom dit koncentrat i det **keramiske kammer** inde i tanken.",
       "step.load.bullet.b3": "Saml tanken og mundstykket igen før brug.",
@@ -687,8 +693,8 @@
       "step.set-heat.press.p2.action": "Skift varmeniveau",
       "step.set-heat.press.p2.sub": "Blå = lav · Grøn = mellem · Rød = høj",
       "step.heat-draw.title": "Opvarm & inhalér",
-      "step.heat-draw.imageAlt": "Opvarmning og træk fra G Pen Micro+",
-      "step.heat-draw.bullet.b1": "LED'en **blinker og lyser derefter konstant**, når kammeret er klar.",
+      "step.heat-draw.imageAlt": "Tanken til G Pen Micro+ med gevindtilslutningen i bunden",
+      "step.heat-draw.bullet.b1": "LED'en **blinker og lyser derefter konstant**, og enheden **vibrerer**, når kammeret er klar.",
       "step.heat-draw.bullet.b2": "Træk jævnt gennem mundstykket, mens LED'en lyser konstant.",
       "step.heat-draw.bullet.b3": "Enheden slukker automatisk efter **5 minutter** uden aktivitet.",
       "step.heat-draw.press.p1.action": "Manuel opvarmning",
@@ -738,7 +744,8 @@
       "faq.f4.question": "LED'en blinker rødt og grønt",
       "faq.f4.answer": "Blinker LED'en rødt og grønt fem gange, er der et problem med tankens tilslutning. Skru det komplette mundstykke og tanken af, rens tilslutningsgevindet, og skru derefter tanken godt på igen.",
       "video.v1.title": "Sådan bruger du Micro+",
-      "video.v2.title": "Sådan rengør du Micro+"
+      "video.v2.title": "Sådan rengør du Micro+",
+      "step.charge.bullet.b4": "**Pass-through-opladning:** Du kan bruge den, mens den oplader."
     }
   },
   "SV": {
@@ -754,7 +761,7 @@
       "upgrade_sub": "Tillbehör och reservdelar till din Micro+.",
       "acc1_name": "Tank",
       "acc1_note": "Keramisk värmeplatta och kvartsinsats i ett hölje av rostfritt stål för jämn värme och smak.",
-      "acc_shop": "Köp →",
+      "acc_shop": "Köp",
       "acc2_name": "Batteri",
       "acc2_note": "Laddningsbart batteri på 850 mAh med haptisk feedback och USB-C-laddning.",
       "acc3_name": "Komplett munstycke",
@@ -774,12 +781,12 @@
     },
     "content": {
       "step.charge.title": "Ladda",
-      "step.charge.imageAlt": "USB-C-laddporten på G Pen Micro+",
+      "step.charge.imageAlt": "Batteriet till G Pen Micro+ med knappen upptill och G-logotypen nertill",
       "step.charge.bullet.b1": "Anslut en **USB-C-kabel** till porten i botten av batteriet.",
       "step.charge.bullet.b2": "**Röd LED** = laddar · **Grön LED** = fulladdad.",
       "step.charge.bullet.b3": "LED-lampan blinkar **5 gånger** när batteriet är svagt.",
       "step.load.title": "Fyll på",
-      "step.load.imageAlt": "Påfyllning av koncentrat i G Pen Micro+",
+      "step.load.imageAlt": "Enbart tanken till G Pen Micro+, öppen upptill",
       "step.load.bullet.b1": "Skruva av **munstycksenheten** och skruva sedan av **tanken**.",
       "step.load.bullet.b2": "Lägg ditt koncentrat i den **keramiska kammaren** inuti tanken.",
       "step.load.bullet.b3": "Sätt ihop tanken och munstycket igen före användning.",
@@ -793,8 +800,8 @@
       "step.set-heat.press.p2.action": "Växla värmeläge",
       "step.set-heat.press.p2.sub": "Blå = Låg · Grön = Medel · Röd = Hög",
       "step.heat-draw.title": "Värm & dra",
-      "step.heat-draw.imageAlt": "Uppvärmning och drag från G Pen Micro+",
-      "step.heat-draw.bullet.b1": "LED-lampan **blinkar och lyser sedan med fast sken** när kammaren är redo.",
+      "step.heat-draw.imageAlt": "Tanken till G Pen Micro+ med den gängade anslutningen nertill",
+      "step.heat-draw.bullet.b1": "LED-lampan **blinkar och lyser sedan med fast sken**, och enheten **vibrerar** när kammaren är redo.",
       "step.heat-draw.bullet.b2": "Dra jämnt genom munstycket medan LED-lampan lyser med fast sken.",
       "step.heat-draw.bullet.b3": "Enheten stängs av automatiskt efter **5 minuter** utan aktivitet.",
       "step.heat-draw.press.p1.action": "Manuell värme",
@@ -844,7 +851,8 @@
       "faq.f4.question": "LED-lampan blinkar rött och grönt",
       "faq.f4.answer": "Om LED-lampan blinkar rött och grönt fem gånger är det problem med tankens anslutning. Skruva av munstycksenheten och tanken, rengör anslutningsgängorna och skruva sedan tillbaka tanken ordentligt.",
       "video.v1.title": "Så använder du Micro+",
-      "video.v2.title": "Så rengör du Micro+"
+      "video.v2.title": "Så rengör du Micro+",
+      "step.charge.bullet.b4": "**Pass-through-laddning:** du kan använda den medan den laddas."
     }
   },
   "PL": {
@@ -860,7 +868,7 @@
       "upgrade_sub": "Akcesoria i części zamienne do Micro+.",
       "acc1_name": "Zbiornik",
       "acc1_note": "Ceramiczna płytka grzewcza i kwarcowa wkładka w obudowie ze stali nierdzewnej zapewniają równomierne grzanie i stały smak.",
-      "acc_shop": "Kup →",
+      "acc_shop": "Kup",
       "acc2_name": "Bateria",
       "acc2_note": "Bateria wielokrotnego ładowania 850 mAh z sygnalizacją wibracyjną i ładowaniem przez USB-C.",
       "acc3_name": "Ustnik (komplet)",
@@ -880,12 +888,12 @@
     },
     "content": {
       "step.charge.title": "Ładowanie",
-      "step.charge.imageAlt": "Port ładowania USB-C w G Pen Micro+",
+      "step.charge.imageAlt": "Bateria G Pen Micro+ z przyciskiem u góry i logo G u dołu",
       "step.charge.bullet.b1": "Podłącz **kabel USB-C** do portu na spodzie baterii.",
       "step.charge.bullet.b2": "**Czerwona dioda LED** = ładowanie · **Zielona dioda LED** = pełne naładowanie.",
       "step.charge.bullet.b3": "Gdy bateria jest słaba, dioda LED miga **5 razy**.",
       "step.load.title": "Napełnianie",
-      "step.load.imageAlt": "Nakładanie koncentratu do G Pen Micro+",
+      "step.load.imageAlt": "Sam zbiornik G Pen Micro+, otwarty u góry",
       "step.load.bullet.b1": "Odkręć **cały ustnik**, a następnie odkręć **zbiornik**.",
       "step.load.bullet.b2": "Nałóż koncentrat do **ceramicznej komory** wewnątrz zbiornika.",
       "step.load.bullet.b3": "Przed użyciem złóż z powrotem zbiornik i ustnik.",
@@ -899,8 +907,8 @@
       "step.set-heat.press.p2.action": "Zmień poziom grzania",
       "step.set-heat.press.p2.sub": "Niebieski = niski · Zielony = średni · Czerwony = wysoki",
       "step.heat-draw.title": "Grzanie i zaciąganie",
-      "step.heat-draw.imageAlt": "Grzanie i zaciąganie się przez G Pen Micro+",
-      "step.heat-draw.bullet.b1": "Dioda LED **miga, a gdy komora jest gotowa, świeci stale**.",
+      "step.heat-draw.imageAlt": "Zbiornik G Pen Micro+ z gwintowanym złączem u dołu",
+      "step.heat-draw.bullet.b1": "Gdy komora jest gotowa, dioda LED **przestaje migać i świeci stale**, a urządzenie **wibruje**.",
       "step.heat-draw.bullet.b2": "Zaciągaj się równomiernie przez ustnik, gdy dioda LED świeci stale.",
       "step.heat-draw.bullet.b3": "Urządzenie wyłącza się automatycznie po **5 minutach** bezczynności.",
       "step.heat-draw.press.p1.action": "Grzanie ręczne",
@@ -950,7 +958,8 @@
       "faq.f4.question": "Dioda LED miga na czerwono i zielono",
       "faq.f4.answer": "Pięciokrotne miganie na czerwono i zielono oznacza problem z połączeniem zbiornika. Odkręć cały ustnik i zbiornik, wyczyść gwinty połączenia, a następnie mocno wkręć zbiornik z powrotem.",
       "video.v1.title": "Jak używać Micro+",
-      "video.v2.title": "Jak czyścić Micro+"
+      "video.v2.title": "Jak czyścić Micro+",
+      "step.charge.bullet.b4": "**Ładowanie pass-through:** możesz używać urządzenia podczas ładowania."
     }
   }
 }

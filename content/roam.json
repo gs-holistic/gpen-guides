@@ -38,15 +38,15 @@
       "bullets": [
         {
           "id": "b1",
-          "text": "Fill the **glass tube** with water, no higher than the **etched water line**."
+          "text": "Gently pull the **battery** up and away from the mouthpiece, then pull the **mouthpiece** up off the **glass tube**. Fill the tube with water, no higher than the **etched water line**, and put it back together."
         },
         {
           "id": "b2",
-          "text": "Place your concentrate onto the **heating element** in the quartz tank with the included G Pen tool."
+          "text": "Flip up the lid and place your concentrate in the **center of the quartz dish** with the included G Pen tool."
         },
         {
           "id": "b3",
-          "text": "Put the **tank cover** back on before you heat."
+          "text": "Close the lid, with the **tank cover** in place, before you heat."
         }
       ],
       "press": [],
@@ -131,7 +131,7 @@
         },
         {
           "id": "b2",
-          "text": "The Roam **vibrates** when it reaches your temperature. Start drawing from the mouthpiece."
+          "text": "The Roam vibrates once when it starts heating. When it's ready, it **vibrates again and shows a thumbs up**. Start drawing from the mouthpiece."
         },
         {
           "id": "b3",
@@ -288,6 +288,16 @@
       "id": "f5",
       "question": "How long does a charge last?",
       "answer": "A full charge gives about 15 automatic heat sessions. Charging takes less than 90 minutes with a 1A charger, and the battery level shows on the LED screen."
+    },
+    {
+      "id": "f6",
+      "question": "Airflow feels blocked",
+      "answer": "Let it cool, then take out the quartz tank, the tank cover, the steel air path inside the lid and the silicone airflow strip. Soak all of these parts except the silicone strip in isopropyl alcohol (ISO) for at least an hour, and wipe the strip with a cotton swab and ISO. Let it all dry, put it back together and run it once on MAX to burn off any leftover alcohol. To prevent clogs, keep loads no bigger than a couple of grains of rice."
+    },
+    {
+      "id": "f7",
+      "question": "It won't heat",
+      "answer": "A flashing empty battery on the screen means it needs a charge. If it's charged, take out the tank and tank cover, line up the tab on the bottom of the tank with the notch in the cover so it sits flat, and put them back with the tab facing the mouthpiece and the front of the cover flush with the battery. If it still won't heat, contact G Pen support."
     }
   ],
   "videos": []
