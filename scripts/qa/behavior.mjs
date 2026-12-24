@@ -70,11 +70,12 @@ const tests = {
       ok("nav tap to #" + id + " lands on its heading, focused and marked", at.focus && at.marked && at.top >= at.bar - 2 && at.top < at.bar + 90, at);
     }
     await done("nav taps", q);
-    let p = await open("/dash-plus/#faq-3");
+    let p = await open("/dash-plus/#faq-3"); await sleep(1200);   // the page scrolls there smoothly
     ok("#faq-3 opens and is on screen", await p.eval(`(()=>{const e=document.getElementById("faq-3"),r=e.getBoundingClientRect(),t=(document.querySelector("header,.bar")||{getBoundingClientRect:()=>({bottom:0})}).getBoundingClientRect().bottom;return (e.open||e.closest("details[open]")!==null)&&r.top>=0&&r.top<innerHeight})()`)); await p.close();
     p = await open("/dash-plus/#50%"); await p.click("#guides-btn"); await sleep(300); await p.key("Escape"); await sleep(400);
     ok("a malformed #hash breaks nothing", await p.eval(`document.getElementById("product-sheet").hidden`) && !p.log.errors.length, p.log.errors); await p.close();
     for (const [from, want] of [["/HYDOUT/", "/hydout/"], ["/dashplus", "/dash-plus/"], ["/es/Micro2/", "/es/micro-ii/"], ["/en/hydout/", "/hydout/?lang=en"], ["/ES/", "/es/"], ["/pt-br/melt/", "/pt/melt/"], ["/hydout.", "/hydout/"], ["/hydout.html", "/hydout/"], ["/g-pen-hydout/", "/hydout/"], ["/dash%20ii/", "/dash-ii/"], ["/dash_ii/", "/dash-ii/"], ["/constructor/", "/constructor/"], ["/nope/", "/nope/"]]) {
+      if (srv && from !== from.toLowerCase()) continue;   // a Mac's disk ignores case; the live site doesn't
       p = await open(from, { lang: (want.match(/^\/(es|pt)\//) || [])[1] || "en-US" }); ok(from + " goes to " + want, (await p.path()) === want, await p.path()); await p.close();
     }
   },
@@ -85,5 +86,6 @@ const tests = {
   },
 };
 const only = process.env.ONLY?.split(",");
-await Promise.all(Object.entries(tests).filter(([k]) => !only || only.includes(k)).map(([k, f]) => f().catch((e) => ok(k + " ran to the end", false, e.message))));
+// one group at a time: Chrome slows the timers of tabs in the background
+for (const [k, f] of Object.entries(tests)) if (!only || only.includes(k)) await f().catch((e) => ok(k + " ran to the end", false, e.message));
 await b.close(); srv?.close(); console.log(`${n - bad} of ${n} checks passed`); process.exitCode = bad ? 1 : 0;
