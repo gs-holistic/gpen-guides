@@ -594,19 +594,39 @@ def translate_static(html: str, strings: dict) -> str:
     return html
 
 
-def set_lang_ui(html: str, lang: str) -> str:
-    """Language pill + menu showing `lang` as the current choice."""
-    html = re.sub(r'(<span class="lang-code" id="lang-code">)EN(</span>)', r"\g<1>%s\2" % lang, html)
-    check = re.search(r'<svg class="lcheck".*?</svg>', html).group(0)
-    def opt(m):
-        li = m.group(0).replace(check, "")
-        li = li.replace('aria-selected="true"', 'aria-selected="false"').replace(' class="lang-opt active"', ' class="lang-opt"')
-        if f'data-lang="{lang}"' in li:
-            li = (li.replace('aria-selected="false"', 'aria-selected="true"')
-                    .replace(' class="lang-opt"', ' class="lang-opt active"')
-                    .replace("</li>", check + "</li>"))
-        return li
-    return re.sub(r'<li role="option" data-lang="[A-Z]{2}".*?</li>', opt, html)
+# (label, name) in menu order; English first, then LANG_PAGES
+LANG_LABELS = {"EN": "English", "ES": "Español", "DE": "Deutsch", "IT": "Italiano", "FR": "Français",
+               "PT": "Português (Brasil)", "SV": "Svenska", "PL": "Polski", "DA": "Dansk"}
+LANG_CHECK = ('<svg class="lcheck" viewBox="0 0 14 10" fill="none" stroke="currentColor" stroke-width="2" '
+              'stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="1,5 5,9 13,1"/></svg>')
+
+
+def lang_urls(path: str, here: str | None) -> dict:
+    """This page's address in every language, relative to `here`; here=None (the offline
+    copies, which can sit anywhere) gives full addresses."""
+    paths = {"EN": "/" + path, **{k: f"/{f}/{path}" for k, f, _ in LANG_PAGES}}
+    if here is None:
+        return {k: BASE_URL.rstrip("/") + v for k, v in paths.items()}
+    rel = {k: posixpath.relpath(v, here) for k, v in paths.items()}
+    return {k: "./" if v == "." else v + "/" for k, v in rel.items()}
+
+
+def set_lang_ui(html: str, lang: str, path: str, here: str | None) -> str:
+    """Language pill showing `lang`, and the menu: a plain link to this page in each language,
+    so it works for search engines, assistants and "open in new tab". Runs after relocate(),
+    which would otherwise point the English link back at the current language."""
+    html = re.sub(r'(<span class="lang-code" id="lang-code">)[A-Z]{2}(</span>)', r"\g<1>%s\2" % lang, html)
+    urls, rows = lang_urls(path, here), []
+    for key, name in LANG_LABELS.items():
+        on, code = key == lang, LANG_NAMES[key]
+        rows.append(f'          <li><a class="lang-opt{" active" if on else ""}" href="{urls[key]}" hreflang="{code}" data-lang="{key}"'
+                    f'{" aria-current=" + chr(34) + "true" + chr(34) if on else ""}><span class="lc" aria-hidden="true">{key}</span>'
+                    f'<span class="ll" lang="{code}">{name}</span>{LANG_CHECK if on else ""}</a></li>')
+    html, n = re.subn(r'(<ul class="lang-drop"[^>]*>).*?(</ul>)',
+                      lambda m: m.group(1) + "\n" + "\n".join(rows) + "\n        " + m.group(2), html, flags=re.S)
+    if n != 1:
+        raise ContentError(f"/{path}: expected one language menu, found {n}")
+    return html
 
 
 _SKIP_URL = re.compile(r"^(?:[a-z][a-z0-9+.-]*:|//|#|$)", re.I)
@@ -649,9 +669,7 @@ def lang_switch_script(lang: str, path: str, here: str, save: bool = True) -> st
     """On a language page the menu goes to the other language's page instead of translating
     in place, so the address always matches what's on screen. The visit also counts as a
     choice: the English pages open in this language from now on (same rule as ?lang=)."""
-    urls = {"EN": posixpath.relpath("/" + path, here)}
-    urls.update({k: posixpath.relpath(f"/{f}/{path}", here) for k, f, _ in LANG_PAGES})
-    urls = {k: ("./" if v == "." else v + "/") for k, v in urls.items()}
+    urls = lang_urls(path, here)
     # ?lang=en on the way to English, so the choice holds even where storage is blocked
     # (the English page would otherwise send the visitor back by their browser language)
     return ("<script>(function(){var P='%s',U=%s;%s"
@@ -662,7 +680,7 @@ def lang_switch_script(lang: str, path: str, here: str, save: bool = True) -> st
                # storage blocked: carry ?lang=en along, or the next guide opens in the browser's language
                "if(P==='EN'&&/[?&]lang=en\\b/i.test(location.search)){try{localStorage.getItem('gpen-lang')}catch(e){"
                "[].forEach.call(document.querySelectorAll('a[href]'),function(a){"
-               "if(a.host===location.host&&a.getAttribute('href')[0]!=='#'&&!a.search)a.search='?lang=en'})}}"))
+               "if(a.host===location.host&&a.getAttribute('href')[0]!=='#'&&!a.search&&!a.hreflang)a.search='?lang=en'})}}"))
 
 
 def localize_content(content: dict, leaf: dict) -> dict:
@@ -747,7 +765,6 @@ def write_lang_pages(pre: str, path: str, translations: dict, meta_key: str, tit
         if key == "FR":   # French spacing before : ; ? !
             title, desc = (re.sub(r" ([:;?!])", "\u00a0\\1", x) for x in (title, desc))
         page = translate_static(pre, strings)
-        page = set_lang_ui(page, key)
         page = page.replace('<html lang="en"', f'<html lang="{hreflang}"', 1)
         page = re.sub(r"<title>.*?</title>", f"<title>{htmllib.escape(title, quote=False)}</title>", page, count=1, flags=re.S)
         page = DESC_RE.sub(lambda m: m.group(0).replace(m.group(1), htmllib.escape(desc, quote=True)), page, count=1)
@@ -755,7 +772,7 @@ def write_lang_pages(pre: str, path: str, translations: dict, meta_key: str, tit
         # opening a /pl/ link someone shared isn't a choice: only the menu (or ?lang=) saves one
         page = page.replace("</body>", lang_switch_script(key, path, here, save=False) + "</body>", 1)
         page = inject_core(page, head_for(key, folder, title, desc))
-        page = relocate(page, "/" + path, here, page_paths, folder)
+        page = set_lang_ui(relocate(page, "/" + path, here, page_paths, folder), key, path, here)
         left = sorted(set(re.findall(r"\{\{[^{}]{1,60}\}\}", page)))
         if left:
             raise ContentError(f"{folder}/{path}index.html still contains {', '.join(left)}")
@@ -1204,6 +1221,8 @@ def _build_product(slug, spec, template, content, body, out_dir, img_dir) -> Non
     hosted = inject_core(hosted, core_head("../", False, canonical, title, desc, og_image, jsonld=ld,
                                            alts=alternates(f"{slug}/"), lang_path=f"{slug}/"))
     offline = inject_core(offline, core_head("../", True, canonical, title, desc, og_image, noindex=True))
+    hosted = set_lang_ui(hosted, "EN", f"{slug}/", f"/{slug}/")
+    offline = set_lang_ui(offline, "EN", f"{slug}/", None)
 
     # Any {{...}} left means a placeholder nothing filled (a missing image key, a typo):
     # fail loudly rather than publish a broken image or a literal "{{X}}".
@@ -1279,8 +1298,10 @@ def build_index() -> None:
     legacy_section = ""
     if legacy_html:
         legacy_section = (
-            '\n    <details class="legacy">\n'
-            f'      <summary><h2 data-i18n="legacy_title">{LEGACY_LABEL}</h2></summary>\n'
+            # the heading sits outside <summary>: some screen readers drop one inside it
+            f'\n    <h2 class="sr-only" data-i18n="legacy_title">{LEGACY_LABEL}</h2>\n'
+            '    <details class="legacy">\n'
+            f'      <summary data-i18n="legacy_title">{LEGACY_LABEL}</summary>\n'
             '      <div class="grid">\n' + "\n".join(legacy_html) + "\n      </div>\n"
             "    </details>"
         )
@@ -1300,7 +1321,7 @@ def build_index() -> None:
     og_image = share_image("home")
     index = inject_core(page, core_head("", False, BASE_URL, title, desc, og_image, jsonld=index_jsonld(title, desc),
                                         alts=alternates(""), lang_path=""))
-    write(ROOT / "index.html", index)
+    write(ROOT / "index.html", set_lang_ui(index, "EN", "", "/"))
 
     # /es/, /de/ ... home pages
     use = {k: v.get("shell", {}).get("nav_use", "How to use") for k, v in (load_i18n("hydout") or {}).items()}
@@ -1321,7 +1342,7 @@ def build_index() -> None:
     # the not-found message comes first, above the home page's heading and intro
     nf = nf.replace('<header class="intro wrap">', '<header class="intro wrap">\n    ' + notice.strip(), 1)
     nf = inject_core(nf, core_head("", False, BASE_URL, "Page not found: G Pen Product Guides", desc, None, noindex=True))
-    write(ROOT / "404.html", nf)
+    write(ROOT / "404.html", set_lang_ui(nf, "EN", "", "/"))
 
 
 # ─────────────────────────────────────────────────────────────────────────────────────
@@ -1455,7 +1476,7 @@ def build_identify() -> None:
     page = inject_core(page, core_head("../", False, url, title, desc, og_image,
                                        jsonld=jsonld(title, desc, "en", "", "G Pen Product Guides"),
                                        alts=alternates("identify/"), lang_path="identify/"))
-    write(ROOT / "identify" / "index.html", page)
+    write(ROOT / "identify" / "index.html", set_lang_ui(page, "EN", "identify/", "/identify/"))
 
     core_t = merge_translations(None)
     def head_for(key, folder, t, d):

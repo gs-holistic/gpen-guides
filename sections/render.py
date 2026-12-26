@@ -193,9 +193,9 @@ IMG_REF_RE = re.compile(r"\{\{img:([^}]+)\}\}")
 
 
 def _img_tag(token, alt, indent, num=99, alt_key=None):
-    # Steps 1 and 2 are on screen when a phone opens the page (step 2's photo is usually the
-    # largest paint), so they load right away; step 1 gets download priority. The rest stay lazy.
-    load = ' fetchpriority="high"' if num == 1 else ('' if num == 2 else ' loading="lazy"')
+    # Steps 1 and 2 are on screen when a phone opens the page, and either photo can be the
+    # largest paint (it depends on the guide and the language): both load first. The rest stay lazy.
+    load = ' fetchpriority="high"' if num <= 2 else ' loading="lazy"'
     # alt_key: the i18n key that translates the alt text (screen readers read it)
     tr = f' data-i18n-attr="alt:{alt_key}"' if alt_key else ""
     return f'{indent}<div class="step-circle"><img src="{img_ref(token)}" alt="{alt}"{tr}{load}></div>'
@@ -312,12 +312,13 @@ def render_faq_item(item, leaf_lookup, num=1):
 def _video_card(video, num, leaf_lookup):
     id_prefix = f"video.{video['id']}"
     title = _leaf(leaf_lookup, f"{id_prefix}.title", video["title"])
-    hash_attr = ""
+    hash_attr = hash_query = ""
     if video.get("vimeoHash"):
         hash_attr = f' data-vimeo-hash="{video["vimeoHash"]}"'
+        hash_query = f'?h={video["vimeoHash"]}'
     card = _fill(
         _partial("video-card"),
-        VIMEO_ID=video["vimeoId"], HASH_ATTR=hash_attr,
+        VIMEO_ID=video["vimeoId"], HASH_ATTR=hash_attr, HASH_QUERY=hash_query,
         THUMB=img_ref(video["thumb"]),
         TITLE=render_inline(title, quote=True),
         TITLE_KEY=f"vid{num}_title",

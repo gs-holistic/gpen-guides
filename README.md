@@ -45,7 +45,7 @@ is wired, for reference:
 Every page is also published pre-translated at its own address: `/es/`, `/de/`, `/it/`,
 `/fr/`, `/pt/`, `/sv/`, `/pl/`, `/da/` + the same path (help.gpen.com/es/hydout/). These are what search engines
 index in each language (hreflang links tie the nine versions together); their language menu
-goes to the matching address. The English pages, the ones the QR codes open, carry no
+is a list of plain links to the matching addresses, written by `set_lang_ui()` in `build.py`. The English pages, the ones the QR codes open, carry no
 translations: a small script in their `<head>` sends a visitor whose language is another
 (`?lang=` > saved choice > browser language) to that language's page before anything
 paints, keeping any `?store=` and `#anchor`. Their language menu navigates too (to English
@@ -157,7 +157,7 @@ sites (gpen.com, assets.gpen.com, training.gpen.com):
 ```
 src/core/core.css     shared rules + fixes; inlined AFTER each template's own <style>, so it wins ties
 src/core/guide.js     page behavior: sticky header, section spy, language menu, All-guides
-                      sheet, video player (focus handling, Escape, scroll lock)
+                      sheet, video player (both native <dialog>s)
 src/i18n-runtime.js   applies the visitor's language (?lang= > saved choice > browser)
 src/core/fonts.css    self-hosted Kanit + Lato (woff2 in src/core/fonts/, published to /core/)
 src/core/favicon.svg, apple-touch-icon.png
@@ -195,9 +195,12 @@ script or by hand in `i18n/<product>.json` (update the EN block there too).
 
 ```bash
 python3 scripts/qa/static.py            # links, anchors, hreflang, structured data (1 second)
-node scripts/qa/behavior.mjs            # clicks through it like a customer (needs Chrome)
+node scripts/qa/behavior.mjs            # clicks through it like a customer (see below)
 node scripts/qa/sweep.mjs --shard 0/3   # layout at 5 widths; run shards 0/3, 1/3 and 2/3
 ```
+
+The last two use Playwright's separate headless browser (`npx playwright install chromium`),
+never the Chrome app: a hidden copy of it running stops the real one from opening.
 
 `gen_i18n.py` needs the `claude` CLI signed in (it translates via Claude). It only
 sends strings whose English changed, keyed by each item's stable ID, so editing or

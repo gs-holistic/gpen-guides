@@ -5,14 +5,18 @@
 // Chrome picks its own debugging port, so runs never collide with another Chrome.
 import { spawn } from "node:child_process";
 import { mkdtemp, rm, readFile, writeFile } from "node:fs/promises";
-import { createReadStream, statSync } from "node:fs";
+import { createReadStream, existsSync, readdirSync, statSync } from "node:fs";
 import { createServer } from "node:http";
-import { tmpdir } from "node:os";
+import { homedir, tmpdir } from "node:os";
 import { join, extname, resolve } from "node:path";
 import { createGzip } from "node:zlib";
 
 export const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
-const CHROME = "/Applications/Google Chrome.app/Contents/MacOS/Google Chrome";
+// Never the Chrome people use: while a hidden copy of it runs, macOS won't open theirs.
+// Playwright's separate headless build (npx playwright install chromium), or $QA_CHROME.
+const PW = join(homedir(), "Library/Caches/ms-playwright");
+const CHROME = process.env.QA_CHROME || readdirSync(PW).filter((d) => d.startsWith("chromium_headless_shell-")).sort().reverse()
+  .map((d) => join(PW, d, "chrome-headless-shell-mac-arm64/chrome-headless-shell")).find(existsSync);
 const IPHONE = "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.0 Mobile/15E148 Safari/604.1";
 
 // Static server for a folder, shaped like GitHub Pages: /dir -> /dir/, 404.html, gzip.
@@ -74,6 +78,8 @@ export async function launch(args = []) {
       async goto(url, quiet) { loaded = false; pending.clear(); last = Date.now(); await s("Page.navigate", { url }); await P.idle(quiet); },
       // A real click in the middle of the element (what a person would hit, overlays included).
       async click(sel) { const r = await ev(`(()=>{const e=document.querySelector(${JSON.stringify(sel)});if(!e)return null;e.scrollIntoView({block:"center",behavior:"instant"});const b=e.getBoundingClientRect(),x=b.x+b.width/2,y=b.y+b.height/2,t=document.elementFromPoint(x,y);return{x,y,hit:!!t&&(e.contains(t)||t.contains(e)),top:t&&(t.tagName+"."+t.className)}})()`); if (!r) throw new Error("no element " + sel); await mouse("mouseMoved", r.x, r.y); await mouse("mousePressed", r.x, r.y); await mouse("mouseReleased", r.x, r.y); await sleep(60); return r; },
+      // a press and release at a point on the screen, whatever is there
+      async tap(x, y) { await mouse("mousePressed", x, y); await mouse("mouseReleased", x, y); },
       async key(key, code = key, vk = { Tab: 9, Enter: 13, Escape: 27, ArrowDown: 40, ArrowUp: 38, Home: 36, End: 35, " ": 32 }[key] || 0, modifiers = 0) { await s("Input.dispatchKeyEvent", { type: "keyDown", key, code, windowsVirtualKeyCode: vk, modifiers, text: key === "Enter" ? "\r" : key === " " ? " " : undefined }); await s("Input.dispatchKeyEvent", { type: "keyUp", key, code, windowsVirtualKeyCode: vk, modifiers }); await sleep(40); },
       // full: whole page with lazy images loaded; otherwise what's on screen now
       async shot(file, { full = false, clip } = {}) { if (full) { await ev(`(async()=>{document.querySelectorAll("img").forEach(i=>i.loading="eager");await Promise.all([...document.images].map(i=>i.complete?1:new Promise(r=>{i.onload=i.onerror=r;setTimeout(r,4000)})))})()`); const h = await ev("Math.ceil(document.documentElement.scrollHeight)"); clip = { x: 0, y: 0, width: await ev("innerWidth"), height: Math.min(h, 12000), scale: 1 }; }

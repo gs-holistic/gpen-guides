@@ -20,7 +20,7 @@
     document.querySelectorAll('.lang-opt').forEach(function(o){
       var isActive = o.getAttribute('data-lang') === lang;
       o.classList.toggle('active', isActive);
-      o.setAttribute('aria-selected', isActive ? 'true' : 'false');
+      if (isActive) o.setAttribute('aria-current', 'true'); else o.removeAttribute('aria-current');
       var chk = o.querySelector('.lcheck');
       if (isActive && !chk) {
         var svg = document.createElementNS('http://www.w3.org/2000/svg', 'svg');

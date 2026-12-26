@@ -5,38 +5,47 @@
    no videos, the index page has no sections or sheet.
 
    Owns: sticky header state, section scroll-spy (top pills + mobile bottom nav), the
-   language menu, the store region (?store=), the product-switcher sheet and the video modal. Dialogs trap focus,
-   return it on close, make the rest of the page inert, and share one scroll lock so
-   closing one can't unlock the page while the other is still open. */
+   language menu, the store region (?store=), the product-switcher sheet and the video
+   player. Those last two are native <dialog>s: the browser keeps focus inside, makes the
+   page behind unreachable, and closes them on Escape and on Android's Back. */
 (function(){
   var d = document;
   function $(id){ return d.getElementById(id); }
   function arr(list){ return Array.prototype.slice.call(list); }
 
-  /* ---------- shared: scroll lock, inert background, focus trap ---------- */
-  var locks = 0;
-  function lock(){ if (locks++ === 0) d.body.style.overflow = 'hidden'; }
-  function unlock(){ if (locks > 0 && --locks === 0) d.body.style.overflow = ''; }
-
-  function setInert(on, keep){
-    arr(d.body.children).forEach(function(el){
-      if (el.tagName === 'SCRIPT' || keep.indexOf(el) >= 0) return;
-      if (on) el.setAttribute('inert', ''); else el.removeAttribute('inert');
+  /* ---------- shared by the two dialogs ---------- */
+  /* Safari doesn't yet contain a swipe that starts beside a dialog, so the page behind is
+     held still here; the gutter keeps a desktop scrollbar's width, so nothing shifts. */
+  var locks = 0, root = d.documentElement;
+  function hold(on){
+    locks += on ? 1 : -1;
+    d.body.style.overflow = locks > 0 ? 'hidden' : '';
+    root.style.scrollbarGutter = locks > 0 && window.innerWidth > root.clientWidth ? 'stable' : '';
+  }
+  /* open(from): shows dlg, and gives focus back to `from` when it closes, however it closes
+     (Safari doesn't focus a clicked button or link, so the browser can't know). A press and
+     release outside `box` closes it too. */
+  function modal(dlg, box, onClose){
+    var from = null, openedAt = 0, down = false;
+    var outside = function(e){
+      if (e.target !== dlg) return false;
+      var r = box.getBoundingClientRect();
+      return e.clientX < r.left || e.clientX > r.right || e.clientY < r.top || e.clientY > r.bottom;
+    };
+    dlg.addEventListener('pointerdown', function(e){ down = outside(e); });
+    dlg.addEventListener('click', function(e){
+      /* the second tap of a double tap on the opener lands out here: ignore it */
+      if (down && outside(e) && Date.now() - openedAt > 400) dlg.close();
+      down = false;
     });
+    dlg.addEventListener('close', function(){ hold(false); onClose(); refocus(from); });
+    return function(opener){
+      if (dlg.open) return;
+      from = opener; openedAt = Date.now(); down = false;
+      dlg.showModal(); hold(true);
+    };
   }
-  function focusables(root){
-    return arr(root.querySelectorAll('a[href], button:not([disabled]), summary, iframe, [tabindex]:not([tabindex="-1"])'))
-      .filter(function(el){
-        /* skip what can't be seen, e.g. links inside a closed Legacy products fold */
-        return el.checkVisibility ? el.checkVisibility() : el.getClientRects().length > 0;
-      });
-  }
-  function trapTab(root, e){
-    var f = focusables(root); if (!f.length) return;
-    var first = f[0], last = f[f.length - 1];
-    if (e.shiftKey && d.activeElement === first){ e.preventDefault(); last.focus(); }
-    else if (!e.shiftKey && d.activeElement === last){ e.preventDefault(); first.focus(); }
-  }
+  function shut(dlg){ if (dlg && dlg.open) dlg.close(); }
   function refocus(el){ if (el && el.focus && d.contains(el)) { try { el.focus({ preventScroll: true }); } catch (x) { el.focus(); } } }
 
   /* ---------- sticky header ---------- */
@@ -108,25 +117,21 @@
     });
   }
 
-  /* ---------- language menu (a listbox: arrows, Home/End, Enter/Space, Escape) ---------- */
+  /* ---------- language menu: a button that shows a list of links ---------- */
   var langBtn = $('lang-btn'), drop = $('lang-drop');
   var closeDrop = function(){};
   if (langBtn && drop){
     var opts = arr(drop.querySelectorAll('.lang-opt'));
-    opts.forEach(function(o){ o.tabIndex = -1; });
-    var activeOpt = function(){ return drop.querySelector('.lang-opt.active') || opts[0]; };
+    /* opened in a new tab, the English page would send this visitor back to their language */
+    if (root.lang !== 'en') opts[0].search = '?lang=en';
     var openDrop = function(focusList){
       drop.hidden = false; langBtn.setAttribute('aria-expanded', 'true');
-      if (focusList) activeOpt().focus();
+      if (focusList) (drop.querySelector('.lang-opt.active') || opts[0]).focus();
     };
     closeDrop = function(returnFocus){
       if (drop.hidden) return;
       drop.hidden = true; langBtn.setAttribute('aria-expanded', 'false');
       if (returnFocus) langBtn.focus();
-    };
-    var choose = function(o){
-      if (window._i18n) window._i18n(o.getAttribute('data-lang'));
-      closeDrop(true);
     };
     langBtn.addEventListener('click', function(e){
       e.stopPropagation();
@@ -137,8 +142,13 @@
       if (e.key === 'ArrowDown' || e.key === 'ArrowUp'){ e.preventDefault(); openDrop(true); }
     });
     drop.addEventListener('click', function(e){
-      var o = e.target.closest('.lang-opt'); if (!o) return;
-      e.stopPropagation(); choose(o);
+      var o = e.target.closest('.lang-opt');
+      if (!o || !window._i18n || e.ctrlKey || e.metaKey || e.shiftKey || e.altKey) return;
+      /* _i18n remembers the choice, keeps the #section, and translates in place where there
+         is no page to go to (404, offline copies) */
+      e.preventDefault(); e.stopPropagation();
+      window._i18n(o.getAttribute('data-lang'));
+      closeDrop(true);
     });
     drop.addEventListener('keydown', function(e){
       var i = opts.indexOf(d.activeElement), n = opts.length;
@@ -146,73 +156,54 @@
       else if (e.key === 'ArrowUp'){ e.preventDefault(); opts[(i - 1 + n) % n].focus(); }
       else if (e.key === 'Home'){ e.preventDefault(); opts[0].focus(); }
       else if (e.key === 'End'){ e.preventDefault(); opts[n - 1].focus(); }
-      else if (e.key === 'Enter' || e.key === ' '){ e.preventDefault(); if (i >= 0) choose(opts[i]); }
-      else if (e.key === 'Tab'){ closeDrop(false); }
+      /* tabbing out of either end closes it; hidden a moment later, so the browser first
+         moves focus on from where it was */
+      else if (e.key === 'Tab' && i === (e.shiftKey ? 0 : n - 1)) setTimeout(function(){ closeDrop(false); }, 0);
     });
     var outside = function(e){ if (!drop.hidden && !drop.contains(e.target) && !langBtn.contains(e.target)) closeDrop(false); };
     d.addEventListener('click', outside);
     d.addEventListener('pointerdown', outside);   /* iOS: taps on plain text fire no click */
+    d.addEventListener('keydown', function(e){
+      if (e.key === 'Escape' && !drop.hidden){ e.preventDefault(); closeDrop(true); }
+    });
   }
 
   /* ---------- product switcher sheet ---------- */
   var guidesBtn = $('guides-btn'), sheet = $('product-sheet');
-  var sheetBackdrop = $('sheet-backdrop'), sheetClose = $('sheet-close');
-  var sheetOpen = false, closeSheet = function(){};
-  if (guidesBtn && sheet && sheetBackdrop){
-    var hideTimer = 0, sheetReturn = null, openedAt = 0;
-    var openSheet = function(){
-      if (sheetOpen) return;
-      sheetOpen = true; clearTimeout(hideTimer); openedAt = Date.now();
-      sheetReturn = guidesBtn;   /* not activeElement: Safari doesn't focus a clicked button */
-      sheet.hidden = false; sheetBackdrop.hidden = false;
-      sheet.getBoundingClientRect();            /* commit the closed position so it animates */
-      sheet.classList.add('open'); sheetBackdrop.classList.add('open');
+  if (guidesBtn && sheet && !sheet.showModal){
+    guidesBtn.addEventListener('click', function(){ location.href = d.querySelector('.glyph').href; });
+  } else if (guidesBtn && sheet){
+    var sheetBody = sheet.querySelector('.sheet-body');
+    var openSheet = modal(sheet, sheet, function(){ guidesBtn.setAttribute('aria-expanded', 'false'); });
+    guidesBtn.addEventListener('click', function(){
+      openSheet(guidesBtn);
       guidesBtn.setAttribute('aria-expanded', 'true');
-      lock(); setInert(true, [sheet, sheetBackdrop]);
       /* the current product's card is often below the fold of the sheet */
       var cur = sheet.querySelector('[aria-current="true"]');
-      var body = sheet.querySelector('.sheet-body');
-      if (cur && body){
-        var off = cur.getBoundingClientRect().top - body.getBoundingClientRect().top + body.scrollTop;
-        body.scrollTop = Math.max(0, off - (body.clientHeight - cur.offsetHeight) / 2);
+      if (cur){
+        var off = cur.getBoundingClientRect().top - sheetBody.getBoundingClientRect().top + sheetBody.scrollTop;
+        sheetBody.scrollTop = Math.max(0, off - (sheetBody.clientHeight - cur.offsetHeight) / 2);
       }
-      refocus(sheetClose || sheet);
-    };
-    closeSheet = function(){
-      if (!sheetOpen) return;
-      sheetOpen = false;
-      sheet.classList.remove('open'); sheetBackdrop.classList.remove('open');
-      guidesBtn.setAttribute('aria-expanded', 'false');
-      setInert(false, []); unlock();
-      hideTimer = setTimeout(function(){ sheet.hidden = true; sheetBackdrop.hidden = true; }, 320);
-      refocus(sheetReturn || guidesBtn);
-    };
-    guidesBtn.addEventListener('click', openSheet);
-    if (sheetClose) sheetClose.addEventListener('click', closeSheet);
-    /* a quick double tap on "All guides" lands its second tap on the backdrop that just
-       appeared under the finger: don't let that close the sheet again */
-    sheetBackdrop.addEventListener('click', function(){ if (Date.now() - openedAt > 400) closeSheet(); });
+    });
+    $('sheet-close').addEventListener('click', function(){ sheet.close(); });
 
-    /* Swipe down to close — only when the list is scrolled to its top, so scrolling the
+    /* Swipe down to close, only when the list is scrolled to its top, so scrolling the
        product list back up doesn't dismiss the sheet. */
-    var sheetBody = sheet.querySelector('.sheet-body') || sheet;
-    var startY = 0, startTop = 0;
-    var fromHead = false;
+    var startY = 0, startTop = 0, fromHead = false;
     sheet.addEventListener('touchstart', function(e){
       startY = e.touches[0].clientY; startTop = sheetBody.scrollTop;
-      /* a swipe that starts on the handle or the title bar closes it wherever the list is scrolled */
-      fromHead = !sheetBody.contains(e.target);
+      /* a swipe that starts on the handle or the title bar closes it wherever the list is
+         scrolled; one that starts beside the sheet (the target is the dialog itself) doesn't */
+      fromHead = e.target !== sheet && !sheetBody.contains(e.target);
     }, { passive: true });
     sheet.addEventListener('touchend', function(e){
-      if (e.changedTouches[0].clientY - startY > 60 && (fromHead || startTop <= 0)) closeSheet();
+      if (e.changedTouches[0].clientY - startY > 60 && (fromHead || startTop <= 0)) shut(sheet);
     }, { passive: true });
   }
 
-  /* ---------- video modal (Vimeo) ---------- */
-  var vm = $('vm'), vmBackdrop = $('vm-backdrop'), vmFrame = $('vm-iframe'), vmClose = $('vm-close');
-  var vmOpen = false, closeVideo = function(){};
-  if (vm && vmFrame && vmBackdrop){
-    var vmReturn = null;
+  /* ---------- video player (Vimeo) ---------- */
+  var vm = $('vm'), vmFrame = $('vm-iframe');
+  if (vm && vmFrame && vm.showModal){
     /* A new frame each time, with its address set before it goes in. Changing the address of
        the one on the page adds a step to the browser history, and Back seems to do nothing. */
     var setFrame = function(src){
@@ -220,34 +211,21 @@
       fresh.setAttribute('src', src);
       vmFrame.parentNode.replaceChild(fresh, vmFrame); vmFrame = fresh;
     };
-    var openVideo = function(card){
-      var id = card.getAttribute('data-vimeo'); if (!id) return;
+    var openVideo = modal(vm, vm.querySelector('.vm-frame'), function(){ setFrame('about:blank'); });   /* stops playback */
+    arr(d.querySelectorAll('.vid[data-vimeo]')).forEach(function(card){ card.setAttribute('aria-haspopup', 'dialog'); });
+    d.addEventListener('click', function(e){
+      var card = e.target.closest && e.target.closest('.vid[data-vimeo]');
+      /* the card links to the video itself: "open in new tab" still does that */
+      if (!card || e.ctrlKey || e.metaKey || e.shiftKey || e.altKey) return;
+      e.preventDefault();
       var hash = card.getAttribute('data-vimeo-hash');
-      setFrame('https://player.vimeo.com/video/' + encodeURIComponent(id) +
+      setFrame('https://player.vimeo.com/video/' + encodeURIComponent(card.getAttribute('data-vimeo')) +
                '?autoplay=1&dnt=1' + (hash ? '&h=' + encodeURIComponent(hash) : ''));
       var title = card.querySelector('.vid-title');
       vmFrame.title = title ? title.textContent.trim() : 'Video';
-      vmReturn = card;
-      vmBackdrop.hidden = false; vm.hidden = false; vmOpen = true;
-      lock(); setInert(true, [vm, vmBackdrop]);
-      refocus(vmClose || vm);
-    };
-    closeVideo = function(){
-      if (!vmOpen) return;
-      vmOpen = false;
-      setFrame('about:blank');   /* stops playback */
-      vmBackdrop.hidden = true; vm.hidden = true;
-      setInert(false, []); unlock();
-      refocus(vmReturn);
-    };
-    /* Delegated, so it survives a language switch re-rendering the video cards. */
-    d.addEventListener('click', function(e){
-      var card = e.target.closest && e.target.closest('.vid[data-vimeo]');
-      if (card){ e.preventDefault(); openVideo(card); }
+      openVideo(card);
     });
-    if (vmClose) vmClose.addEventListener('click', closeVideo);
-    vmBackdrop.addEventListener('click', closeVideo);
-    vm.addEventListener('click', function(e){ if (e.target === vm) closeVideo(); });
+    $('vm-close').addEventListener('click', function(){ vm.close(); });
   }
 
   /* ---------- store region: which G Pen store the store links go to ---------- */
@@ -323,19 +301,7 @@
   /* ---------- back/forward cache: restore the page with nothing left open ---------- */
   window.addEventListener('pageshow', function(e){
     if (!e.persisted) return;
-    closeDrop(false); closeVideo(); closeSheet();
-  });
-
-  /* ---------- one keyboard handler, innermost layer first ---------- */
-  d.addEventListener('keydown', function(e){
-    if (e.key === 'Escape'){
-      if (drop && !drop.hidden){ e.preventDefault(); closeDrop(true); return; }
-      if (vmOpen){ e.preventDefault(); closeVideo(); return; }
-      if (sheetOpen){ e.preventDefault(); closeSheet(); return; }
-    } else if (e.key === 'Tab'){
-      if (vmOpen) trapTab(vm, e);
-      else if (sheetOpen) trapTab(sheet, e);
-    }
+    closeDrop(false); shut(vm); shut(sheet);
   });
 
   /* ---------- printing: the specs and answers print open ---------- */

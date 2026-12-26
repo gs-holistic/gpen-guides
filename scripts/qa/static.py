@@ -28,6 +28,9 @@ for u, t in pages.items():
     alts[u] = dict(re.findall(r'<link rel="alternate" hreflang="([^"]+)" href="([^"]+)"', t))
     if len(alts[u]) != 10: err(u, "hreflang count", len(alts[u]))
     if u not in alts[u].values(): err(u, "hreflang leaves itself out")
+    menu = {h: urljoin(u, r) for r, h in re.findall(r'<a class="lang-opt[^"]*" href="([^"]+)" hreflang="([^"]+)"', body)}
+    if menu != {h: a for h, a in alts[u].items() if h != "x-default"}: err(u, "language menu links don't match hreflang")
+    if re.search(r"<summary[^>]*>\s*<h\d", body): err(u, "heading inside <summary>")
     if len(re.findall(r"<h1[\s>]", body)) != 1: err(u, "h1 count")
     if re.search(r"\{\{|\bundefined\b|—", re.sub(r"<[^>]+>", " ", body)): err(u, "leftover or em dash")
     for m in re.findall(r"<img\b[^>]*>", body):

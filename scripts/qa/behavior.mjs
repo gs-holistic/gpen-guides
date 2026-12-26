@@ -1,11 +1,11 @@
 // Clicks through the guides the way a customer does and checks what happens.
 //   node scripts/qa/behavior.mjs [base-url]     (no URL = the working tree)
-// Buttons are made to act like Safari's: a click doesn't focus them. Exits 1 on any failure.
+// Buttons and links are made to act like Safari's: a click doesn't focus them. Exits 1 on any failure.
 import { launch, serve, sleep } from "./cdp.mjs";
 const srv = process.argv[2] ? null : await serve(), base = (process.argv[2] || srv.url).replace(/\/$/, "");
 const b = await launch(); let bad = 0, n = 0;
 const ok = (name, pass, got) => { n++; if (!pass) { bad++; console.log("FAIL", name, got === undefined ? "" : JSON.stringify(got)); } };
-const SAFARI = `document.addEventListener("mousedown",e=>{if(e.target.closest("button"))e.preventDefault()},true)`;
+const SAFARI = `document.addEventListener("mousedown",e=>{if(e.target.closest("button,a"))e.preventDefault()},true)`;
 async function open(path, o = {}) {
   const p = await b.page({ width: 390, dpr: 1, ...o }); await p.s("Page.addScriptToEvaluateOnNewDocument", { source: SAFARI });
   await p.goto(base + path, 200); p.path = () => p.eval("location.pathname+location.search+location.hash"); return p;
@@ -47,13 +47,16 @@ const tests = {
   async video() {
     const p = await open("/micro-ii/"); const h0 = await p.eval("history.length");
     await p.click(".vid[data-vimeo]"); await sleep(2500);
-    ok("video opens", await p.eval(`!document.getElementById("vm").hidden&&/player\\.vimeo\\.com/.test(document.getElementById("vm-iframe").src)`));
+    ok("video opens", await p.eval(`document.getElementById("vm").matches(":modal")&&/player\\.vimeo\\.com/.test(document.getElementById("vm-iframe").src)`));
     ok("focus moves to Close", (await p.eval("document.activeElement.id")) === "vm-close");
     await p.click("#vm-close"); await sleep(400);
-    ok("video closes", await p.eval(`document.getElementById("vm").hidden&&!/vimeo/.test(document.getElementById("vm-iframe").src)`));
+    ok("video closes", await p.eval(`!document.getElementById("vm").open&&!/vimeo/.test(document.getElementById("vm-iframe").src)`));
     ok("focus returns to the card", await p.eval(`document.activeElement.matches(".vid")`));
     ok("closing leaves no extra Back step", (await p.eval("history.length")) === h0, [h0, await p.eval("history.length")]);
-    await p.click(".vid[data-vimeo]"); await sleep(300); await p.key("Escape"); ok("Escape closes the video", await p.eval(`document.getElementById("vm").hidden`));
+    await p.click(".vid[data-vimeo]"); await sleep(300); await p.key("Escape"); await sleep(200); ok("Escape closes the video", await p.eval(`!document.getElementById("vm").open&&document.activeElement.matches(".vid")`));
+    await p.click(".vid[data-vimeo]"); await sleep(700); await p.tap(12, 300); await sleep(300);
+    ok("a tap beside the video closes it, and the page can scroll again", await p.eval(`!document.getElementById("vm").open&&document.body.style.overflow===""`));
+    ok("cards link to the video itself", await p.eval(`[...document.querySelectorAll(".vid")].every(a=>a.href==="https://player.vimeo.com/video/"+a.dataset.vimeo+(a.dataset.vimeoHash?"?h="+a.dataset.vimeoHash:""))`));
     await done("video", p);
   },
   async menus() {
@@ -63,15 +66,23 @@ const tests = {
     ok("picking Polish goes to /pl/", (await p.path()) === "/pl/hydout/", await p.path());
     await p.goto(base + "/dash-ii/", 300); ok("Polish is remembered", (await p.path()) === "/pl/dash-ii/", await p.path());
     await p.click("#lang-btn"); await p.click('.lang-opt[data-lang="EN"]'); await p.idle(400); ok("back to English", /^\/dash-ii\/(\?lang=en)?$/.test(await p.path()), await p.path());
-    await p.click("#guides-btn"); await sleep(400); ok("All guides opens", await p.eval(`document.getElementById("product-sheet").classList.contains("open")`));
-    ok("page behind is inert", await p.eval(`!!document.querySelector("main").closest("[inert]")`));
-    await p.key("Escape"); await sleep(400); ok("Escape closes it and focus returns", await p.eval(`document.getElementById("product-sheet").hidden&&document.activeElement.id==="guides-btn"`), await p.eval("document.activeElement.id"));
+    await p.click("#guides-btn"); await sleep(400); ok("All guides opens", await p.eval(`document.getElementById("product-sheet").matches(":modal")`));
+    ok("page behind is out of reach", await p.eval(`(()=>{const a=document.querySelector("main a[href]");a.focus();return document.activeElement!==a&&document.getElementById("product-sheet").contains(document.activeElement)})()`));
+    await p.key("Escape"); await sleep(400); ok("Escape closes it and focus returns", await p.eval(`!document.getElementById("product-sheet").open&&document.activeElement.id==="guides-btn"`), await p.eval("document.activeElement.id"));
+    await p.click("#guides-btn"); await sleep(100); await p.tap(195, 40); await sleep(100); ok("a double tap leaves it open", await p.eval(`document.getElementById("product-sheet").open`));
+    await sleep(500); await p.tap(195, 40); await sleep(450); ok("a tap above it closes it", await p.eval(`!document.getElementById("product-sheet").open&&getComputedStyle(document.getElementById("product-sheet")).display==="none"&&document.getElementById("guides-btn").getAttribute("aria-expanded")==="false"`));
     await p.click("#guides-btn"); await sleep(400); await p.click('#product-sheet a[href*="melt"]'); await p.idle(400); ok("sheet link opens the Melt guide", (await p.path()) === "/melt/", await p.path());
     await p.click("#guides-btn"); await sleep(400); await p.click("#product-sheet .sheet-id"); await p.idle(400); ok("sheet link opens the identify page", (await p.path()) === "/identify/", await p.path());
     await done("menus", p);
     p = await open("/hydout/"); await p.eval(`document.getElementById("lang-btn").focus()`);
     await p.key("ArrowDown"); await p.key("End"); ok("menu arrows and End work", (await p.eval(`document.activeElement.dataset.lang`)) === "DA", await p.eval("document.activeElement.outerHTML.slice(0,90)"));
-    await p.key("Escape"); ok("Escape closes the menu", await p.eval(`document.getElementById("lang-drop").hidden&&document.activeElement.id==="lang-btn"`)); await done("menu keyboard", p);
+    await p.key("Escape"); ok("Escape closes the menu", await p.eval(`document.getElementById("lang-drop").hidden&&document.activeElement.id==="lang-btn"`)); await p.key("ArrowDown"); await p.key("End"); await p.key("Tab"); await sleep(60);
+    ok("tabbing past the last language closes the menu", await p.eval(`document.getElementById("lang-drop").hidden&&document.activeElement!==document.body`), await p.eval("document.activeElement.outerHTML.slice(0,90)"));
+    await done("menu keyboard", p);
+    p = await open("/fr/hydout/?store=ca", { lang: "fr-FR" });
+    const links = await p.eval(`[...document.querySelectorAll(".lang-opt")].map(a=>a.pathname+a.search+(a.getAttribute("aria-current")?"*":""))`);
+    ok("every language is a link to this guide", links.join() === "/hydout/?lang=en,/es/hydout/,/de/hydout/,/it/hydout/,/fr/hydout/*,/pt/hydout/,/sv/hydout/,/pl/hydout/,/da/hydout/", links);
+    await p.goto(base + "/hydout/?lang=en", 300); ok("the English link holds on a French phone", (await p.path()) === "/hydout/?lang=en" && await p.eval(`document.documentElement.lang==="en"`), await p.path()); await p.close();
   },
   async links() {
     let q = await open("/roam/");
@@ -84,7 +95,7 @@ const tests = {
     let p = await open("/dash-plus/#faq-3"); await sleep(1200);   // the page scrolls there smoothly
     ok("#faq-3 opens and is on screen", await p.eval(`(()=>{const e=document.getElementById("faq-3"),r=e.getBoundingClientRect(),t=(document.querySelector("header,.bar")||{getBoundingClientRect:()=>({bottom:0})}).getBoundingClientRect().bottom;return (e.open||e.closest("details[open]")!==null)&&r.top>=0&&r.top<innerHeight})()`)); await p.close();
     p = await open("/dash-plus/#50%"); await p.click("#guides-btn"); await sleep(300); await p.key("Escape"); await sleep(400);
-    ok("a malformed #hash breaks nothing", await p.eval(`document.getElementById("product-sheet").hidden`) && !p.log.errors.length, p.log.errors); await p.close();
+    ok("a malformed #hash breaks nothing", await p.eval(`!document.getElementById("product-sheet").open`) && !p.log.errors.length, p.log.errors); await p.close();
     for (const [from, want] of [["/HYDOUT/", "/hydout/"], ["/dashplus", "/dash-plus/"], ["/es/Micro2/", "/es/micro-ii/"], ["/en/hydout/", "/hydout/?lang=en"], ["/ES/", "/es/"], ["/pt-br/melt/", "/pt/melt/"], ["/hydout.", "/hydout/"], ["/hydout.html", "/hydout/"], ["/g-pen-hydout/", "/hydout/"], ["/dash%20ii/", "/dash-ii/"], ["/dash_ii/", "/dash-ii/"], ["/constructor/", "/constructor/"], ["/nope/", "/nope/"]]) {
       if (srv && from !== from.toLowerCase()) continue;   // a Mac's disk ignores case; the live site doesn't
       p = await open(from, { lang: (want.match(/^\/(es|pt)\//) || [])[1] || "en-US" }); ok(from + " goes to " + want, (await p.path()) === want, await p.path()); await p.close();
