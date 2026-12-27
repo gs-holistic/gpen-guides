@@ -260,6 +260,11 @@
       "value": "Roam, travel case, Micro USB cable, G Pen tool"
     },
     {
+      "id": "warranty",
+      "label": "Warranty",
+      "value": "1-Year Limited Warranty"
+    },
+    {
       "id": "sku",
       "label": "SKU",
       "value": "GPR-001-AIZZ"
