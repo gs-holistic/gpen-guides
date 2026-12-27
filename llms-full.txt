@@ -789,7 +789,7 @@ Guide: https://help.gpen.com/connect/
 - Manual heat duration: Up to 15 seconds
 - Charging: Micro USB
 - Glass connection: 14 mm male adapter (included)
-- Warranty: 1-Year Limited Warranty
+- Warranty: 6-Month Limited Warranty (1-Year with registration)
 - Dimensions: 33 × 22.5 × 54.6 mm
 - Weight: 99 g
 - SKU: GPC-100-AJZZ
@@ -864,7 +864,7 @@ Guide: https://help.gpen.com/roam/
 - Water filtration: Borosilicate glass tube
 - Display: LED · temperature and battery level
 - In the box: Roam, travel case, Micro USB cable, G Pen tool
-- Warranty: 1-Year Limited Warranty
+- Warranty: 6-Month Limited Warranty (1-Year with registration)
 - SKU: GPR-001-AIZZ
 - UPC: 811736022620
 
