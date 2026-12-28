@@ -246,7 +246,7 @@
     {
       "id": "warranty",
       "label": "Warranty",
-      "value": "2-Year Limited Warranty"
+      "value": "1-Year Limited Warranty (2-Year with registration)"
     }
   ],
   "faq": [
@@ -273,7 +273,7 @@
     {
       "id": "f5",
       "question": "What does the warranty cover?",
-      "answer": "The Dash+ comes with a **2-Year Limited Warranty** covering electronics and manufacturing defects. Physical damage is not covered."
+      "answer": "The Dash+ comes with a **1-Year Limited Warranty**, or a **2-Year Limited Warranty** when you register your device at gpen.com. It covers electronics and manufacturing defects. Physical damage is not covered."
     },
     {
       "id": "f6",

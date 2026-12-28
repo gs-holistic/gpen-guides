@@ -440,7 +440,7 @@ Guide: https://help.gpen.com/dash-plus/
 - Weight: 276 g
 - SKU: GPD-001-AMZZ
 - UPC: 811736027489
-- Warranty: 2-Year Limited Warranty
+- Warranty: 1-Year Limited Warranty (2-Year with registration)
 
 ### Common questions
 
@@ -462,7 +462,7 @@ The Dash+ shows a code when something needs attention. E02 (temperature sensor p
 
 **What does the warranty cover?**
 
-The Dash+ comes with a 2-Year Limited Warranty covering electronics and manufacturing defects. Physical damage is not covered.
+The Dash+ comes with a 1-Year Limited Warranty, or a 2-Year Limited Warranty when you register your device at gpen.com. It covers electronics and manufacturing defects. Physical damage is not covered.
 
 **How do I change the settings?**
 
