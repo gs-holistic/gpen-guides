@@ -341,7 +341,7 @@ Guide: https://help.gpen.com/melt/
     - Works with bangers, e-rigs, and the G Pen Micro II.
     - Heat tip (Hold): Hold to heat, release to stop: 150 °C / 302 °F
 4. **Clean**
-    - Power it off and let the tip cool completely first.
+    - Power it off and let the tip cool until it is warm, not hot.
     - Clean the tip and housing by wiping them with a clean cloth.
     - Clean the plastic connection points on the cap and the base of the tip.
     - Remove leftover concentrate with a cotton swab dampened with isopropyl alcohol (ISO), then let it dry completely before you heat it again.
